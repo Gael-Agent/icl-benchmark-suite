@@ -13,7 +13,8 @@ Evaluation suite for measuring in-context learning and knowledge extrapolation c
 
 ## Documentation
 
-See [`docs/benchmark-guide.md`](docs/benchmark-guide.md) for the full technical guide: selection rationale, input/output formats, integration instructions, compute estimates, and recommendations.
+- [`docs/benchmark-guide.md`](docs/benchmark-guide.md) — Benchmark selection rationale, I/O formats, integration instructions, compute estimates
+- [`docs/surprise-predictor-design.md`](docs/surprise-predictor-design.md) — Two-model surprise architecture for memory gating (global/local knowledge detection, joker token, KG integration)
 
 ## Quick Start
 
