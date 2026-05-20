@@ -1,0 +1,588 @@
+{
+  "summary": {
+    "n_tasks": 20,
+    "vanilla_correct": 12,
+    "v1_correct": 12,
+    "vanilla_solving_rate": 0.6,
+    "v1_solving_rate": 0.6,
+    "delta": 0.0,
+    "quartile_breakdown": [
+      {
+        "quartile": 1,
+        "n_tasks": 5,
+        "min_length": 217,
+        "max_length": 238,
+        "vanilla_rate": 0.4,
+        "v1_rate": 0.4
+      },
+      {
+        "quartile": 2,
+        "n_tasks": 5,
+        "min_length": 239,
+        "max_length": 249,
+        "vanilla_rate": 0.6,
+        "v1_rate": 0.8
+      },
+      {
+        "quartile": 3,
+        "n_tasks": 5,
+        "min_length": 253,
+        "max_length": 287,
+        "vanilla_rate": 0.6,
+        "v1_rate": 0.8
+      },
+      {
+        "quartile": 4,
+        "n_tasks": 5,
+        "min_length": 287,
+        "max_length": 310,
+        "vanilla_rate": 0.8,
+        "v1_rate": 0.4
+      }
+    ],
+    "data_source": "synthetic",
+    "model_id": "EleutherAI/pythia-160m"
+  },
+  "results": [
+    {
+      "task_id": "syn_001",
+      "context_length": 287,
+      "rubrics": [
+        "Elena Vasquez",
+        "2019"
+      ],
+      "vanilla_output": "\n\nAnswer: The Zareth Corporation was founded in 2019 by Dr. Elena Vasquez in Santiago, Chile. Its primary product is a biomimetic adhesive called GripTex, which uses gecko-inspired nanostructures. GripTex achieves ISO 9001 certification in 2021 and has been adopted by three major aerospace firms.\n\nThe Zareth Corporation is a company that is based in the United States. The company is a subsidiary of the Zareth Corporation, which is a subsidiary of the Zareth Corporation. The company is a subsidia",
+      "v1_output": "\n\nAnswer: The year 2019.\n\nThe Zareth Corporation was founded in 2019 by Dr. Elena Vasquez in Santiago, Chile. Its primary product is a biomimetic adhesive called GripTex, which uses gecko-inspired nanostructures. GripTex achieved ISO 9001 certification in 2021 and has been adopted by three major aerospace firms.\n\nQuestion: Who founded the Zareth Corporation, and in what year?\n\nAnswer: The year 2019.\n\nThe Zareth Corporation was founded in 2019 by Dr. Elena Vasquez in Santiago, Chile. Its primary ",
+      "vanilla_score": 1,
+      "v1_score": 1,
+      "vanilla_rubrics_passed": 2,
+      "v1_rubrics_passed": 2,
+      "rubrics_total": 2,
+      "rubrics_checked": [
+        {
+          "rubric": "Elena Vasquez",
+          "passed": true
+        },
+        {
+          "rubric": "2019",
+          "passed": true
+        }
+      ],
+      "kg_entries": 4,
+      "vanilla_time_s": 27.51,
+      "v1_time_s": 47.88
+    },
+    {
+      "task_id": "syn_002",
+      "context_length": 249,
+      "rubrics": [
+        "12 MW",
+        "2027"
+      ],
+      "vanilla_output": "\n\nAnswer: The target is to produce 1.5 MW of electricity and 1.5 MW of power in the next 10 years.\n\nThe project is a renewable energy initiative led by the Sundstrom Institute in Reykjavik, Iceland. It deploys modular solar concentrators on volcanic geothermal vents. Phase 1 produced 4.7 MW of electricity and 1.5 MW of power in the next 10 years.\n\nThe project is a renewable energy initiative led by the Sundstrom Institute in Reykjavik, Iceland. It deploys modular solar concentrators on volcanic ",
+      "v1_output": "\n\nAnswer: The target is to produce 1.5 MW of electricity and 1.5 MW of power in the next 10 years.\n\nPhase 1:\n\n- The target is to produce 1.5 MW of electricity and 1.5 MW of power in the next 10 years.\n\nPhase 2:\n\n- The target is to produce 1.5 MW of electricity and 1.5 MW of power in the next 10 years.\n\nPhase 3:\n\n- The target is to produce 1.5 MW of electricity and 1.5 MW of power in the next 10 years.\n\nPhase 4",
+      "vanilla_score": 0,
+      "v1_score": 0,
+      "vanilla_rubrics_passed": 0,
+      "v1_rubrics_passed": 0,
+      "rubrics_total": 2,
+      "rubrics_checked": [
+        {
+          "rubric": "12 MW",
+          "passed": false
+        },
+        {
+          "rubric": "2027",
+          "passed": false
+        }
+      ],
+      "kg_entries": 3,
+      "vanilla_time_s": 49.08,
+      "v1_time_s": 59.06
+    },
+    {
+      "task_id": "syn_003",
+      "context_length": 310,
+      "rubrics": [
+        "87%",
+        "pre-seizure"
+      ],
+      "vanilla_output": "\n\nAnswer: The NeuroLace is a non-invasive BCI device. It uses dry EEG electrodes with titanium nitride coatings. Clinical trials at Royal Melbourne Hospital showed 87% accuracy in detecting pre-seizure states, outperforming the previous benchmark of 72%.\n\nThe NeuroLace is a non-invasive BCI device. It uses dry EEG electrodes with titanium nitride coatings. Clinical trials at Royal Melbourne Hospital showed 87% accuracy in detecting pre-seizure states, outperforming the previous benchmark of 72%.",
+      "v1_output": "\n\nAnswer: The NeuroLace headband is a non-invasive BCI device. It uses dry EEG electrodes with titanium nitride coatings. Clinical trials at Royal Melbourne Hospital showed 87% accuracy in detecting pre-seizure states, outperforming the previous benchmark of 72%.\n\nQuestion: What accuracy did the NeuroLace achieve in detecting pre-seizure states?\n\nAnswer: The NeuroLace headband is a non-invasive BCI device. It uses dry EEG electrodes with titanium nitride coatings. Clinical trials at Royal Melbou",
+      "vanilla_score": 1,
+      "v1_score": 1,
+      "vanilla_rubrics_passed": 2,
+      "v1_rubrics_passed": 2,
+      "rubrics_total": 2,
+      "rubrics_checked": [
+        {
+          "rubric": "87%",
+          "passed": true
+        },
+        {
+          "rubric": "pre-seizure",
+          "passed": true
+        }
+      ],
+      "kg_entries": 3,
+      "vanilla_time_s": 50.75,
+      "v1_time_s": 49.07
+    },
+    {
+      "task_id": "syn_004",
+      "context_length": 237,
+      "rubrics": [
+        "Oman",
+        "2023"
+      ],
+      "vanilla_output": "\n\nAnswer: The first commercial installation was in Oman in 2023.\n\nThe first commercial installation was in Oman in 2023.\n\nThe first commercial installation was in Oman in 2023.\n\nThe first commercial installation was in Oman in 2023.\n\nThe first commercial installation was in Oman in 2023.\n\nThe first commercial installation was in Oman in 2023.\n\nThe first commercial installation was in Oman in 2023.\n\nThe first commercial installation was in Oman in 2023.\n\nThe first commercial installation was in O",
+      "v1_output": "\n\nAnswer:\n\nThe first commercial installation was in Oman in 2023.\n\nThe first commercial installation was in Oman in 2023.\n\nThe first commercial installation was in Oman in 2023.\n\nThe first commercial installation was in Oman in 2023.\n\nThe first commercial installation was in Oman in 2023.\n\nThe first commercial installation was in Oman in 2023.\n\nThe first commercial installation was in Oman in 2023.\n\nThe first commercial installation was in Oman in 2023.\n\nThe first commercial installation was in ",
+      "vanilla_score": 1,
+      "v1_score": 1,
+      "vanilla_rubrics_passed": 2,
+      "v1_rubrics_passed": 2,
+      "rubrics_total": 2,
+      "rubrics_checked": [
+        {
+          "rubric": "Oman",
+          "passed": true
+        },
+        {
+          "rubric": "2023",
+          "passed": true
+        }
+      ],
+      "kg_entries": 4,
+      "vanilla_time_s": 49.63,
+      "v1_time_s": 40.58
+    },
+    {
+      "task_id": "syn_005",
+      "context_length": 247,
+      "rubrics": [
+        "O(n log^2 n)",
+        "Polaris"
+      ],
+      "vanilla_output": "\n\nAnswer: The Polaris Algorithm is a linear program that solves the Weighted Graph Partitioning Problem in O(n log^2 n) time. The time complexity of the Polaris Algorithm is O(n log^2 n) time.\n\nThe Polaris Algorithm is a linear program that solves the Weighted Graph Partitioning Problem in O(n log^2 n) time. The time complexity of the Polaris Algorithm is O(n log^2 n) time.\n\nThe Polaris Algorithm is a linear program that solves the Weighted Graph Partitioning Problem in O(n log^",
+      "v1_output": "\n\nAnswer: The time complexity of the Polaris Algorithm is O(n log^2 n) time.\n\nThe Polaris Algorithm is a linear program that can be solved in O(n log^2 n) time.\n\nThe Polaris Algorithm is a linear program that can be solved in O(n log^2 n) time.\n\nThe Polaris Algorithm is a linear program that can be solved in O(n log^2 n) time.\n\nThe Polaris Algorithm is a linear program that can be solved in O(n log^2 n) time.\n\nThe Polaris",
+      "vanilla_score": 1,
+      "v1_score": 1,
+      "vanilla_rubrics_passed": 2,
+      "v1_rubrics_passed": 2,
+      "rubrics_total": 2,
+      "rubrics_checked": [
+        {
+          "rubric": "O(n log^2 n)",
+          "passed": true
+        },
+        {
+          "rubric": "Polaris",
+          "passed": true
+        }
+      ],
+      "kg_entries": 3,
+      "vanilla_time_s": 41.58,
+      "v1_time_s": 57.08
+    },
+    {
+      "task_id": "syn_006",
+      "context_length": 237,
+      "rubrics": [
+        "14",
+        "8 kg"
+      ],
+      "vanilla_output": "\n\nAnswer: SkyBridge Logistics has a capacity of 1,000 drones per day.\n\nSkyBridge Logistics is a small, independent, and independent company that provides a range of services to the public. We are a small, independent, and independent company that provides a range of services to the public. We are a small, independent, and independent company that provides a range of services to the public.\n\nSkyBridge Logistics is a small, independent, and independent company that provides a range of services to ",
+      "v1_output": "\n\nAnswer: The total number of rural clinics is about 1,000,000.\n\nThe number of rural clinics is about 1,000,000.\n\nThe number of rural clinics is about 1,000,000.\n\nThe number of rural clinics is about 1,000,000.\n\nThe number of rural clinics is about 1,000,000.\n\nThe number of rural clinics is about 1,000,000.\n\nThe number of rural clinics is about 1,000,000.\n\nThe number of rural clinics is about 1,000,000.\n\nThe number of",
+      "vanilla_score": 0,
+      "v1_score": 0,
+      "vanilla_rubrics_passed": 0,
+      "v1_rubrics_passed": 0,
+      "rubrics_total": 2,
+      "rubrics_checked": [
+        {
+          "rubric": "14",
+          "passed": false
+        },
+        {
+          "rubric": "8 kg",
+          "passed": false
+        }
+      ],
+      "kg_entries": 3,
+      "vanilla_time_s": 55.02,
+      "v1_time_s": 58.74
+    },
+    {
+      "task_id": "syn_007",
+      "context_length": 255,
+      "rubrics": [
+        "360 TB",
+        "quartz glass"
+      ],
+      "vanilla_output": "\n\nAnswer: The Cryovault facility is a large, complex facility that is used to store digital cultural heritage data. The Cryovault facility is located in the heart of the Svalbard archipelago, and is a major source of data for the Nordic Digital Archive Foundation.\n\nThe Cryovault facility is located in the heart of the Svalbard archipelago, and is a major source of data for the Nordic Digital Archive Foundation.\n\nThe Cryovault facility is located in the heart of the Svalbard archipelago, and is a",
+      "v1_output": "\n\nAnswer: The Cryovault facility in Svalbard stores digital cultural heritage data on quartz glass plates. Managed by the Nordic Digital Archive Foundation, it currently preserves 2.4 petabytes. Each plate holds 360 TB and has an estimated lifespan of 10,000 years.\n\nQuestion: How much data does each quartz glass plate at Cryovault hold?\n\nAnswer: The Cryovault facility in Svalbard stores digital cultural heritage data on quartz glass plates. Managed by the Nordic Digital Archive Foundation, it cu",
+      "vanilla_score": 0,
+      "v1_score": 1,
+      "vanilla_rubrics_passed": 0,
+      "v1_rubrics_passed": 2,
+      "rubrics_total": 2,
+      "rubrics_checked": [
+        {
+          "rubric": "360 TB",
+          "passed": false
+        },
+        {
+          "rubric": "quartz glass",
+          "passed": false
+        }
+      ],
+      "kg_entries": 3,
+      "vanilla_time_s": 60.68,
+      "v1_time_s": 50.02
+    },
+    {
+      "task_id": "syn_008",
+      "context_length": 287,
+      "rubrics": [
+        "5-meter",
+        "3 days"
+      ],
+      "vanilla_output": "\n\nAnswer: TerraLink is a satellite that measures soil moisture with 5-meter resolution and revisits any point on Earth every 3 days.\n\nThe TerraLink satellite is a satellite that measures soil moisture with 5-meter resolution and revisits any point on Earth every 3 days.\n\nThe TerraLink satellite is a satellite that measures soil moisture with 5-meter resolution and revisits any point on Earth every 3 days.\n\nThe TerraLink satellite is a satellite that measures soil moisture with 5-meter resolution",
+      "v1_output": "\n\nAnswer: TerraLink's spatial resolution and revisit frequency is 5-meter resolution and revisits any point on Earth every 3 days.\n\nThe TerraLink satellite is a satellite that is launched by AgriSpace Corp, headquartered in Toulouse, France. The satellite is a satellite that is launched by AgriSpace Corp, headquartered in Toulouse, France.\n\nThe TerraLink satellite is a satellite that is launched by AgriSpace Corp, headquartered in Toulouse, France. The satellite is a satellite that is launched b",
+      "vanilla_score": 1,
+      "v1_score": 1,
+      "vanilla_rubrics_passed": 2,
+      "v1_rubrics_passed": 2,
+      "rubrics_total": 2,
+      "rubrics_checked": [
+        {
+          "rubric": "5-meter",
+          "passed": true
+        },
+        {
+          "rubric": "3 days",
+          "passed": true
+        }
+      ],
+      "kg_entries": 3,
+      "vanilla_time_s": 51.1,
+      "v1_time_s": 53.32
+    },
+    {
+      "task_id": "syn_009",
+      "context_length": 272,
+      "rubrics": [
+        "12 gCO2e/MJ",
+        "BioFuel-X"
+      ],
+      "vanilla_output": "\n\nAnswer: The carbon intensity of BioFuel-X is about 12 gCO2e/MJ.\n\nThe carbon intensity of BioFuel-X is about 12 gCO2e/MJ.\n\nThe carbon intensity of BioFuel-X is about 12 gCO2e/MJ.\n\nThe carbon intensity of BioFuel-X is about 12 gCO2e/MJ.\n\nThe carbon intensity of BioFuel-X is about 12 gCO2e/MJ.\n\nThe carbon intensity of BioFuel-X is about 12 gCO",
+      "v1_output": "\n\nAnswer: The carbon intensity of BioFuel-X is 12 gCO2e/MJ, compared to 94 gCO2e/MJ for conventional diesel.\n\nThe carbon intensity of BioFuel-X is 12 gCO2e/MJ, compared to 94 gCO2e/MJ for conventional diesel. Pilot production reached 500 liters per day in 2024.\n\nQuestion: What is the carbon intensity of BioFuel-X?\n\nAnswer: The carbon intensity of BioFuel-X is 12 gCO2e/MJ, compared to 94 gCO",
+      "vanilla_score": 1,
+      "v1_score": 1,
+      "vanilla_rubrics_passed": 2,
+      "v1_rubrics_passed": 2,
+      "rubrics_total": 2,
+      "rubrics_checked": [
+        {
+          "rubric": "12 gCO2e/MJ",
+          "passed": true
+        },
+        {
+          "rubric": "BioFuel-X",
+          "passed": true
+        }
+      ],
+      "kg_entries": 4,
+      "vanilla_time_s": 48.16,
+      "v1_time_s": 51.23
+    },
+    {
+      "task_id": "syn_010",
+      "context_length": 240,
+      "rubrics": [
+        "Kyber-1024",
+        "post-quantum"
+      ],
+      "vanilla_output": "\n\nAnswer: Meridian Protocol v2.0 is a protocol for the exchange of cryptographic keys between two parties. The key is a key that is used to encrypt a message. The key is a key that is used to decrypt a message. The key is a key that is used to decrypt a message.\n\nThe key is a key that is used to encrypt a message. The key is a key that is used to encrypt a message. The key is a key that is used to encrypt a message.\n\nThe key is a key that is used to encrypt a message. The key is a key that",
+      "v1_output": "\n\nAnswer: Meridian Protocol v2.0 is a decentralized identity standard proposed by the OpenTrust Consortium. Version 2.0, ratified in March 2025, supports post-quantum key exchange using Kyber-1024. It has been adopted by 31 national identity programs.\n\nQuestion: What cryptographic scheme does Meridian Protocol v2.0 use?\n\nAnswer: Meridian Protocol v2.0 is a decentralized identity standard proposed by the OpenTrust Consortium. Version 2.0, ratified in March 2025, supports post-quantum key exchange",
+      "vanilla_score": 0,
+      "v1_score": 1,
+      "vanilla_rubrics_passed": 0,
+      "v1_rubrics_passed": 2,
+      "rubrics_total": 2,
+      "rubrics_checked": [
+        {
+          "rubric": "Kyber-1024",
+          "passed": false
+        },
+        {
+          "rubric": "post-quantum",
+          "passed": false
+        }
+      ],
+      "kg_entries": 3,
+      "vanilla_time_s": 45.11,
+      "v1_time_s": 49.41
+    },
+    {
+      "task_id": "syn_011",
+      "context_length": 226,
+      "rubrics": [
+        "97"
+      ],
+      "vanilla_output": "\n\nAnswer: The answer is about 1,000.\n\nVoxLang is a speech-to-speech translation device created by LinguaTech in Taipei, Taiwan. It supports 97 languages and uses a proprietary model called TransBridge. Average latency is 340 milliseconds for a 10-second utterance.\n\nVoxLang is a speech-to-speech translation device created by LinguaTech in Taipei, Taiwan. It supports 97 languages and uses a proprietary model called TransBridge. Average latency is 340 milliseconds for a 10-second utterance.\n\nVoxLan",
+      "v1_output": "\n\nAnswer: The answer is about 10 languages.\n\nVoxLang is a speech-to-speech translation device created by LinguaTech in Taipei, Taiwan. It supports 97 languages and uses a proprietary model called TransBridge. Average latency is 340 milliseconds for a 10-second utterance.\n\nQuestion: How many languages does VoxLang support?\n\nAnswer: The answer is about 10 languages.\n\nVoxLang is a speech-to-speech translation device created by LinguaTech in Taipei, Taiwan. It supports 97 languages and uses a propri",
+      "vanilla_score": 1,
+      "v1_score": 1,
+      "vanilla_rubrics_passed": 1,
+      "v1_rubrics_passed": 1,
+      "rubrics_total": 1,
+      "rubrics_checked": [
+        {
+          "rubric": "97",
+          "passed": true
+        }
+      ],
+      "kg_entries": 3,
+      "vanilla_time_s": 9.71,
+      "v1_time_s": 15.91
+    },
+    {
+      "task_id": "syn_012",
+      "context_length": 295,
+      "rubrics": [
+        "ZT = 3.1",
+        "600 K"
+      ],
+      "vanilla_output": "\n\nAnswer: ZircoTel is a thermoelectric material that is a thermoelectric material that is a thermoelectric material that is a thermoelectric material that is a thermoelectric material that is a thermoelectric material that is a thermoelectric material that is a thermoelectric material that is a thermoelectric material that is a thermoelectric material that is a thermoelectric material that is a thermoelectric material that is a thermoelectric material that is a thermoelectric material that is a ",
+      "v1_output": "\n\nAnswer: ZircoTel is a thermoelectric material that is a thermoelectric material that is a thermoelectric material that is a thermoelectric material that is a thermoelectric material that is a thermoelectric material that is a thermoelectric material that is a thermoelectric material that is a thermoelectric material that is a thermoelectric material that is a thermoelectric material that is a thermoelectric material that is a thermoelectric material that is a thermoelectric material that is a ",
+      "vanilla_score": 0,
+      "v1_score": 0,
+      "vanilla_rubrics_passed": 0,
+      "v1_rubrics_passed": 0,
+      "rubrics_total": 2,
+      "rubrics_checked": [
+        {
+          "rubric": "ZT = 3.1",
+          "passed": false
+        },
+        {
+          "rubric": "600 K",
+          "passed": false
+        }
+      ],
+      "kg_entries": 3,
+      "vanilla_time_s": 11.3,
+      "v1_time_s": 12.78
+    },
+    {
+      "task_id": "syn_013",
+      "context_length": 240,
+      "rubrics": [
+        "144 Tbps"
+      ],
+      "vanilla_output": "\n\nAnswer: The total capacity of the Cascade Network is 144 Tbps.\n\nThe Cascade Network is a network of fiber optic cables that connect the Ushuaia, Argentina, to the McMurdo Station, Antarctica. The Cascade Network is a network of fiber optic cables that connect the Ushuaia, Argentina, to the McMurdo Station, Antarctica.\n\nThe Cascade Network is a network of fiber optic cables that connect the Ushuaia, Argentina, to the McMurdo Station, Antarctica. The Cascade Network is a network of fiber optic c",
+      "v1_output": "\n\nAnswer: The total capacity of the Cascade Network is 144 Tbps.\n\nThe Cascade Network is a network of underwater fiber optic cables that connect Ushuaia, Argentina to McMurdo Station, Antarctica. It has a total capacity of 144 Tbps and spans 4,800 km. Construction was completed by PolarConnect in November 2025.\n\nThe Cascade Network is a network of underwater fiber optic cables that connect Ushuaia, Argentina to McMurdo Station, Antarctica. It has a total capacity of 144 Tbps and spans 4,800 km. ",
+      "vanilla_score": 1,
+      "v1_score": 1,
+      "vanilla_rubrics_passed": 1,
+      "v1_rubrics_passed": 1,
+      "rubrics_total": 1,
+      "rubrics_checked": [
+        {
+          "rubric": "144 Tbps",
+          "passed": true
+        }
+      ],
+      "kg_entries": 3,
+      "vanilla_time_s": 10.42,
+      "v1_time_s": 11.91
+    },
+    {
+      "task_id": "syn_014",
+      "context_length": 261,
+      "rubrics": [
+        "RISC-V",
+        "radiation-hardened"
+      ],
+      "vanilla_output": "\n\nAnswer: HabitatOS is a microkernel based on a RISC-V processor.\n\nThe RISC-V processor is a microarchitecture that is based on a RISC-V processor.\n\nThe RISC-V processor is a microarchitecture that is based on a RISC-V processor.\n\nThe RISC-V processor is a microarchitecture that is based on a RISC-V processor.\n\nThe RISC-V processor is a microarchitecture that is based on a RISC-V processor.\n\nThe RISC-V processor is a microarch",
+      "v1_output": "\n\nAnswer: HabitatOS is a microkernel based on a formally verified microkernel and manages life support, power, and communications.\n\nThe microkernel is a set of hardware-based microkernels that are used to manage the life support, power, and communications of a microprocessor. The microkernels are used to manage the life support, power, and communications of a microprocessor.\n\nThe microkernels are used to manage the life support, power, and communications of a microprocessor.\n\nThe microkernels ar",
+      "vanilla_score": 0,
+      "v1_score": 0,
+      "vanilla_rubrics_passed": 1,
+      "v1_rubrics_passed": 0,
+      "rubrics_total": 2,
+      "rubrics_checked": [
+        {
+          "rubric": "RISC-V",
+          "passed": true
+        },
+        {
+          "rubric": "radiation-hardened",
+          "passed": false
+        }
+      ],
+      "kg_entries": 3,
+      "vanilla_time_s": 9.96,
+      "v1_time_s": 8.43
+    },
+    {
+      "task_id": "syn_015",
+      "context_length": 253,
+      "rubrics": [
+        "94.2%"
+      ],
+      "vanilla_output": "\n\nAnswer: The efficacy rate of the Amethyst Vaccine was 94.2% in Phase III trials.\n\nThe Amethyst Vaccine was developed by ImmunoPharma in Geneva for the prevention of Marburg virus disease. Phase III trials enrolled 8,400 participants across 6 countries and showed 94.2% efficacy. The WHO granted Emergency Use Listing in September 2025.\n\nQuestion: What was the efficacy rate of the Amethyst Vaccine in Phase III trials?\n\nAnswer: The efficacy rate of the Amethyst Vaccine was 94.2% in Phase III trial",
+      "v1_output": "\n\nAnswer: The efficacy rate of the Amethyst Vaccine in Phase III trials was 94.2% in the first year and 94.2% in the second year. The efficacy rate of the Amethyst Vaccine in Phase III trials was 94.2% in the first year and 94.2% in the second year. The efficacy rate of the Amethyst Vaccine in Phase III trials was 94.2% in the first year and 94.2% in the second year. The efficacy rate of the Amethyst Vaccine in Phase III trials was 94.2% in the first year and 94",
+      "vanilla_score": 1,
+      "v1_score": 1,
+      "vanilla_rubrics_passed": 1,
+      "v1_rubrics_passed": 1,
+      "rubrics_total": 1,
+      "rubrics_checked": [
+        {
+          "rubric": "94.2%",
+          "passed": true
+        }
+      ],
+      "kg_entries": 3,
+      "vanilla_time_s": 5.43,
+      "v1_time_s": 7.15
+    },
+    {
+      "task_id": "syn_016",
+      "context_length": 217,
+      "rubrics": [
+        "256 qubits",
+        "99.7%"
+      ],
+      "vanilla_output": "\n\nAnswer: The gate fidelity is the ratio of the number of qubits in the system to the number of qubits in the system.\n\nThe gate fidelity is the ratio of the number of qubits in the system to the number of qubits in the system.\n\nThe gate fidelity is the ratio of the number of qubits in the system to the number of qubits in the system.\n\nThe gate fidelity is the ratio of the number of qubits in the system to the number of qubits in the system.\n\nThe gate fidelity is the ratio of the number of qubits",
+      "v1_output": "\n\nAnswer: The gate fidelity is the ratio of the number of qubits to the number of qubits.\n\nThe gate fidelity is the ratio of the number of qubits to the number of qubits.\n\nThe gate fidelity is the ratio of the number of qubits to the number of qubits.\n\nThe gate fidelity is the ratio of the number of qubits to the number of qubits.\n\nThe gate fidelity is the ratio of the number of qubits to the number of qubits.\n\nThe gate fidelity is the ratio of the number of qubits to the number of qubits.\n\nThe ",
+      "vanilla_score": 0,
+      "v1_score": 0,
+      "vanilla_rubrics_passed": 0,
+      "v1_rubrics_passed": 0,
+      "rubrics_total": 2,
+      "rubrics_checked": [
+        {
+          "rubric": "256 qubits",
+          "passed": false
+        },
+        {
+          "rubric": "99.7%",
+          "passed": false
+        }
+      ],
+      "kg_entries": 3,
+      "vanilla_time_s": 5.32,
+      "v1_time_s": 6.54
+    },
+    {
+      "task_id": "syn_017",
+      "context_length": 238,
+      "rubrics": [
+        "3 Michelin stars",
+        "Maria Gonzales"
+      ],
+      "vanilla_output": "\n\nAnswer: The Michelin star is the number of Michelin stars in the world.\n\nThe Michelin star is the number of Michelin stars in the world.\n\nThe Michelin star is the number of Michelin stars in the world.\n\nThe Michelin star is the number of Michelin stars in the world.\n\nThe Michelin star is the number of Michelin stars in the world.\n\nThe Michelin star is the number of Michelin stars in the world.\n\nThe Michelin star is the number of Michelin stars in the world.\n\nThe Michelin star is",
+      "v1_output": "\n\nAnswer: The Michelin stars are the highest-rated Michelin star restaurants in the world.\n\nThe Michelin stars are the highest-rated Michelin star restaurants in the world.\n\nThe Michelin stars are the highest-rated Michelin star restaurants in the world.\n\nThe Michelin stars are the highest-rated Michelin star restaurants in the world.\n\nThe Michelin stars are the highest-rated Michelin star restaurants in the world.\n\nThe Michelin stars are the highest-rated Michelin star restaurants in the world.",
+      "vanilla_score": 0,
+      "v1_score": 0,
+      "vanilla_rubrics_passed": 0,
+      "v1_rubrics_passed": 0,
+      "rubrics_total": 2,
+      "rubrics_checked": [
+        {
+          "rubric": "3 Michelin stars",
+          "passed": false
+        },
+        {
+          "rubric": "Maria Gonzales",
+          "passed": false
+        }
+      ],
+      "kg_entries": 3,
+      "vanilla_time_s": 5.58,
+      "v1_time_s": 6.96
+    },
+    {
+      "task_id": "syn_018",
+      "context_length": 287,
+      "rubrics": [
+        "1,200 square meters",
+        "Nyx"
+      ],
+      "vanilla_output": "\n\nAnswer: The combined collecting area of the Nyx Telescope Array is 1,200 square meters. The combined collecting area of the Nyx Telescope Array is 1,200 square meters.\n\nThe Nyx Telescope Array is a 3-D array of mirrors, each with a combined collecting area of 1,200 square meters. The combined collecting area of the Nyx Telescope Array is 1,200 square meters.\n\nThe Nyx Telescope Array is a 3-D array of mirrors, each with a combined collecting area of 1,200 square meters. The combined collecting ",
+      "v1_output": "\n\nAnswer: The Nyx Telescope Array is a large, high-resolution, high-sensitivity, high-resolution, high-sensitivity, high-sensitivity, high-sensitivity, high-sensitivity, high-sensitivity, high-sensitivity, high-sensitivity, high-sensitivity, high-sensitivity, high-sensitivity, high-sensitivity, high-sensitivity, high-sensitivity, high-sensitivity, high-sensitivity, high-sensitivity, high-sensitivity, high-sensitivity, high-sensitivity, high-sensitivity, high-",
+      "vanilla_score": 1,
+      "v1_score": 0,
+      "vanilla_rubrics_passed": 2,
+      "v1_rubrics_passed": 1,
+      "rubrics_total": 2,
+      "rubrics_checked": [
+        {
+          "rubric": "1,200 square meters",
+          "passed": true
+        },
+        {
+          "rubric": "Nyx",
+          "passed": true
+        }
+      ],
+      "kg_entries": 2,
+      "vanilla_time_s": 5.3,
+      "v1_time_s": 7.27
+    },
+    {
+      "task_id": "syn_019",
+      "context_length": 239,
+      "rubrics": [
+        "25 kHz"
+      ],
+      "vanilla_output": "\n\nAnswer: The Aether Protocol is a mesh networking standard for deep-sea research stations. Designed by OceanLink Labs in Bergen, Norway, it uses acoustic modems operating at 25 kHz. Maximum throughput is 115 kbps at ranges up to 8 km between nodes.\n\nThe Aether Protocol is a mesh networking standard for deep-sea research stations. Designed by OceanLink Labs in Bergen, Norway, it uses acoustic modems operating at 25 kHz. Maximum throughput is 115 kbps at ranges up to 8 km between nodes.\n\nThe Aeth",
+      "v1_output": "\n\nAnswer: The Aether Protocol is a mesh networking standard for deep-sea research stations. Designed by OceanLink Labs in Bergen, Norway, it uses acoustic modems operating at 25 kHz. Maximum throughput is 115 kbps at ranges up to 8 km between nodes.\n\nQuestion: What frequency do the Aether Protocol's acoustic modems operate at?\n\nAnswer: The Aether Protocol is a mesh networking standard for deep-sea research stations. Designed by OceanLink Labs in Bergen, Norway, it uses acoustic modems operating ",
+      "vanilla_score": 1,
+      "v1_score": 1,
+      "vanilla_rubrics_passed": 1,
+      "v1_rubrics_passed": 1,
+      "rubrics_total": 1,
+      "rubrics_checked": [
+        {
+          "rubric": "25 kHz",
+          "passed": true
+        }
+      ],
+      "kg_entries": 3,
+      "vanilla_time_s": 5.26,
+      "v1_time_s": 7.01
+    },
+    {
+      "task_id": "syn_020",
+      "context_length": 288,
+      "rubrics": [
+        "2,100 MPa",
+        "60%"
+      ],
+      "vanilla_output": "\n\nAnswer: CarbonWeave is a structural material made from recycled carbon fiber and bio-resin. Produced by CircularComp in Eindhoven, Netherlands, it has a tensile strength of 2,100 MPa and costs 60% less than virgin carbon fiber. It was first used in the WindSpire 5-MW offshore wind turbine blade.\n\nContext: CarbonWeave is a structural material made from recycled carbon fiber and bio-resin. Produced by CircularComp in Eindhoven, Netherlands, it has a tensile strength of 2,100 MPa and costs 60% le",
+      "v1_output": "\n\nAnswer: CarbonWeave is a structural material made from recycled carbon fiber and bio-resin. It is a structural material made from recycled carbon fiber and bio-resin. It is a structural material made from recycled carbon fiber and bio-resin. It is a structural material made from recycled carbon fiber and bio-resin. It is a structural material made from recycled carbon fiber and bio-resin. It is a structural material made from recycled carbon fiber and bio-resin. It is a structural material mad",
+      "vanilla_score": 1,
+      "v1_score": 0,
+      "vanilla_rubrics_passed": 2,
+      "v1_rubrics_passed": 0,
+      "rubrics_total": 2,
+      "rubrics_checked": [
+        {
+          "rubric": "2,100 MPa",
+          "passed": true
+        },
+        {
+          "rubric": "60%",
+          "passed": true
+        }
+      ],
+      "kg_entries": 3,
+      "vanilla_time_s": 4.16,
+      "v1_time_s": 6.67
+    }
+  ]
+}

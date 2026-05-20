@@ -1,0 +1,317 @@
+{
+  "config": {
+    "model_id": "EleutherAI/pythia-160m",
+    "tasks": [
+      "bbeh_buggy_tables",
+      "bbeh_causal_understanding",
+      "bbeh_word_sorting"
+    ],
+    "limit": 5,
+    "retrieval_mode": "direct",
+    "elapsed_seconds": 1042.3,
+    "date": "2026-05-19 00:37:32"
+  },
+  "vanilla": {
+    "bbeh_buggy_tables": [
+      {
+        "task": "bbeh_buggy_tables",
+        "example_idx": 0,
+        "input": "I have a table with 36 rows (including the header) and 18 columns. The table was converted to markdown format as follows:\n\n| date |num_steps|study_minutes|exercise_minutes|sleep_minutes|bed_time|num_m...",
+        "target": "404.0",
+        "predicted": "I have a table with a table with a table with a table with a table with a table with a table with a table with a table with a table with a table with a table with a table with a table with a table with a table with a table with a table with a table with a table with a table with a table with a table with a table with a table with a table with a table with a table with a table with a table with a table with a table with a table with a table with a table with a table with a table with a table with a table with a table with a table with a table with a table with a table with a table with a table with a table with a table with a table with a table with a table with a table with a table with a table with a table with a table with a table with a table with a table with a table with a table with a table with a table with a table with a table with a table with a table with a table with a table with a table with a table with a table with a table with a table with a table with a table with a table with a table with a table with a table with a table with a table with a table with",
+        "raw_output": "\nA:\n\nI have a table with a table with a table with a table with a table with a table with a table with a table with a table with a table with a table with a table with a table with a table with a table with a table with a table with a table with a table with a table with a table with a table with a table with a table with a table with a table with a table with a table with a table with a table with a table with a table with a table with a table with a table with a table with a table with a table",
+        "correct": false
+      },
+      {
+        "task": "bbeh_buggy_tables",
+        "example_idx": 1,
+        "input": "I have a table with 26 rows (including the header) and 18 columns. The table was converted to markdown format as follows:\n\n| date |num_steps|study_minutes|exercise_minutes|sleep_minutes|bed_time|num_m...",
+        "target": "67.75",
+        "predicted": "The problem is that you are using a table",
+        "raw_output": "\nA:\n\nI think the problem is that you are using a table with a lot of rows.\nThe problem is that you are using a table with a lot of rows.\nThe problem is that you are using a table with a lot of rows.\nThe problem is that you are using a table with a lot of rows.\nThe problem is that you are using a table with a lot of rows.\nThe problem is that you are using a table with a lot of rows.\nThe problem is that you are using a table with a lot of rows.\nThe problem is that you are using a table with a lot ",
+        "correct": false
+      },
+      {
+        "task": "bbeh_buggy_tables",
+        "example_idx": 2,
+        "input": "I have a table with 28 rows (including the header) and 18 columns. The table was converted to markdown format as follows:\n\n| date |num_steps|study_minutes|exercise_minutes|sleep_minutes|bed_time|num_m...",
+        "target": "2.18",
+        "predicted": "The problem is that you are not using a table with a",
+        "raw_output": "\nA:\n\nI think the problem is that you are using a table with a lot of rows.\nThe problem is that you are not using a table with a lot of rows.\nThe problem is that you are not using a table with a lot of rows.\nThe problem is that you are not using a table with a lot of rows.\nThe problem is that you are not using a table with a lot of rows.\nThe problem is that you are not using a table with a lot of rows.\nThe problem is that you are not using a table with a lot of rows.\nThe problem is that you are n",
+        "correct": false
+      },
+      {
+        "task": "bbeh_buggy_tables",
+        "example_idx": 3,
+        "input": "I have a table with 32 rows (including the header) and 18 columns. The table was converted to markdown format as follows:\n\n| date |num_steps|study_minutes|exercise_minutes|sleep_minutes|bed_time|num_m...",
+        "target": "2.0",
+        "predicted": "The second column",
+        "raw_output": "\nA:\n\nI think you are looking for the following:\n\nThe first column of the table is the number of days the week is Monday and the number of meetings is greater than 2.\nThe second column of the table is the number of days the day is Monday and the number of meetings is greater than 2.\nThe third column of the table is the number of days the day is Monday and the number of meetings is greater than 2.\n\nThe first column of the table is the number of days the day is Monday and the number of meetings is ",
+        "correct": false
+      },
+      {
+        "task": "bbeh_buggy_tables",
+        "example_idx": 4,
+        "input": "I have a table with 33 rows (including the header) and 18 columns. The table was saved in a row-major format as follows:\n\n[date, num_steps, study_minutes, exercise_minutes, sleep_minutes, bed_time, nu...",
+        "target": "6.94",
+        "predicted": "()",
+        "raw_output": "I,\n\nI,\n\n\n\n\n\n\n\n\n\n\n\nand the data, and the data, and the data_ and the data_1, and I.\n\n(s, and I.\nname,\n\n\n\"\n1\n\n\"\n\"]\n]\n\n]\n,\n\n\n]\n]\n\n]\n]\n]\n]\n\n,\n\n\"\n]\n\"\n\n\"\n\"\n1,\n\n, and,\n\n]\n]\n]\n\n]\n]\n\n]\n]\n\n]\n]\n\n]\n\n]\n\n]\n\n]\n\n\n\n]\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n-1,\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n()\n\n\n\n\n\n\n\n\n\n",
+        "correct": false
+      }
+    ],
+    "bbeh_causal_understanding": [
+      {
+        "task": "bbeh_causal_understanding",
+        "example_idx": 0,
+        "input": "Question: Lauren and Jane work for the same company. They each need to use a computer for work sometimes. Unfortunately, the computer isn't very powerful. If two people are logged on at the same time,...",
+        "target": "Yes",
+        "predicted": "The problem",
+        "raw_output": "\nA:\n\nI think the problem is that the computer is not a good idea.\nThe problem is that the computer is not a good idea.\nThe problem is that the computer is not a good idea.\nThe problem is that the computer is not a good idea.\nThe problem is that the computer is not a good idea.\nThe problem is that the computer is not a good idea.\nThe problem is that the computer is not a good idea.\nThe problem is that the computer is not a good idea.\nThe problem is that the computer is not a good idea.\nThe proble",
+        "correct": false
+      },
+      {
+        "task": "bbeh_causal_understanding",
+        "example_idx": 1,
+        "input": "Question: Lauren and Jane work for the same company. They each need to use a computer for work sometimes. Unfortunately, the computer isn't very powerful. If two people are logged on at the same time,...",
+        "target": "Yes",
+        "predicted": "The computer is not a",
+        "raw_output": "\nA:\n\nI think the problem is that the computer is not a good choice for the day.\nThe computer is not a good choice for the day.\nThe computer is not a good choice for the day.\nThe computer is not a good choice for the day.\nThe computer is not a good choice for the day.\nThe computer is not a good choice for the day.\nThe computer is not a good choice for the day.\nThe computer is not a good choice for the day.\nThe computer is not a good choice for the day.\nThe computer is not a good choice for the da",
+        "correct": false
+      },
+      {
+        "task": "bbeh_causal_understanding",
+        "example_idx": 2,
+        "input": "Question: The receptionist in the philosophy department keeps her desk stocked with pens. The administrative assistants are allowed to take the pens, but faculty members are supposed to buy their own....",
+        "target": "Yes",
+        "predicted": "I think the problem is that the faculty",
+        "raw_output": "\nA:\n\nI think the problem is that the faculty members are not allowed to take the pens.\nThe faculty members are supposed to buy their own.\n\nA:\n\nI think the problem is that the faculty members are not allowed to take the pens.\n\nI think the problem is that the faculty members are not allowed to take the pens.\n\nI think the problem is that the faculty members are not allowed to take the pens.\n\nI think the problem is that the faculty members are not allowed to take the pens.\n\nI think the problem is th",
+        "correct": false
+      },
+      {
+        "task": "bbeh_causal_understanding",
+        "example_idx": 3,
+        "input": "Question: The receptionist in the philosophy department keeps her desk stocked with pens. The administrative assistants are allowed to take the pens, but faculty members are supposed to buy their own....",
+        "target": "No",
+        "predicted": "The problem is that the receptionist is not",
+        "raw_output": "\nA:\n\nI think the problem is that the receptionist is not allowed to take the pens.\nThe problem is that the receptionist is not allowed to take the pens.\nThe problem is that the receptionist is not allowed to take the pens.\nThe problem is that the receptionist is not allowed to take the pens.\nThe problem is that the receptionist is not allowed to take the pens.\nThe problem is that the receptionist is not allowed to take the pens.\nThe problem is that the receptionist is not allowed to take the pen",
+        "correct": true
+      },
+      {
+        "task": "bbeh_causal_understanding",
+        "example_idx": 4,
+        "input": "Question: Claire's parents bought her an old computer. Claire uses it for schoolwork, but her brother Daniel sometimes logs on to play games. Claire has told Daniel, \\\"Please don't log on to my comput...",
+        "target": "Yes",
+        "predicted": "yes",
+        "raw_output": "\nA:\n\nI think the answer is yes.\n\nA:\n\nI think the answer is no.\n\nA:\n\nI think the answer is yes.\n\nA:\n\nI think the answer is no.\n\nA:\n\nI think the answer is yes.\n\nA:\n\nI think the answer is yes.\n\nA:\n\nI think the answer is yes.\n\nA:\n\nI think the answer is yes.\n\nA:\n\nI think the answer is yes.\n\nA:\n\nI think the answer is yes.\n\nA:\n\nI think the answer is yes.\n\nA:\n\nI think the answer is yes.\n\nA:\n\nI think the answer is yes.\n\nA:\n\nI think the answer is yes.\n\nA:\n\nI think the answer is yes.\n\nA:\n\nI think the answe",
+        "correct": true
+      }
+    ],
+    "bbeh_word_sorting": [
+      {
+        "task": "bbeh_word_sorting",
+        "example_idx": 0,
+        "input": "\nYou are an expert in word sorting. You will be provided with a list of words and the steps taken, in the form of thoughts, to arrange them in alphabetical order.\nYour job is to identify the first ste...",
+        "target": "2",
+        "predicted": "The second letter: \"b\" (2). \"stimuli\": \"s\" (19). \"tinny\": \"t\" (20). \"acton\": \"a\" (1). \"beard\": \"e\" (5). \"beard\": \"e\" (5). \"gardner\": \"g\" (7). \"posit\": \"p\" (16). \"thinnish\": \"t\" (20). \"polymerase\": \"p\" (16). \"markovian\": \"m\" (13). \"trachea\": \"t\" (20). \"easy\": \"a\"",
+        "raw_output": "\nA:\n\nI think you are looking for the first letter of the words in the list.\nThe first letter: \"bragging\": \"b\" (2). \"stimuli\": \"s\" (19). \"tinny\": \"t\" (20). \"acton\": \"a\" (1). \"easy\": \"a\" (1). \"garden\": \"d\" (4). \"gardner\": \"g\" (7). \"perjure\": \"p\" (16). \"beard\": \"e\" (5). \"bragging\": \"r\" (18).\nThe second letter: \"b\" (2). \"stimuli\": \"s\" (19). \"tinny\": \"t\" (20). \"acton\": \"a\" (1). \"beard\": \"e\" (5). \"beard\": \"e\" (5). \"gardner\": \"g\" (7). \"posit\": \"p\" (16). \"thinnish\": \"t\" (20). \"polymerase\": \"p\" (16). \"ma",
+        "correct": true
+      },
+      {
+        "task": "bbeh_word_sorting",
+        "example_idx": 1,
+        "input": "Consider a new alphabet whose letters have the same order as the English alphabet, except that j and p are the first two letters. Sort the following words with the new alphabet and separate them with ...",
+        "target": "justifications, pristine, pvc, allot, chauncey, clergymen, coachmen, coddington, companion, demonstrations, disenfranchisement, embark, fatten, gazpacho, granular, hobble, manipulations, manipulations, murk, muslim, niggle, singlet, threefold, too, yeats",
+        "predicted": "A:",
+        "raw_output": "\nA:\n\nI think you are looking for a way to do this.\n\nA:\n\nI think you are looking for a way to do this.\n\nA:\n\nI think you are looking for a way to do this.\n\nA:\n\nI think you are looking for a way to do this.\n\nA:\n\nI think you are looking for a way to do this.\n\nA:\n\nI think you are looking for a way to do this.\n\nA:\n\nI think you are looking for a way to do this.\n\nA:\n\nI think you are looking for a way to do this.\n\nA:\n\nI think you are looking for a way to do this.\n\nA:\n\nI think you are looking for a way to",
+        "correct": false
+      },
+      {
+        "task": "bbeh_word_sorting",
+        "example_idx": 2,
+        "input": "Consider a new alphabet whose letters have the same order as the English alphabet, except that x is the last letter. Sort the following words with the new alphabet and separate them with comma: oversi...",
+        "target": "administrations, blest, buxton, collaborations, consternate, institutionalization, manipulations, oversimplifications, proximity, quizzes, sound, tariff, xerxes",
+        "predicted": "A:",
+        "raw_output": "\nA:\n\nI think you are looking for a way to do this.\n\nA:\n\nI think you are looking for a way to do this.\n\nA:\n\nI think you are looking for a way to do this.\n\nA:\n\nI think you are looking for a way to do this.\n\nA:\n\nI think you are looking for a way to do this.\n\nA:\n\nI think you are looking for a way to do this.\n\nA:\n\nI think you are looking for a way to do this.\n\nA:\n\nI think you are looking for a way to do this.\n\nA:\n\nI think you are looking for a way to do this.\n\nA:\n\nI think you are looking for a way to",
+        "correct": false
+      },
+      {
+        "task": "bbeh_word_sorting",
+        "example_idx": 3,
+        "input": "Consider a new alphabet whose letters have the same order as the English alphabet, except that f and c are the last two letters. Sort the following words with the new alphabet and separate them with c...",
+        "target": "blythe, bombproof, damn, diagnose, honeybee, interpretations, justifications, maharaja, misrepresentations, personifications, pore, solicit, swipe, scalp, fluorine, code, congratulations, corpulent, cytolysis",
+        "predicted": "# The final",
+        "raw_output": "\nA:\n\nI think you are looking for a way to do this.\nYou can use the following code:\n#!/usr/bin/env python\n\ndef answer(x):\n    print(x)\n\nprint(answer)\n\n# The final answer is: <answer>\n\n# The final answer is: <answer>\n\n# The final answer is: <answer>\n\n# The final answer is: <answer>\n\n# The final answer is: <answer>\n\n# The final answer is: <answer>\n\n# The final answer is: <answer>\n\n# The final answer is: <answer>\n\n# The final answer is: <answer>\n\n# The final answer is: <answer>\n\n# The final answer i",
+        "correct": false
+      },
+      {
+        "task": "bbeh_word_sorting",
+        "example_idx": 4,
+        "input": "Consider a new alphabet whose letters have the same order as the English alphabet, except that c and m are the first two letters. Sort the following words with the new alphabet and separate them with ...",
+        "target": "categorizations, chattel, communications, conner, melancholy, afloat, apostasy, bechtel, ferment, grosbeak, hendrickson, indonesia, industrialization, jacm, lanthanide, oversimplifications, personifications, quark, scavenge, strove, vibrate",
+        "predicted": "std::vector<int> c17",
+        "raw_output": "\nA:\n\nI think you are looking for a way to do this.\nYou can use the following code:\n#include <iostream>\n#include <string>\n#include <vector>\n\nint main()\n{\n    std::vector<int> v;\n    std::vector<int> c;\n    std::vector<int> m;\n    std::vector<int> c2;\n    std::vector<int> c3;\n    std::vector<int> c4;\n    std::vector<int> c5;\n    std::vector<int> c6;\n    std::vector<int> c7;\n    std::vector<int> c8;\n    std::vector<int> c9;\n    std::vector<int> c10;\n    std::vector<int> c11;\n    std::vector<int> c1",
+        "correct": false
+      }
+    ]
+  },
+  "v1_empty_kg": {
+    "bbeh_buggy_tables": [
+      {
+        "task": "bbeh_buggy_tables",
+        "example_idx": 0,
+        "input": "I have a table with 36 rows (including the header) and 18 columns. The table was converted to markdown format as follows:\n\n| date |num_steps|study_minutes|exercise_minutes|sleep_minutes|bed_time|num_m...",
+        "target": "404.0",
+        "predicted": "I have a table with a table with a table with a table with a table with a table with a table with a table with a table with a table with a table with a table with a table with a table with a table with a table with a table with a table with a table with a table with a table with a table with a table with a table with a table with a table with a table with a table with a table with a table with a table with a table with a table with a table with a table with a table with a table with a table with a table with a table with a table with a table with a table with a table with a table with a table with a table with a table with a table with a table with a table with a table with a table with a table with a table with a table with a table with a table with a table with a table with a table with a table with a table with a table with a table with a table with a table with a table with a table with a table with a table with a table with a table with a table with a table with a table with a table with a table with a table with a table with a table with a table with a table with",
+        "raw_output": "\nA:\n\nI have a table with a table with a table with a table with a table with a table with a table with a table with a table with a table with a table with a table with a table with a table with a table with a table with a table with a table with a table with a table with a table with a table with a table with a table with a table with a table with a table with a table with a table with a table with a table with a table with a table with a table with a table with a table with a table with a table",
+        "correct": false
+      },
+      {
+        "task": "bbeh_buggy_tables",
+        "example_idx": 1,
+        "input": "I have a table with 26 rows (including the header) and 18 columns. The table was converted to markdown format as follows:\n\n| date |num_steps|study_minutes|exercise_minutes|sleep_minutes|bed_time|num_m...",
+        "target": "67.75",
+        "predicted": "The problem is that you are using a table",
+        "raw_output": "\nA:\n\nI think the problem is that you are using a table with a lot of rows.\nThe problem is that you are using a table with a lot of rows.\nThe problem is that you are using a table with a lot of rows.\nThe problem is that you are using a table with a lot of rows.\nThe problem is that you are using a table with a lot of rows.\nThe problem is that you are using a table with a lot of rows.\nThe problem is that you are using a table with a lot of rows.\nThe problem is that you are using a table with a lot ",
+        "correct": false
+      },
+      {
+        "task": "bbeh_buggy_tables",
+        "example_idx": 2,
+        "input": "I have a table with 28 rows (including the header) and 18 columns. The table was converted to markdown format as follows:\n\n| date |num_steps|study_minutes|exercise_minutes|sleep_minutes|bed_time|num_m...",
+        "target": "2.18",
+        "predicted": "The problem is that you are not using a table with a",
+        "raw_output": "\nA:\n\nI think the problem is that you are using a table with a lot of rows.\nThe problem is that you are not using a table with a lot of rows.\nThe problem is that you are not using a table with a lot of rows.\nThe problem is that you are not using a table with a lot of rows.\nThe problem is that you are not using a table with a lot of rows.\nThe problem is that you are not using a table with a lot of rows.\nThe problem is that you are not using a table with a lot of rows.\nThe problem is that you are n",
+        "correct": false
+      },
+      {
+        "task": "bbeh_buggy_tables",
+        "example_idx": 3,
+        "input": "I have a table with 32 rows (including the header) and 18 columns. The table was converted to markdown format as follows:\n\n| date |num_steps|study_minutes|exercise_minutes|sleep_minutes|bed_time|num_m...",
+        "target": "2.0",
+        "predicted": "The second column",
+        "raw_output": "\nA:\n\nI think you are looking for the following:\n\nThe first column of the table is the number of days the week is Monday and the number of meetings is greater than 2.\nThe second column of the table is the number of days the day is Monday and the number of meetings is greater than 2.\nThe third column of the table is the number of days the day is Monday and the number of meetings is greater than 2.\n\nThe first column of the table is the number of days the day is Monday and the number of meetings is ",
+        "correct": false
+      },
+      {
+        "task": "bbeh_buggy_tables",
+        "example_idx": 4,
+        "input": "I have a table with 33 rows (including the header) and 18 columns. The table was saved in a row-major format as follows:\n\n[date, num_steps, study_minutes, exercise_minutes, sleep_minutes, bed_time, nu...",
+        "target": "6.94",
+        "predicted": "()",
+        "raw_output": "I,\n\nI,\n\n\n\n\n\n\n\n\n\n\n\nand the data, and the data, and the data_ and the data_1, and I.\n\n(s, and I.\nname,\n\n\n\"\n1\n\n\"\n\"]\n]\n\n]\n,\n\n\n]\n]\n\n]\n]\n]\n]\n\n,\n\n\"\n]\n\"\n\n\"\n\"\n1,\n\n, and,\n\n]\n]\n]\n\n]\n]\n\n]\n]\n\n]\n]\n\n]\n\n]\n\n]\n\n]\n\n\n\n]\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n-1,\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n()\n\n\n\n\n\n\n\n\n\n",
+        "correct": false
+      }
+    ],
+    "bbeh_causal_understanding": [
+      {
+        "task": "bbeh_causal_understanding",
+        "example_idx": 0,
+        "input": "Question: Lauren and Jane work for the same company. They each need to use a computer for work sometimes. Unfortunately, the computer isn't very powerful. If two people are logged on at the same time,...",
+        "target": "Yes",
+        "predicted": "The problem",
+        "raw_output": "\nA:\n\nI think the problem is that the computer is not a good idea.\nThe problem is that the computer is not a good idea.\nThe problem is that the computer is not a good idea.\nThe problem is that the computer is not a good idea.\nThe problem is that the computer is not a good idea.\nThe problem is that the computer is not a good idea.\nThe problem is that the computer is not a good idea.\nThe problem is that the computer is not a good idea.\nThe problem is that the computer is not a good idea.\nThe proble",
+        "correct": false
+      },
+      {
+        "task": "bbeh_causal_understanding",
+        "example_idx": 1,
+        "input": "Question: Lauren and Jane work for the same company. They each need to use a computer for work sometimes. Unfortunately, the computer isn't very powerful. If two people are logged on at the same time,...",
+        "target": "Yes",
+        "predicted": "The computer is not a",
+        "raw_output": "\nA:\n\nI think the problem is that the computer is not a good choice for the day.\nThe computer is not a good choice for the day.\nThe computer is not a good choice for the day.\nThe computer is not a good choice for the day.\nThe computer is not a good choice for the day.\nThe computer is not a good choice for the day.\nThe computer is not a good choice for the day.\nThe computer is not a good choice for the day.\nThe computer is not a good choice for the day.\nThe computer is not a good choice for the da",
+        "correct": false
+      },
+      {
+        "task": "bbeh_causal_understanding",
+        "example_idx": 2,
+        "input": "Question: The receptionist in the philosophy department keeps her desk stocked with pens. The administrative assistants are allowed to take the pens, but faculty members are supposed to buy their own....",
+        "target": "Yes",
+        "predicted": "I think the problem is that the faculty",
+        "raw_output": "\nA:\n\nI think the problem is that the faculty members are not allowed to take the pens.\nThe faculty members are supposed to buy their own.\n\nA:\n\nI think the problem is that the faculty members are not allowed to take the pens.\n\nI think the problem is that the faculty members are not allowed to take the pens.\n\nI think the problem is that the faculty members are not allowed to take the pens.\n\nI think the problem is that the faculty members are not allowed to take the pens.\n\nI think the problem is th",
+        "correct": false
+      },
+      {
+        "task": "bbeh_causal_understanding",
+        "example_idx": 3,
+        "input": "Question: The receptionist in the philosophy department keeps her desk stocked with pens. The administrative assistants are allowed to take the pens, but faculty members are supposed to buy their own....",
+        "target": "No",
+        "predicted": "The problem is that the receptionist is not",
+        "raw_output": "\nA:\n\nI think the problem is that the receptionist is not allowed to take the pens.\nThe problem is that the receptionist is not allowed to take the pens.\nThe problem is that the receptionist is not allowed to take the pens.\nThe problem is that the receptionist is not allowed to take the pens.\nThe problem is that the receptionist is not allowed to take the pens.\nThe problem is that the receptionist is not allowed to take the pens.\nThe problem is that the receptionist is not allowed to take the pen",
+        "correct": true
+      },
+      {
+        "task": "bbeh_causal_understanding",
+        "example_idx": 4,
+        "input": "Question: Claire's parents bought her an old computer. Claire uses it for schoolwork, but her brother Daniel sometimes logs on to play games. Claire has told Daniel, \\\"Please don't log on to my comput...",
+        "target": "Yes",
+        "predicted": "yes",
+        "raw_output": "\nA:\n\nI think the answer is yes.\n\nA:\n\nI think the answer is no.\n\nA:\n\nI think the answer is yes.\n\nA:\n\nI think the answer is no.\n\nA:\n\nI think the answer is yes.\n\nA:\n\nI think the answer is yes.\n\nA:\n\nI think the answer is yes.\n\nA:\n\nI think the answer is yes.\n\nA:\n\nI think the answer is yes.\n\nA:\n\nI think the answer is yes.\n\nA:\n\nI think the answer is yes.\n\nA:\n\nI think the answer is yes.\n\nA:\n\nI think the answer is yes.\n\nA:\n\nI think the answer is yes.\n\nA:\n\nI think the answer is yes.\n\nA:\n\nI think the answe",
+        "correct": true
+      }
+    ],
+    "bbeh_word_sorting": [
+      {
+        "task": "bbeh_word_sorting",
+        "example_idx": 0,
+        "input": "\nYou are an expert in word sorting. You will be provided with a list of words and the steps taken, in the form of thoughts, to arrange them in alphabetical order.\nYour job is to identify the first ste...",
+        "target": "2",
+        "predicted": "The second letter: \"b\" (2). \"stimuli\": \"s\" (19). \"tinny\": \"t\" (20). \"acton\": \"a\" (1). \"beard\": \"e\" (5). \"beard\": \"e\" (5). \"gardner\": \"g\" (7). \"posit\": \"p\" (16). \"thinnish\": \"t\" (20). \"polymerase\": \"p\" (16). \"markovian\": \"m\" (13). \"trachea\": \"t\" (20). \"easy\": \"a\"",
+        "raw_output": "\nA:\n\nI think you are looking for the first letter of the words in the list.\nThe first letter: \"bragging\": \"b\" (2). \"stimuli\": \"s\" (19). \"tinny\": \"t\" (20). \"acton\": \"a\" (1). \"easy\": \"a\" (1). \"garden\": \"d\" (4). \"gardner\": \"g\" (7). \"perjure\": \"p\" (16). \"beard\": \"e\" (5). \"bragging\": \"r\" (18).\nThe second letter: \"b\" (2). \"stimuli\": \"s\" (19). \"tinny\": \"t\" (20). \"acton\": \"a\" (1). \"beard\": \"e\" (5). \"beard\": \"e\" (5). \"gardner\": \"g\" (7). \"posit\": \"p\" (16). \"thinnish\": \"t\" (20). \"polymerase\": \"p\" (16). \"ma",
+        "correct": true
+      },
+      {
+        "task": "bbeh_word_sorting",
+        "example_idx": 1,
+        "input": "Consider a new alphabet whose letters have the same order as the English alphabet, except that j and p are the first two letters. Sort the following words with the new alphabet and separate them with ...",
+        "target": "justifications, pristine, pvc, allot, chauncey, clergymen, coachmen, coddington, companion, demonstrations, disenfranchisement, embark, fatten, gazpacho, granular, hobble, manipulations, manipulations, murk, muslim, niggle, singlet, threefold, too, yeats",
+        "predicted": "A:",
+        "raw_output": "\nA:\n\nI think you are looking for a way to do this.\n\nA:\n\nI think you are looking for a way to do this.\n\nA:\n\nI think you are looking for a way to do this.\n\nA:\n\nI think you are looking for a way to do this.\n\nA:\n\nI think you are looking for a way to do this.\n\nA:\n\nI think you are looking for a way to do this.\n\nA:\n\nI think you are looking for a way to do this.\n\nA:\n\nI think you are looking for a way to do this.\n\nA:\n\nI think you are looking for a way to do this.\n\nA:\n\nI think you are looking for a way to",
+        "correct": false
+      },
+      {
+        "task": "bbeh_word_sorting",
+        "example_idx": 2,
+        "input": "Consider a new alphabet whose letters have the same order as the English alphabet, except that x is the last letter. Sort the following words with the new alphabet and separate them with comma: oversi...",
+        "target": "administrations, blest, buxton, collaborations, consternate, institutionalization, manipulations, oversimplifications, proximity, quizzes, sound, tariff, xerxes",
+        "predicted": "A:",
+        "raw_output": "\nA:\n\nI think you are looking for a way to do this.\n\nA:\n\nI think you are looking for a way to do this.\n\nA:\n\nI think you are looking for a way to do this.\n\nA:\n\nI think you are looking for a way to do this.\n\nA:\n\nI think you are looking for a way to do this.\n\nA:\n\nI think you are looking for a way to do this.\n\nA:\n\nI think you are looking for a way to do this.\n\nA:\n\nI think you are looking for a way to do this.\n\nA:\n\nI think you are looking for a way to do this.\n\nA:\n\nI think you are looking for a way to",
+        "correct": false
+      },
+      {
+        "task": "bbeh_word_sorting",
+        "example_idx": 3,
+        "input": "Consider a new alphabet whose letters have the same order as the English alphabet, except that f and c are the last two letters. Sort the following words with the new alphabet and separate them with c...",
+        "target": "blythe, bombproof, damn, diagnose, honeybee, interpretations, justifications, maharaja, misrepresentations, personifications, pore, solicit, swipe, scalp, fluorine, code, congratulations, corpulent, cytolysis",
+        "predicted": "# The final",
+        "raw_output": "\nA:\n\nI think you are looking for a way to do this.\nYou can use the following code:\n#!/usr/bin/env python\n\ndef answer(x):\n    print(x)\n\nprint(answer)\n\n# The final answer is: <answer>\n\n# The final answer is: <answer>\n\n# The final answer is: <answer>\n\n# The final answer is: <answer>\n\n# The final answer is: <answer>\n\n# The final answer is: <answer>\n\n# The final answer is: <answer>\n\n# The final answer is: <answer>\n\n# The final answer is: <answer>\n\n# The final answer is: <answer>\n\n# The final answer i",
+        "correct": false
+      },
+      {
+        "task": "bbeh_word_sorting",
+        "example_idx": 4,
+        "input": "Consider a new alphabet whose letters have the same order as the English alphabet, except that c and m are the first two letters. Sort the following words with the new alphabet and separate them with ...",
+        "target": "categorizations, chattel, communications, conner, melancholy, afloat, apostasy, bechtel, ferment, grosbeak, hendrickson, indonesia, industrialization, jacm, lanthanide, oversimplifications, personifications, quark, scavenge, strove, vibrate",
+        "predicted": "std::vector<int> c17",
+        "raw_output": "\nA:\n\nI think you are looking for a way to do this.\nYou can use the following code:\n#include <iostream>\n#include <string>\n#include <vector>\n\nint main()\n{\n    std::vector<int> v;\n    std::vector<int> c;\n    std::vector<int> m;\n    std::vector<int> c2;\n    std::vector<int> c3;\n    std::vector<int> c4;\n    std::vector<int> c5;\n    std::vector<int> c6;\n    std::vector<int> c7;\n    std::vector<int> c8;\n    std::vector<int> c9;\n    std::vector<int> c10;\n    std::vector<int> c11;\n    std::vector<int> c1",
+        "correct": false
+      }
+    ]
+  },
+  "accuracy_summary": {
+    "bbeh_buggy_tables": {
+      "vanilla": 0.0,
+      "v1_empty_kg": 0.0,
+      "delta": 0.0
+    },
+    "bbeh_causal_understanding": {
+      "vanilla": 0.4,
+      "v1_empty_kg": 0.4,
+      "delta": 0.0
+    },
+    "bbeh_word_sorting": {
+      "vanilla": 0.2,
+      "v1_empty_kg": 0.2,
+      "delta": 0.0
+    }
+  }
+}

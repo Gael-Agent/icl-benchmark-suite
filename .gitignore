@@ -41,6 +41,22 @@ results/raw/
 .DS_Store
 Thumbs.db
 
+# LaTeX build artifacts
+*.aux
+*.log
+*.out
+*.bbl
+*.blg
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+
+# Workspace (orchestrator task tracking)
+workspace/
+
+# Claude Code
+.claude/
+
 # Secrets
 .env
 *.key

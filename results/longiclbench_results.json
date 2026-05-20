@@ -1,0 +1,333 @@
+{
+  "summary": {
+    "n_examples": 20,
+    "n_demonstrations": 28,
+    "vanilla_correct": 1,
+    "v1_correct": 0,
+    "vanilla_accuracy": 0.05,
+    "v1_accuracy": 0.0,
+    "delta": -0.05,
+    "data_source": "goemotion",
+    "model_id": "EleutherAI/pythia-160m",
+    "prompt_tokens": 774,
+    "per_class": {
+      "admiration": {
+        "total": 1,
+        "vanilla_acc": 0.0,
+        "v1_acc": 0.0
+      },
+      "annoyance": {
+        "total": 4,
+        "vanilla_acc": 0.0,
+        "v1_acc": 0.0
+      },
+      "curiosity": {
+        "total": 1,
+        "vanilla_acc": 0.0,
+        "v1_acc": 0.0
+      },
+      "desire": {
+        "total": 1,
+        "vanilla_acc": 0.0,
+        "v1_acc": 0.0
+      },
+      "fear": {
+        "total": 1,
+        "vanilla_acc": 0.0,
+        "v1_acc": 0.0
+      },
+      "gratitude": {
+        "total": 1,
+        "vanilla_acc": 0.0,
+        "v1_acc": 0.0
+      },
+      "love": {
+        "total": 2,
+        "vanilla_acc": 0.5,
+        "v1_acc": 0.0
+      },
+      "neutral": {
+        "total": 6,
+        "vanilla_acc": 0.0,
+        "v1_acc": 0.0
+      },
+      "optimism": {
+        "total": 1,
+        "vanilla_acc": 0.0,
+        "v1_acc": 0.0
+      },
+      "pride": {
+        "total": 1,
+        "vanilla_acc": 0.0,
+        "v1_acc": 0.0
+      },
+      "remorse": {
+        "total": 1,
+        "vanilla_acc": 0.0,
+        "v1_acc": 0.0
+      }
+    }
+  },
+  "results": [
+    {
+      "example_idx": 0,
+      "comment": "They stole my joke, damn them!",
+      "gold_label": "annoyance",
+      "vanilla_pred": "fear",
+      "v1_pred": "love",
+      "vanilla_raw": "fear",
+      "v1_raw": "love",
+      "vanilla_correct": false,
+      "v1_correct": false,
+      "vanilla_time_s": 26.4,
+      "v1_time_s": 18.61
+    },
+    {
+      "example_idx": 1,
+      "comment": "She is during her week of taking sugar pills. Yea I do wish she had mentioned it anyway, I can\u2019t sleep",
+      "gold_label": "desire",
+      "vanilla_pred": "sadness",
+      "v1_pred": "sadness",
+      "vanilla_raw": "sadness",
+      "v1_raw": "sadness",
+      "vanilla_correct": false,
+      "v1_correct": false,
+      "vanilla_time_s": 28.68,
+      "v1_time_s": 21.52
+    },
+    {
+      "example_idx": 2,
+      "comment": "Alllllllllmooooooooost got ittttttttt.",
+      "gold_label": "neutral",
+      "vanilla_pred": "love",
+      "v1_pred": "happiness",
+      "vanilla_raw": "love",
+      "v1_raw": "happiness",
+      "vanilla_correct": false,
+      "v1_correct": false,
+      "vanilla_time_s": 32.5,
+      "v1_time_s": 21.78
+    },
+    {
+      "example_idx": 3,
+      "comment": "And no fall damage",
+      "gold_label": "neutral",
+      "vanilla_pred": "fear",
+      "v1_pred": "grief",
+      "vanilla_raw": "fear",
+      "v1_raw": "grief",
+      "vanilla_correct": false,
+      "v1_correct": false,
+      "vanilla_time_s": 27.72,
+      "v1_time_s": 21.72
+    },
+    {
+      "example_idx": 4,
+      "comment": "Too easy. I\u2019m selling at $18k on Jan 12, 2021 so I can be pissed at myself for not selling the top",
+      "gold_label": "annoyance",
+      "vanilla_pred": "fear",
+      "v1_pred": "grief",
+      "vanilla_raw": "fear",
+      "v1_raw": "grief",
+      "vanilla_correct": false,
+      "v1_correct": false,
+      "vanilla_time_s": 31.37,
+      "v1_time_s": 19.55
+    },
+    {
+      "example_idx": 5,
+      "comment": "Is this a real thing? I'm a terrible stoner.",
+      "gold_label": "fear",
+      "vanilla_pred": "disappointment",
+      "v1_pred": "desire",
+      "vanilla_raw": "disappointment",
+      "v1_raw": "desire",
+      "vanilla_correct": false,
+      "v1_correct": false,
+      "vanilla_time_s": 31.98,
+      "v1_time_s": 13.26
+    },
+    {
+      "example_idx": 6,
+      "comment": "Well I'm trying to improve, man ",
+      "gold_label": "optimism",
+      "vanilla_pred": "surprise",
+      "v1_pred": "grief",
+      "vanilla_raw": "surprise",
+      "v1_raw": "grief",
+      "vanilla_correct": false,
+      "v1_correct": false,
+      "vanilla_time_s": 28.19,
+      "v1_time_s": 22.76
+    },
+    {
+      "example_idx": 7,
+      "comment": "Also would like to point out to you that fighter is actually a synonym of soldier.",
+      "gold_label": "neutral",
+      "vanilla_pred": "fear",
+      "v1_pred": "desire",
+      "vanilla_raw": "fear",
+      "v1_raw": "desire",
+      "vanilla_correct": false,
+      "v1_correct": false,
+      "vanilla_time_s": 29.03,
+      "v1_time_s": 15.93
+    },
+    {
+      "example_idx": 8,
+      "comment": "Thanks!!",
+      "gold_label": "gratitude",
+      "vanilla_pred": "love",
+      "v1_pred": "",
+      "vanilla_raw": "love",
+      "v1_raw": "",
+      "vanilla_correct": false,
+      "v1_correct": false,
+      "vanilla_time_s": 31.66,
+      "v1_time_s": 14.81
+    },
+    {
+      "example_idx": 9,
+      "comment": "Damn. I'm sorry. What misery.",
+      "gold_label": "remorse",
+      "vanilla_pred": "fear",
+      "v1_pred": "grief",
+      "vanilla_raw": "fear",
+      "v1_raw": "grief",
+      "vanilla_correct": false,
+      "v1_correct": false,
+      "vanilla_time_s": 30.1,
+      "v1_time_s": 24.93
+    },
+    {
+      "example_idx": 10,
+      "comment": "Damn, sometimes I love people here. ",
+      "gold_label": "love",
+      "vanilla_pred": "fear",
+      "v1_pred": "desire",
+      "vanilla_raw": "fear",
+      "v1_raw": "desire",
+      "vanilla_correct": false,
+      "v1_correct": false,
+      "vanilla_time_s": 29.76,
+      "v1_time_s": 21.33
+    },
+    {
+      "example_idx": 11,
+      "comment": "Street Samurai Koji and Ojiisan Koji are my personal favorites. Greased Lightning Koji is pretty fun as well.",
+      "gold_label": "love",
+      "vanilla_pred": "love",
+      "v1_pred": "sadness",
+      "vanilla_raw": "love",
+      "v1_raw": "sadness",
+      "vanilla_correct": true,
+      "v1_correct": false,
+      "vanilla_time_s": 33.0,
+      "v1_time_s": 24.74
+    },
+    {
+      "example_idx": 12,
+      "comment": "too damn often!! and i\u2019m cute as hell! i\u2019m mad!!",
+      "gold_label": "annoyance",
+      "vanilla_pred": "fear",
+      "v1_pred": "love",
+      "vanilla_raw": "fear",
+      "v1_raw": "love",
+      "vanilla_correct": false,
+      "v1_correct": false,
+      "vanilla_time_s": 29.74,
+      "v1_time_s": 17.53
+    },
+    {
+      "example_idx": 13,
+      "comment": "The thing to understand about [NAME] is that he's a complete moron.",
+      "gold_label": "annoyance",
+      "vanilla_pred": "fear",
+      "v1_pred": "the thing to understand about [name] is that he's a complete moron",
+      "vanilla_raw": "fear",
+      "v1_raw": "the thing to understand about [NAME] is that he's a complete moron.",
+      "vanilla_correct": false,
+      "v1_correct": false,
+      "vanilla_time_s": 24.41,
+      "v1_time_s": 17.9
+    },
+    {
+      "example_idx": 14,
+      "comment": "Holy no punctuation, [NAME]! ",
+      "gold_label": "neutral",
+      "vanilla_pred": "surprise",
+      "v1_pred": "emotion",
+      "vanilla_raw": "surprise",
+      "v1_raw": "emotion",
+      "vanilla_correct": false,
+      "v1_correct": false,
+      "vanilla_time_s": 25.66,
+      "v1_time_s": 17.63
+    },
+    {
+      "example_idx": 15,
+      "comment": "That's nothing, before BSE we did horrible things with bone meal animal feed. Cannibal cows.",
+      "gold_label": "pride",
+      "vanilla_pred": "fear",
+      "v1_pred": "grief",
+      "vanilla_raw": "fear",
+      "v1_raw": "grief",
+      "vanilla_correct": false,
+      "v1_correct": false,
+      "vanilla_time_s": 34.66,
+      "v1_time_s": 13.51
+    },
+    {
+      "example_idx": 16,
+      "comment": "Ours came today too :). We got 22 hbu?",
+      "gold_label": "neutral",
+      "vanilla_pred": "love",
+      "v1_pred": "grief",
+      "vanilla_raw": "love",
+      "v1_raw": "grief",
+      "vanilla_correct": false,
+      "v1_correct": false,
+      "vanilla_time_s": 30.5,
+      "v1_time_s": 16.3
+    },
+    {
+      "example_idx": 17,
+      "comment": "Shame ,your quite cute ",
+      "gold_label": "admiration",
+      "vanilla_pred": "fear",
+      "v1_pred": "pride",
+      "vanilla_raw": "fear",
+      "v1_raw": "pride",
+      "vanilla_correct": false,
+      "v1_correct": false,
+      "vanilla_time_s": 27.91,
+      "v1_time_s": 19.06
+    },
+    {
+      "example_idx": 18,
+      "comment": "For unrelated reasons, school is another mess. But vaccine injury in definitely represented through absurd levels of special ed. ",
+      "gold_label": "neutral",
+      "vanilla_pred": "fear",
+      "v1_pred": "fear",
+      "vanilla_raw": "fear",
+      "v1_raw": "fear",
+      "vanilla_correct": false,
+      "v1_correct": false,
+      "vanilla_time_s": 29.43,
+      "v1_time_s": 22.74
+    },
+    {
+      "example_idx": 19,
+      "comment": "What is everybody obsession with trading away young players in this sub?",
+      "gold_label": "curiosity",
+      "vanilla_pred": "fear",
+      "v1_pred": "realization",
+      "vanilla_raw": "fear",
+      "v1_raw": "realization",
+      "vanilla_correct": false,
+      "v1_correct": false,
+      "vanilla_time_s": 27.39,
+      "v1_time_s": 19.17
+    }
+  ]
+}

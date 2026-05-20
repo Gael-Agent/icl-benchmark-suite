@@ -1,0 +1,1433 @@
+{
+  "benchmark": "B4_llm_augmented_reasoning",
+  "model_id": "EleutherAI/pythia-1.4b",
+  "method": "local_model_perplexity_and_generation",
+  "num_rare_questions": 50,
+  "num_popular_questions": 25,
+  "metrics": {
+    "rare_ppl_bare_median": 78.36,
+    "rare_ppl_bare_mean": 10484.17,
+    "rare_ppl_oracle_median": 11.84,
+    "rare_ppl_oracle_mean": 152.74,
+    "rare_ppl_system_median": 25.36,
+    "rare_ppl_system_mean": 192.59,
+    "ppl_reduction_pct": 67.64,
+    "rare_gen_bare_accuracy": 0.38,
+    "rare_gen_oracle_accuracy": 0.98,
+    "rare_gen_system_accuracy": 0.7,
+    "gen_accuracy_lift": 0.32,
+    "popular_gen_bare_accuracy": 0.44,
+    "popular_gen_system_accuracy": 0.28,
+    "noise_penalty": -0.16,
+    "popular_ppl_bare_median": 8.83,
+    "popular_ppl_system_median": 11.33
+  },
+  "per_question_rare": [
+    {
+      "id": 3973,
+      "subject": "Hatnagoda",
+      "question": "In what country is Hatnagoda?",
+      "answer_primary": "Sri Lanka",
+      "ppl_bare": 8.18,
+      "ppl_oracle": 6.01,
+      "ppl_system": 37.75,
+      "gen_bare": "Hatnagoda is a small town in the state of Karnataka, India.",
+      "gen_bare_correct": false,
+      "gen_oracle": "Hatnagoda is located in Sri Lanka.",
+      "gen_oracle_correct": true,
+      "gen_system": "Hatnagoda is located in Turkey.",
+      "gen_system_correct": false,
+      "retrieved_facts": [
+        "Devalan is located in Turkey.",
+        "Sal has the capital Espargos.",
+        "canton of Baugy is located in France."
+      ]
+    },
+    {
+      "id": 5645,
+      "subject": "Hired!",
+      "question": "Who was the producer of Hired!?",
+      "answer_primary": "Jam Handy",
+      "ppl_bare": 365.89,
+      "ppl_oracle": 1.45,
+      "ppl_system": 419.5,
+      "gen_bare": "The producer was the same person who produced the first season of Hired!",
+      "gen_bare_correct": false,
+      "gen_oracle": "Jam Handy.",
+      "gen_oracle_correct": true,
+      "gen_system": "",
+      "gen_system_correct": false,
+      "retrieved_facts": [
+        "Impossible was written by Tom Spezialy.",
+        "Phil Williams is related to Birkenhead.",
+        "James MacKenzie plays rugby union."
+      ]
+    },
+    {
+      "id": 11433,
+      "subject": "James MacKenzie",
+      "question": "What sport does James MacKenzie play?",
+      "answer_primary": "rugby union",
+      "ppl_bare": 49.71,
+      "ppl_oracle": 13.67,
+      "ppl_system": 8.46,
+      "gen_bare": "He plays football.",
+      "gen_bare_correct": false,
+      "gen_oracle": "James MacKenzie plays rugby union.",
+      "gen_oracle_correct": true,
+      "gen_system": "Rugby union.",
+      "gen_system_correct": true,
+      "retrieved_facts": [
+        "James MacKenzie plays rugby union.",
+        "Phil Williams is related to Birkenhead.",
+        "Donald Robert Macgregor works as politician."
+      ]
+    },
+    {
+      "id": 11441,
+      "subject": "Ladislav \u017d\u00e1k",
+      "question": "What sport does Ladislav \u017d\u00e1k play?",
+      "answer_primary": "association football",
+      "ppl_bare": 386.46,
+      "ppl_oracle": 33.31,
+      "ppl_system": 196.62,
+      "gen_bare": "He plays football.",
+      "gen_bare_correct": true,
+      "gen_oracle": "He plays association football.",
+      "gen_oracle_correct": true,
+      "gen_system": "Ladislav \u017d\u00e1k plays football.",
+      "gen_system_correct": true,
+      "retrieved_facts": [
+        "James MacKenzie plays rugby union.",
+        "Vladislav Matviyenko plays association football.",
+        "Gerd Schwidrowski plays association football."
+      ]
+    },
+    {
+      "id": 11837,
+      "subject": "Hwang Byung-ju",
+      "question": "What sport does Hwang Byung-ju play?",
+      "answer_primary": "association football",
+      "ppl_bare": 840.82,
+      "ppl_oracle": 37.38,
+      "ppl_system": 36.37,
+      "gen_bare": "He plays football.",
+      "gen_bare_correct": true,
+      "gen_oracle": "Hwang Byung-ju plays association football.",
+      "gen_oracle_correct": true,
+      "gen_system": "Hwang Byung-ju plays association football.",
+      "gen_system_correct": true,
+      "retrieved_facts": [
+        "Hwang Byung-ju plays association football.",
+        "James MacKenzie plays rugby union.",
+        "Gerd Schwidrowski plays association football."
+      ]
+    },
+    {
+      "id": 12233,
+      "subject": "Visionseeker: Shared Wisdom from the Place of Refuge",
+      "question": "Who is the author of Visionseeker: Shared Wisdom from the Place of Refuge?",
+      "answer_primary": "Hank Wesselman",
+      "ppl_bare": 121.61,
+      "ppl_oracle": 1.11,
+      "ppl_system": 2.63,
+      "gen_bare": "The author is a woman named Mary",
+      "gen_bare_correct": false,
+      "gen_oracle": "Hank Wesselman is the author of Visionseeker: Shared Wisdom from the Place of Refuge.",
+      "gen_oracle_correct": true,
+      "gen_system": "Stephen Marlowe.",
+      "gen_system_correct": false,
+      "retrieved_facts": [
+        "Looking Forward was authored by Stephen Marlowe.",
+        "Visionseeker: Shared Wisdom from the Place of Refuge was authored by Hank Wesselman.",
+        "Trust Territory was authored by Janet Morris."
+      ]
+    },
+    {
+      "id": 13853,
+      "subject": "Sal",
+      "question": "What is the capital of Sal?",
+      "answer_primary": "Espargos",
+      "ppl_bare": 234.4,
+      "ppl_oracle": 2.11,
+      "ppl_system": 3.65,
+      "gen_bare": "Sal",
+      "gen_bare_correct": false,
+      "gen_oracle": "Sal has the capital Espargos.",
+      "gen_oracle_correct": true,
+      "gen_system": "Sal is the capital of Sal.",
+      "gen_system_correct": false,
+      "retrieved_facts": [
+        "Sal has the capital Espargos.",
+        "canton of Baugy is located in France.",
+        "Devalan is located in Turkey."
+      ]
+    },
+    {
+      "id": 14120,
+      "subject": "canton of Mirambeau",
+      "question": "What is the capital of canton of Mirambeau?",
+      "answer_primary": "Mirambeau",
+      "ppl_bare": 1.67,
+      "ppl_oracle": 1.38,
+      "ppl_system": 1.67,
+      "gen_bare": "Mirambeau, a canton of France.",
+      "gen_bare_correct": true,
+      "gen_oracle": "Mirambeau.",
+      "gen_oracle_correct": true,
+      "gen_system": "The capital of canton of Mirambeau is Mirambeau.",
+      "gen_system_correct": true,
+      "retrieved_facts": [
+        "canton of Baugy is located in France.",
+        "canton of Mirambeau has the capital Mirambeau.",
+        "Sal has the capital Espargos."
+      ]
+    },
+    {
+      "id": 523,
+      "subject": "Donald Robert Macgregor",
+      "question": "What is Donald Robert Macgregor's occupation?",
+      "answer_primary": "politician",
+      "ppl_bare": 35198.19,
+      "ppl_oracle": 490.44,
+      "ppl_system": 391.02,
+      "gen_bare": "He is a professor of English at the University of California, Berkeley.",
+      "gen_bare_correct": false,
+      "gen_oracle": "Donald Robert Macgregor works as politician.",
+      "gen_oracle_correct": true,
+      "gen_system": "Donald Robert Macgregor is a politician.",
+      "gen_system_correct": true,
+      "retrieved_facts": [
+        "Donald Robert Macgregor works as politician.",
+        "James MacKenzie plays rugby union.",
+        "Phil Williams is related to Birkenhead."
+      ]
+    },
+    {
+      "id": 3679,
+      "subject": "C\u0103lmu\u0219 River",
+      "question": "In what country is C\u0103lmu\u0219 River?",
+      "answer_primary": "Romania",
+      "ppl_bare": 2.55,
+      "ppl_oracle": 6.07,
+      "ppl_system": 24.32,
+      "gen_bare": "Romania",
+      "gen_bare_correct": true,
+      "gen_oracle": "C\u0103lmu\u0219 River is located in Romania.",
+      "gen_oracle_correct": true,
+      "gen_system": "C\u0103lmu\u0219 River is located in Romania.",
+      "gen_system_correct": true,
+      "retrieved_facts": [
+        "canton of Baugy is located in France.",
+        "Sal has the capital Espargos.",
+        "Devalan is located in Turkey."
+      ]
+    },
+    {
+      "id": 3794,
+      "subject": "Barre Denis",
+      "question": "In what country is Barre Denis?",
+      "answer_primary": "Saint Lucia",
+      "ppl_bare": 446.55,
+      "ppl_oracle": 3.61,
+      "ppl_system": 542.87,
+      "gen_bare": "Barre Denis is a Frenchman who was born in the city of Barre in the department of Aude.",
+      "gen_bare_correct": false,
+      "gen_oracle": "Barre Denis is located in Saint Lucia.",
+      "gen_oracle_correct": true,
+      "gen_system": "Barre Denis is located in France.",
+      "gen_system_correct": false,
+      "retrieved_facts": [
+        "canton of Baugy is located in France.",
+        "James MacKenzie plays rugby union.",
+        "Devalan is located in Turkey."
+      ]
+    },
+    {
+      "id": 3880,
+      "subject": "Lima",
+      "question": "In what country is Lima?",
+      "answer_primary": "United States of America",
+      "ppl_bare": 7.65,
+      "ppl_oracle": 4.49,
+      "ppl_system": 3.94,
+      "gen_bare": "Lima is a city in Peru.",
+      "gen_bare_correct": false,
+      "gen_oracle": "Lima is located in United States of America.",
+      "gen_oracle_correct": true,
+      "gen_system": "Lima is located in United States of America.",
+      "gen_system_correct": true,
+      "retrieved_facts": [
+        "Lima is located in United States of America.",
+        "Sal has the capital Espargos.",
+        "canton of Baugy is located in France."
+      ]
+    },
+    {
+      "id": 11670,
+      "subject": "Juan L\u00f3pez Hita",
+      "question": "What sport does Juan L\u00f3pez Hita play?",
+      "answer_primary": "association football",
+      "ppl_bare": 694.34,
+      "ppl_oracle": 48.37,
+      "ppl_system": 566.71,
+      "gen_bare": "He plays football.",
+      "gen_bare_correct": true,
+      "gen_oracle": "He plays association football.",
+      "gen_oracle_correct": true,
+      "gen_system": "He plays rugby union.",
+      "gen_system_correct": false,
+      "retrieved_facts": [
+        "James MacKenzie plays rugby union.",
+        "Luis Eduardo Maldonado plays association football.",
+        "Phil Williams is related to Birkenhead."
+      ]
+    },
+    {
+      "id": 11675,
+      "subject": "Luis Eduardo Maldonado",
+      "question": "What sport does Luis Eduardo Maldonado play?",
+      "answer_primary": "association football",
+      "ppl_bare": 694.34,
+      "ppl_oracle": 59.5,
+      "ppl_system": 60.43,
+      "gen_bare": "He plays football.",
+      "gen_bare_correct": true,
+      "gen_oracle": "He plays association football.",
+      "gen_oracle_correct": true,
+      "gen_system": "Luis Eduardo Maldonado plays association football.",
+      "gen_system_correct": true,
+      "retrieved_facts": [
+        "James MacKenzie plays rugby union.",
+        "Luis Eduardo Maldonado plays association football.",
+        "Gerd Schwidrowski plays association football."
+      ]
+    },
+    {
+      "id": 12111,
+      "subject": "Saint",
+      "question": "Who is the author of Saint?",
+      "answer_primary": "Lino Rulli",
+      "ppl_bare": 58.8,
+      "ppl_oracle": 1.33,
+      "ppl_system": 1.51,
+      "gen_bare": "Saint is the name of the author of the book of the Bible.",
+      "gen_bare_correct": false,
+      "gen_oracle": "Saint is the work of Lino Rulli.",
+      "gen_oracle_correct": true,
+      "gen_system": "Saint is the name of the author of Saint.",
+      "gen_system_correct": false,
+      "retrieved_facts": [
+        "Saint was authored by Lino Rulli.",
+        "Pedro Lis\u00edmaco de Jes\u00fas V\u00edlchez V\u00edlchez follows the religion Catholic Church.",
+        "Looking Forward was authored by Stephen Marlowe."
+      ]
+    },
+    {
+      "id": 12169,
+      "subject": "Looking Forward",
+      "question": "Who is the author of Looking Forward?",
+      "answer_primary": "Stephen Marlowe",
+      "ppl_bare": 63.09,
+      "ppl_oracle": 1.23,
+      "ppl_system": 1.42,
+      "gen_bare": "The author of Looking Forward is a man named John F",
+      "gen_bare_correct": false,
+      "gen_oracle": "Stephen Marlowe.",
+      "gen_oracle_correct": true,
+      "gen_system": "Stephen Marlowe.",
+      "gen_system_correct": true,
+      "retrieved_facts": [
+        "Looking Forward was authored by Stephen Marlowe.",
+        "Trust Territory was authored by Janet Morris.",
+        "Saint was authored by Lino Rulli."
+      ]
+    },
+    {
+      "id": 13267,
+      "subject": "Trust Territory",
+      "question": "Who is the author of Trust Territory?",
+      "answer_primary": "Janet Morris",
+      "ppl_bare": 1386.27,
+      "ppl_oracle": 1.65,
+      "ppl_system": 5.0,
+      "gen_bare": "The author of Trust Territory is the United States of America.",
+      "gen_bare_correct": false,
+      "gen_oracle": "Janet Morris.",
+      "gen_oracle_correct": true,
+      "gen_system": "Stephen Marlowe.",
+      "gen_system_correct": false,
+      "retrieved_facts": [
+        "Looking Forward was authored by Stephen Marlowe.",
+        "Trust Territory was authored by Janet Morris.",
+        "Impossible was written by Tom Spezialy."
+      ]
+    },
+    {
+      "id": 3832,
+      "subject": "Tervola Radio and TV-Mast",
+      "question": "In what country is Tervola Radio and TV-Mast?",
+      "answer_primary": "Finland",
+      "ppl_bare": 12.79,
+      "ppl_oracle": 22.15,
+      "ppl_system": 29.8,
+      "gen_bare": "Tervola Radio and TV-Mast is a Finnish company that produces and distributes radio and television programmes.",
+      "gen_bare_correct": true,
+      "gen_oracle": "Tervola Radio and TV-Mast is located in Finland.",
+      "gen_oracle_correct": true,
+      "gen_system": "Tervola Radio and TV-Mast is located in Finland.",
+      "gen_system_correct": true,
+      "retrieved_facts": [
+        "Tervola Radio and TV-Mast is located in Finland.",
+        "Devalan is located in Turkey.",
+        "Jelow Girangeh is located in Iran."
+      ]
+    },
+    {
+      "id": 9680,
+      "subject": "Impossible",
+      "question": "Who was the screenwriter for Impossible?",
+      "answer_primary": "Tom Spezialy",
+      "ppl_bare": 20.32,
+      "ppl_oracle": 1.62,
+      "ppl_system": 1.59,
+      "gen_bare": "I don't know.",
+      "gen_bare_correct": false,
+      "gen_oracle": "Tom Spezialy.",
+      "gen_oracle_correct": true,
+      "gen_system": "Tom Spezialy.",
+      "gen_system_correct": true,
+      "retrieved_facts": [
+        "Impossible was written by Tom Spezialy.",
+        "James MacKenzie plays rugby union.",
+        "Phil Williams is related to Birkenhead."
+      ]
+    },
+    {
+      "id": 11318,
+      "subject": "Pedro Lis\u00edmaco de Jes\u00fas V\u00edlchez V\u00edlchez",
+      "question": "What is the religion of Pedro Lis\u00edmaco de Jes\u00fas V\u00edlchez V\u00edlchez?",
+      "answer_primary": "Catholic Church",
+      "ppl_bare": 71.21,
+      "ppl_oracle": 3.63,
+      "ppl_system": 4.66,
+      "gen_bare": "The religion of Pedro Lis\u00edmaco de Jes\u00fas V\u00edlchez V\u00edlchez is the religion of the Catholic Church.",
+      "gen_bare_correct": true,
+      "gen_oracle": "Pedro Lis\u00edmaco de Jes\u00fas V\u00edlchez V\u00edlchez follows the religion Catholic Church.",
+      "gen_oracle_correct": true,
+      "gen_system": "Catholic Church.",
+      "gen_system_correct": true,
+      "retrieved_facts": [
+        "Pedro Lis\u00edmaco de Jes\u00fas V\u00edlchez V\u00edlchez follows the religion Catholic Church.",
+        "Saint was authored by Lino Rulli.",
+        "Domenico Bologna is related to Turin."
+      ]
+    },
+    {
+      "id": 11417,
+      "subject": "1989\u201390 1. Slovensk\u00e1 n\u00e1rodn\u00e1 hokejov\u00e1 liga season",
+      "question": "What sport does 1989\u201390 1. Slovensk\u00e1 n\u00e1rodn\u00e1 hokejov\u00e1 liga season play?",
+      "answer_primary": "ice hockey",
+      "ppl_bare": 40.1,
+      "ppl_oracle": 8.39,
+      "ppl_system": 15.95,
+      "gen_bare": "The Slovakian National Hockey League (SNHL)",
+      "gen_bare_correct": false,
+      "gen_oracle": "Ice hockey.",
+      "gen_oracle_correct": true,
+      "gen_system": "1989\u201390 1",
+      "gen_system_correct": false,
+      "retrieved_facts": [
+        "1989\u201390 1. Slovensk\u00e1 n\u00e1rodn\u00e1 hokejov\u00e1 liga season plays ice hockey.",
+        "Pedro Lis\u00edmaco de Jes\u00fas V\u00edlchez V\u00edlchez follows the religion Catholic Church.",
+        "Gerd Schwidrowski plays association football."
+      ]
+    },
+    {
+      "id": 11469,
+      "subject": "Vladislav Matviyenko",
+      "question": "What sport does Vladislav Matviyenko play?",
+      "answer_primary": "association football",
+      "ppl_bare": 434.51,
+      "ppl_oracle": 29.57,
+      "ppl_system": 38.79,
+      "gen_bare": "He plays football.",
+      "gen_bare_correct": true,
+      "gen_oracle": "Vladislav Matviyenko plays association football.",
+      "gen_oracle_correct": true,
+      "gen_system": "Vladislav Matviyenko plays association football.",
+      "gen_system_correct": true,
+      "retrieved_facts": [
+        "Vladislav Matviyenko plays association football.",
+        "James MacKenzie plays rugby union.",
+        "Gerd Schwidrowski plays association football."
+      ]
+    },
+    {
+      "id": 11874,
+      "subject": "Miroslav Milutinovi\u0107",
+      "question": "What sport does Miroslav Milutinovi\u0107 play?",
+      "answer_primary": "association football",
+      "ppl_bare": 568.93,
+      "ppl_oracle": 57.89,
+      "ppl_system": 124.98,
+      "gen_bare": "He plays football.",
+      "gen_bare_correct": true,
+      "gen_oracle": "Miroslav Milutinovi\u0107 plays association football.",
+      "gen_oracle_correct": true,
+      "gen_system": "Miroslav Milutinovi\u0107 plays association football.",
+      "gen_system_correct": true,
+      "retrieved_facts": [
+        "James MacKenzie plays rugby union.",
+        "Vladislav Matviyenko plays association football.",
+        "Miroslav Milutinovi\u0107 plays association football."
+      ]
+    },
+    {
+      "id": 790,
+      "subject": "Florence Marie Harsant",
+      "question": "In what city was Florence Marie Harsant born?",
+      "answer_primary": "New Plymouth",
+      "ppl_bare": 827.78,
+      "ppl_oracle": 3.86,
+      "ppl_system": 4.55,
+      "gen_bare": "Florence Marie Harsant was born in Florence, Italy.",
+      "gen_bare_correct": false,
+      "gen_oracle": "Florence Marie Harsant was born in New Plymouth, New Zealand.",
+      "gen_oracle_correct": true,
+      "gen_system": "Florence Marie Harsant was born in New Plymouth, New Zealand.",
+      "gen_system_correct": true,
+      "retrieved_facts": [
+        "Florence Marie Harsant is related to New Plymouth.",
+        "George Chambers is related to Kimberley.",
+        "Phil Williams is related to Birkenhead."
+      ]
+    },
+    {
+      "id": 940,
+      "subject": "Richard S. Bull",
+      "question": "In what city was Richard S. Bull born?",
+      "answer_primary": "Wilkinsburg",
+      "ppl_bare": 72.61,
+      "ppl_oracle": 1.44,
+      "ppl_system": 95.82,
+      "gen_bare": "In the city of New York.",
+      "gen_bare_correct": false,
+      "gen_oracle": "Wilkinsburg, Pennsylvania.",
+      "gen_oracle_correct": true,
+      "gen_system": "In London, England.",
+      "gen_system_correct": false,
+      "retrieved_facts": [
+        "George Chambers is related to Kimberley.",
+        "Florence Marie Harsant is related to New Plymouth.",
+        "Phil Williams is related to Birkenhead."
+      ]
+    },
+    {
+      "id": 1052,
+      "subject": "Domenico Bologna",
+      "question": "In what city was Domenico Bologna born?",
+      "answer_primary": "Turin",
+      "ppl_bare": 31.97,
+      "ppl_oracle": 3.49,
+      "ppl_system": 6.74,
+      "gen_bare": "In the city of Bologna, Italy.",
+      "gen_bare_correct": false,
+      "gen_oracle": "Domenico Bologna was born in Turin, Italy.",
+      "gen_oracle_correct": true,
+      "gen_system": "Domenico Bologna was born in Turin, Italy.",
+      "gen_system_correct": true,
+      "retrieved_facts": [
+        "Domenico Bologna is related to Turin.",
+        "canton of Baugy is located in France.",
+        "Sal has the capital Espargos."
+      ]
+    },
+    {
+      "id": 3712,
+      "subject": "Gori Balmak",
+      "question": "In what country is Gori Balmak?",
+      "answer_primary": "Iran",
+      "ppl_bare": 243.74,
+      "ppl_oracle": 28.88,
+      "ppl_system": 19.85,
+      "gen_bare": "Gori Balmak is a village in the district of Kastamonu, Turkey.",
+      "gen_bare_correct": false,
+      "gen_oracle": "Gori Balmak is located in Iran.",
+      "gen_oracle_correct": true,
+      "gen_system": "Gori Balmak is located in Iran.",
+      "gen_system_correct": true,
+      "retrieved_facts": [
+        "Devalan is located in Turkey.",
+        "Gori Balmak is located in Iran.",
+        "Jelow Girangeh is located in Iran."
+      ]
+    },
+    {
+      "id": 3863,
+      "subject": "Jeqjeq-e Pain",
+      "question": "In what country is Jeqjeq-e Pain?",
+      "answer_primary": "Iran",
+      "ppl_bare": 450.06,
+      "ppl_oracle": 24.13,
+      "ppl_system": 16.04,
+      "gen_bare": "Jeqjeq-e Pain is a small island in the Indian Ocean, located in the Indian Ocean.",
+      "gen_bare_correct": false,
+      "gen_oracle": "Jeqjeq-e Pain is located in Iran.",
+      "gen_oracle_correct": true,
+      "gen_system": "Jeqjeq-e Pain is located in Iran.",
+      "gen_system_correct": true,
+      "retrieved_facts": [
+        "Jeqjeq-e Pain is located in Iran.",
+        "Jelow Girangeh is located in Iran.",
+        "Devalan is located in Turkey."
+      ]
+    },
+    {
+      "id": 3881,
+      "subject": "KMEI-LP",
+      "question": "In what country is KMEI-LP?",
+      "answer_primary": "United States of America",
+      "ppl_bare": 4.98,
+      "ppl_oracle": 3.51,
+      "ppl_system": 3.55,
+      "gen_bare": "KMEI-LP is a radio station licensed to serve the community of Pocatello, Idaho.",
+      "gen_bare_correct": false,
+      "gen_oracle": "KMEI-LP is located in United States of America.",
+      "gen_oracle_correct": true,
+      "gen_system": "KMEI-LP is located in United States of America.",
+      "gen_system_correct": true,
+      "retrieved_facts": [
+        "KMEI-LP is located in United States of America.",
+        "Lima is located in United States of America.",
+        "Tervola Radio and TV-Mast is located in Finland."
+      ]
+    },
+    {
+      "id": 4001,
+      "subject": "Karahasanl\u0131",
+      "question": "In what country is Karahasanl\u0131?",
+      "answer_primary": "Turkey",
+      "ppl_bare": 14.08,
+      "ppl_oracle": 10.26,
+      "ppl_system": 24.13,
+      "gen_bare": "In Turkey.",
+      "gen_bare_correct": true,
+      "gen_oracle": "Karahasanl\u0131 is located in Turkey.",
+      "gen_oracle_correct": true,
+      "gen_system": "Karahasanl\u0131 is located in Turkey.",
+      "gen_system_correct": true,
+      "retrieved_facts": [
+        "Devalan is located in Turkey.",
+        "Gori Balmak is located in Iran.",
+        "Jelow Girangeh is located in Iran."
+      ]
+    },
+    {
+      "id": 11425,
+      "subject": "Gerd Schwidrowski",
+      "question": "What sport does Gerd Schwidrowski play?",
+      "answer_primary": "association football",
+      "ppl_bare": 589.28,
+      "ppl_oracle": 27.62,
+      "ppl_system": 93.6,
+      "gen_bare": "He plays football.",
+      "gen_bare_correct": true,
+      "gen_oracle": "He plays association football.",
+      "gen_oracle_correct": true,
+      "gen_system": "Gerd Schwidrowski plays association football.",
+      "gen_system_correct": true,
+      "retrieved_facts": [
+        "James MacKenzie plays rugby union.",
+        "Gerd Schwidrowski plays association football.",
+        "Phil Williams is related to Birkenhead."
+      ]
+    },
+    {
+      "id": 11702,
+      "subject": "1995 Cook Islands Round Cup",
+      "question": "What sport does 1995 Cook Islands Round Cup play?",
+      "answer_primary": "association football",
+      "ppl_bare": 239.96,
+      "ppl_oracle": 35.05,
+      "ppl_system": 34.03,
+      "gen_bare": "The 1995 Cook Islands Round Cup is a round-robin tournament in which the top four teams from the previous year's tournament compete.",
+      "gen_bare_correct": false,
+      "gen_oracle": "1995 Cook Islands Round Cup plays association football.",
+      "gen_oracle_correct": true,
+      "gen_system": "1995 Cook Islands Round Cup plays association football.",
+      "gen_system_correct": true,
+      "retrieved_facts": [
+        "James MacKenzie plays rugby union.",
+        "1995 Cook Islands Round Cup plays association football.",
+        "Lima is located in United States of America."
+      ]
+    },
+    {
+      "id": 466,
+      "subject": "Sebaki Devi Das Tatma",
+      "question": "What is Sebaki Devi Das Tatma's occupation?",
+      "answer_primary": "politician",
+      "ppl_bare": 422153.81,
+      "ppl_oracle": 5701.23,
+      "ppl_system": 1705.15,
+      "gen_bare": "She is a Devi, a Goddess, a Goddess of the Universe",
+      "gen_bare_correct": false,
+      "gen_oracle": "She is a politician.",
+      "gen_oracle_correct": true,
+      "gen_system": "Sebaki Devi Das Tatma is a politician.",
+      "gen_system_correct": true,
+      "retrieved_facts": [
+        "Sebaki Devi Das Tatma works as politician.",
+        "Devalan is located in Turkey.",
+        "Donald Robert Macgregor works as politician."
+      ]
+    },
+    {
+      "id": 1012,
+      "subject": "Ji\u0159\u00ed Vy\u010dichlo",
+      "question": "In what city was Ji\u0159\u00ed Vy\u010dichlo born?",
+      "answer_primary": "Prague",
+      "ppl_bare": 10.54,
+      "ppl_oracle": 13.41,
+      "ppl_system": 10.28,
+      "gen_bare": "In Prague, Czech Republic.",
+      "gen_bare_correct": true,
+      "gen_oracle": "Ji\u0159\u00ed Vy\u010dichlo was born in Prague.",
+      "gen_oracle_correct": true,
+      "gen_system": "In Prague.",
+      "gen_system_correct": true,
+      "retrieved_facts": [
+        "Ji\u0159\u00ed Vy\u010dichlo is related to Prague.",
+        "canton of Baugy is located in France.",
+        "Saint was authored by Lino Rulli."
+      ]
+    },
+    {
+      "id": 3976,
+      "subject": "Puzdrowizna",
+      "question": "In what country is Puzdrowizna?",
+      "answer_primary": "Poland",
+      "ppl_bare": 8.12,
+      "ppl_oracle": 17.48,
+      "ppl_system": 31.29,
+      "gen_bare": "In Poland.",
+      "gen_bare_correct": true,
+      "gen_oracle": "Puzdrowizna is located in Poland.",
+      "gen_oracle_correct": true,
+      "gen_system": "Puzdrowizna is located in Poland.",
+      "gen_system_correct": true,
+      "retrieved_facts": [
+        "Sal has the capital Espargos.",
+        "canton of Baugy is located in France.",
+        "Devalan is located in Turkey."
+      ]
+    },
+    {
+      "id": 11679,
+      "subject": "canoeing at the 2014 Asian Games \u2013 women's K-4 500 metres",
+      "question": "What sport does canoeing at the 2014 Asian Games \u2013 women's K-4 500 metres play?",
+      "answer_primary": "canoeing and kayaking",
+      "ppl_bare": 8.19,
+      "ppl_oracle": 2.5,
+      "ppl_system": 8.24,
+      "gen_bare": "Canoeing at the 2014 Asian Games",
+      "gen_bare_correct": false,
+      "gen_oracle": "Canoeing at the 2014 Asian Games \u2013 women's K-4 500 metres plays canoeing and kayaking.",
+      "gen_oracle_correct": true,
+      "gen_system": "Canoeing at the 2014 Asian Games \u2013 women's K-4 500 metres is a women's canoeing event.",
+      "gen_system_correct": false,
+      "retrieved_facts": [
+        "Hwang Byung-ju plays association football.",
+        "James MacKenzie plays rugby union.",
+        "Looking Forward was authored by Stephen Marlowe."
+      ]
+    },
+    {
+      "id": 727,
+      "subject": "Klaus-Degenhard Schmidt",
+      "question": "In what city was Klaus-Degenhard Schmidt born?",
+      "answer_primary": "Kiel",
+      "ppl_bare": 24.9,
+      "ppl_oracle": 2.64,
+      "ppl_system": 5.56,
+      "gen_bare": "In the city of Berlin.",
+      "gen_bare_correct": false,
+      "gen_oracle": "In Kiel, Germany.",
+      "gen_oracle_correct": true,
+      "gen_system": "In Kiel, Germany.",
+      "gen_system_correct": true,
+      "retrieved_facts": [
+        "Klaus-Degenhard Schmidt is related to Kiel.",
+        "George Chambers is related to Kimberley.",
+        "canton of Baugy is located in France."
+      ]
+    },
+    {
+      "id": 1091,
+      "subject": "George Chambers",
+      "question": "In what city was George Chambers born?",
+      "answer_primary": "Kimberley",
+      "ppl_bare": 354.64,
+      "ppl_oracle": 15.28,
+      "ppl_system": 49.42,
+      "gen_bare": "In the city of New York.",
+      "gen_bare_correct": false,
+      "gen_oracle": "In the city of George Chambers, Kentucky.",
+      "gen_oracle_correct": false,
+      "gen_system": "In New Plymouth, New Zealand.",
+      "gen_system_correct": false,
+      "retrieved_facts": [
+        "George Chambers is related to Kimberley.",
+        "Phil Williams is related to Birkenhead.",
+        "Florence Marie Harsant is related to New Plymouth."
+      ]
+    },
+    {
+      "id": 3648,
+      "subject": "Rizuiyeh",
+      "question": "In what country is Rizuiyeh?",
+      "answer_primary": "Iran",
+      "ppl_bare": 13.72,
+      "ppl_oracle": 22.54,
+      "ppl_system": 48.37,
+      "gen_bare": "In Iran.",
+      "gen_bare_correct": true,
+      "gen_oracle": "Rizuiyeh is located in Iran.",
+      "gen_oracle_correct": true,
+      "gen_system": "Rizuiyeh is located in Iran.",
+      "gen_system_correct": true,
+      "retrieved_facts": [
+        "Devalan is located in Turkey.",
+        "Gori Balmak is located in Iran.",
+        "Jelow Girangeh is located in Iran."
+      ]
+    },
+    {
+      "id": 3780,
+      "subject": "Wir, Masovian Voivodeship",
+      "question": "In what country is Wir, Masovian Voivodeship?",
+      "answer_primary": "Poland",
+      "ppl_bare": 10.48,
+      "ppl_oracle": 7.15,
+      "ppl_system": 26.4,
+      "gen_bare": "In the Republic of Poland.",
+      "gen_bare_correct": true,
+      "gen_oracle": "Wir, Masovian Voivodeship is located in Poland.",
+      "gen_oracle_correct": true,
+      "gen_system": "Wir, Masovian Voivodeship is located in Poland.",
+      "gen_system_correct": true,
+      "retrieved_facts": [
+        "Puzdrowizna is located in Poland.",
+        "canton of Baugy is located in France.",
+        "Jelow Girangeh is located in Iran."
+      ]
+    },
+    {
+      "id": 12829,
+      "subject": "America's Secret War",
+      "question": "Who is the author of America's Secret War?",
+      "answer_primary": "George Friedman",
+      "ppl_bare": 154.93,
+      "ppl_oracle": 1.33,
+      "ppl_system": 1.69,
+      "gen_bare": "The author of America's Secret War is a former CIA officer who was a member of the CIA's Counterterrorist Center",
+      "gen_bare_correct": false,
+      "gen_oracle": "George Friedman.",
+      "gen_oracle_correct": true,
+      "gen_system": "George Friedman.",
+      "gen_system_correct": true,
+      "retrieved_facts": [
+        "America's Secret War was authored by George Friedman.",
+        "Looking Forward was authored by Stephen Marlowe.",
+        "Trust Territory was authored by Janet Morris."
+      ]
+    },
+    {
+      "id": 122,
+      "subject": "Peter Murnoy",
+      "question": "What is Peter Murnoy's occupation?",
+      "answer_primary": "politician",
+      "ppl_bare": 55374.53,
+      "ppl_oracle": 551.42,
+      "ppl_system": 4303.52,
+      "gen_bare": "He is a lawyer.",
+      "gen_bare_correct": false,
+      "gen_oracle": "Peter Murnoy is a politician.",
+      "gen_oracle_correct": true,
+      "gen_system": "Peter Murnoy is a member of the British Parliament.",
+      "gen_system_correct": false,
+      "retrieved_facts": [
+        "Donald Robert Macgregor works as politician.",
+        "James MacKenzie plays rugby union.",
+        "Phil Williams is related to Birkenhead."
+      ]
+    },
+    {
+      "id": 3356,
+      "subject": "Jelow Girangeh",
+      "question": "In what country is Jelow Girangeh?",
+      "answer_primary": "Iran",
+      "ppl_bare": 83.25,
+      "ppl_oracle": 21.46,
+      "ppl_system": 19.32,
+      "gen_bare": "Jelow Girangeh is a village in the district of Sankrail in the state of Jammu and Kashmir, India.",
+      "gen_bare_correct": true,
+      "gen_oracle": "Jelow Girangeh is located in Iran.",
+      "gen_oracle_correct": true,
+      "gen_system": "Jelow Girangeh is located in Iran.",
+      "gen_system_correct": true,
+      "retrieved_facts": [
+        "Jelow Girangeh is located in Iran.",
+        "Devalan is located in Turkey.",
+        "canton of Baugy is located in France."
+      ]
+    },
+    {
+      "id": 3445,
+      "subject": "Aminabad",
+      "question": "In what country is Aminabad?",
+      "answer_primary": "Iran",
+      "ppl_bare": 73.47,
+      "ppl_oracle": 68.75,
+      "ppl_system": 47.62,
+      "gen_bare": "In Pakistan.",
+      "gen_bare_correct": false,
+      "gen_oracle": "Aminabad is located in Iran.",
+      "gen_oracle_correct": true,
+      "gen_system": "Aminabad is located in Iran.",
+      "gen_system_correct": true,
+      "retrieved_facts": [
+        "Devalan is located in Turkey.",
+        "Jelow Girangeh is located in Iran.",
+        "Aminabad is located in Iran."
+      ]
+    },
+    {
+      "id": 3573,
+      "subject": "Gornji Davidovi\u0107i",
+      "question": "In what country is Gornji Davidovi\u0107i?",
+      "answer_primary": "Bosnia and Herzegovina",
+      "ppl_bare": 1.74,
+      "ppl_oracle": 1.44,
+      "ppl_system": 2.09,
+      "gen_bare": "Croatia",
+      "gen_bare_correct": false,
+      "gen_oracle": "Gornji Davidovi\u0107i is located in Bosnia and Herzegovina.",
+      "gen_oracle_correct": true,
+      "gen_system": "Gornji Davidovi\u0107i is located in Croatia.",
+      "gen_system_correct": false,
+      "retrieved_facts": [
+        "canton of Baugy is located in France.",
+        "Sal has the capital Espargos.",
+        "Lima is located in United States of America."
+      ]
+    },
+    {
+      "id": 3705,
+      "subject": "Devalan",
+      "question": "In what country is Devalan?",
+      "answer_primary": "Turkey",
+      "ppl_bare": 1195.04,
+      "ppl_oracle": 38.19,
+      "ppl_system": 27.89,
+      "gen_bare": "India",
+      "gen_bare_correct": false,
+      "gen_oracle": "Devalan is located in Turkey.",
+      "gen_oracle_correct": true,
+      "gen_system": "Devalan is located in Turkey.",
+      "gen_system_correct": true,
+      "retrieved_facts": [
+        "Devalan is located in Turkey.",
+        "James MacKenzie plays rugby union.",
+        "Sal has the capital Espargos."
+      ]
+    },
+    {
+      "id": 3739,
+      "subject": "canton of Baugy",
+      "question": "In what country is canton of Baugy?",
+      "answer_primary": "France",
+      "ppl_bare": 107.74,
+      "ppl_oracle": 112.91,
+      "ppl_system": 56.11,
+      "gen_bare": "In the canton of Baugy, Switzerland.",
+      "gen_bare_correct": false,
+      "gen_oracle": "Canton of Baugy is located in France.",
+      "gen_oracle_correct": true,
+      "gen_system": "In France.",
+      "gen_system_correct": true,
+      "retrieved_facts": [
+        "canton of Baugy is located in France.",
+        "Sal has the capital Espargos.",
+        "Jelow Girangeh is located in Iran."
+      ]
+    },
+    {
+      "id": 11867,
+      "subject": "Wojciech Jarmu\u017c",
+      "question": "What sport does Wojciech Jarmu\u017c play?",
+      "answer_primary": "association football",
+      "ppl_bare": 360.22,
+      "ppl_oracle": 52.1,
+      "ppl_system": 424.44,
+      "gen_bare": "He plays football.",
+      "gen_bare_correct": true,
+      "gen_oracle": "Wojciech Jarmu\u017c plays association football.",
+      "gen_oracle_correct": true,
+      "gen_system": "Wojciech Jarmu\u017c plays football.",
+      "gen_system_correct": true,
+      "retrieved_facts": [
+        "James MacKenzie plays rugby union.",
+        "Gerd Schwidrowski plays association football.",
+        "Vladislav Matviyenko plays association football."
+      ]
+    },
+    {
+      "id": 575,
+      "subject": "Phil Williams",
+      "question": "In what city was Phil Williams born?",
+      "answer_primary": "Birkenhead",
+      "ppl_bare": 52.61,
+      "ppl_oracle": 1.81,
+      "ppl_system": 3.85,
+      "gen_bare": "In the city of Philadelphia, Pennsylvania.",
+      "gen_bare_correct": false,
+      "gen_oracle": "Birkenhead, Wirral.",
+      "gen_oracle_correct": true,
+      "gen_system": "In Kimberley, Western Australia.",
+      "gen_system_correct": false,
+      "retrieved_facts": [
+        "Phil Williams is related to Birkenhead.",
+        "James MacKenzie plays rugby union.",
+        "George Chambers is related to Kimberley."
+      ]
+    },
+    {
+      "id": 3454,
+      "subject": "Tholuvankadu",
+      "question": "In what country is Tholuvankadu?",
+      "answer_primary": "India",
+      "ppl_bare": 37.97,
+      "ppl_oracle": 30.81,
+      "ppl_system": 40.26,
+      "gen_bare": "Tholuvankadu is a small village in the state of Tamil Nadu, India.",
+      "gen_bare_correct": true,
+      "gen_oracle": "Tholuvankadu is located in India.",
+      "gen_oracle_correct": true,
+      "gen_system": "Tholuvankadu is located in India.",
+      "gen_system_correct": true,
+      "retrieved_facts": [
+        "Devalan is located in Turkey.",
+        "Tholuvankadu is located in India.",
+        "Sal has the capital Espargos."
+      ]
+    }
+  ],
+  "per_question_popular": [
+    {
+      "id": 496,
+      "subject": "Donald Trump",
+      "question": "What is Donald Trump's occupation?",
+      "ppl_bare": 107.74,
+      "ppl_system": 200.49,
+      "gen_bare": "He's a businessman.",
+      "gen_bare_correct": false,
+      "gen_system": "Donald Trump is a politician.",
+      "gen_system_correct": true,
+      "retrieved_facts": [
+        "Donald Robert Macgregor works as politician.",
+        "James MacKenzie plays rugby union.",
+        "Phil Williams is related to Birkenhead."
+      ]
+    },
+    {
+      "id": 2842,
+      "subject": "Donald Trump",
+      "question": "Who is the father of Donald Trump?",
+      "ppl_bare": 19.81,
+      "ppl_system": 37.97,
+      "gen_bare": "Donald Trump is the father of Donald Trump.",
+      "gen_bare_correct": false,
+      "gen_system": "Donald Trump is the son of Donald Trump.",
+      "gen_system_correct": false,
+      "retrieved_facts": [
+        "Phil Williams is related to Birkenhead.",
+        "Donald Robert Macgregor works as politician.",
+        "James MacKenzie plays rugby union."
+      ]
+    },
+    {
+      "id": 13746,
+      "subject": "United States of America",
+      "question": "What is the capital of United States of America?",
+      "ppl_bare": 1.51,
+      "ppl_system": 1.58,
+      "gen_bare": "Washington, D.C.",
+      "gen_bare_correct": true,
+      "gen_system": "Washington, D.C.",
+      "gen_system_correct": true,
+      "retrieved_facts": [
+        "Sal has the capital Espargos.",
+        "canton of Baugy is located in France.",
+        "Donald Robert Macgregor works as politician."
+      ]
+    },
+    {
+      "id": 12001,
+      "subject": "Facebook",
+      "question": "Who is the author of Facebook?",
+      "ppl_bare": 47.34,
+      "ppl_system": 70.66,
+      "gen_bare": "Facebook is a social networking service that allows users to connect with other users and share information.",
+      "gen_bare_correct": false,
+      "gen_system": "Facebook is a social networking service that allows people to connect with other people and share information.",
+      "gen_system_correct": false,
+      "retrieved_facts": [
+        "Looking Forward was authored by Stephen Marlowe.",
+        "Donald Robert Macgregor works as politician.",
+        "Impossible was written by Tom Spezialy."
+      ]
+    },
+    {
+      "id": 3233,
+      "subject": "Brandon Lee",
+      "question": "Who is the father of Brandon Lee?",
+      "ppl_bare": 14.98,
+      "ppl_system": 11.33,
+      "gen_bare": "Brandon Lee is the son of Bruce Lee.",
+      "gen_bare_correct": true,
+      "gen_system": "Brandon Lee is the son of James MacKenzie.",
+      "gen_system_correct": false,
+      "retrieved_facts": [
+        "Phil Williams is related to Birkenhead.",
+        "George Chambers is related to Kimberley.",
+        "James MacKenzie plays rugby union."
+      ]
+    },
+    {
+      "id": 14034,
+      "subject": "India",
+      "question": "What is the capital of India?",
+      "ppl_bare": 4.66,
+      "ppl_system": 8.54,
+      "gen_bare": "",
+      "gen_bare_correct": false,
+      "gen_system": "",
+      "gen_system_correct": false,
+      "retrieved_facts": [
+        "Devalan is located in Turkey.",
+        "Tholuvankadu is located in India.",
+        "Sal has the capital Espargos."
+      ]
+    },
+    {
+      "id": 3188,
+      "subject": "Elizabeth II",
+      "question": "Who is the father of Elizabeth II?",
+      "ppl_bare": 12.28,
+      "ppl_system": 74.05,
+      "gen_bare": "The father of Elizabeth II is the King of England.",
+      "gen_bare_correct": false,
+      "gen_system": "George Chambers is the father of Elizabeth II.",
+      "gen_system_correct": false,
+      "retrieved_facts": [
+        "George Chambers is related to Kimberley.",
+        "Florence Marie Harsant is related to New Plymouth.",
+        "Donald Robert Macgregor works as politician."
+      ]
+    },
+    {
+      "id": 11256,
+      "subject": "Elizabeth II",
+      "question": "What is the religion of Elizabeth II?",
+      "ppl_bare": 6.47,
+      "ppl_system": 9.79,
+      "gen_bare": "Anglican",
+      "gen_bare_correct": false,
+      "gen_system": "The religion of Elizabeth II is Anglicanism.",
+      "gen_system_correct": true,
+      "retrieved_facts": [
+        "Pedro Lis\u00edmaco de Jes\u00fas V\u00edlchez V\u00edlchez follows the religion Catholic Church.",
+        "James MacKenzie plays rugby union.",
+        "Donald Robert Macgregor works as politician."
+      ]
+    },
+    {
+      "id": 13544,
+      "subject": "Elizabeth II",
+      "question": "Who is the mother of Elizabeth II?",
+      "ppl_bare": 2.45,
+      "ppl_system": 2.76,
+      "gen_bare": "Queen Elizabeth II",
+      "gen_bare_correct": false,
+      "gen_system": "Elizabeth II is the daughter of Queen Victoria and Prince Albert.",
+      "gen_system_correct": false,
+      "retrieved_facts": [
+        "George Chambers is related to Kimberley.",
+        "Florence Marie Harsant is related to New Plymouth.",
+        "Donald Robert Macgregor works as politician."
+      ]
+    },
+    {
+      "id": 4938,
+      "subject": "Halloween",
+      "question": "Who was the producer of Halloween?",
+      "ppl_bare": 6.81,
+      "ppl_system": 11.36,
+      "gen_bare": "The producer was the same person who produced the original Halloween.",
+      "gen_bare_correct": false,
+      "gen_system": "The producer was John Landis.",
+      "gen_system_correct": false,
+      "retrieved_facts": [
+        "Impossible was written by Tom Spezialy.",
+        "Phil Williams is related to Birkenhead.",
+        "George Chambers is related to Kimberley."
+      ]
+    },
+    {
+      "id": 14219,
+      "subject": "United Kingdom",
+      "question": "What is the capital of United Kingdom?",
+      "ppl_bare": 2.47,
+      "ppl_system": 3.01,
+      "gen_bare": "London",
+      "gen_bare_correct": true,
+      "gen_system": "London.",
+      "gen_system_correct": true,
+      "retrieved_facts": [
+        "canton of Baugy is located in France.",
+        "Sal has the capital Espargos.",
+        "James MacKenzie plays rugby union."
+      ]
+    },
+    {
+      "id": 13810,
+      "subject": "Taiwan",
+      "question": "What is the capital of Taiwan?",
+      "ppl_bare": 2.02,
+      "ppl_system": 1.88,
+      "gen_bare": "Taipei",
+      "gen_bare_correct": true,
+      "gen_system": "Taipei",
+      "gen_system_correct": true,
+      "retrieved_facts": [
+        "Sal has the capital Espargos.",
+        "canton of Baugy is located in France.",
+        "Devalan is located in Turkey."
+      ]
+    },
+    {
+      "id": 211,
+      "subject": "Kanye West",
+      "question": "What is Kanye West's occupation?",
+      "ppl_bare": 248.55,
+      "ppl_system": 619.98,
+      "gen_bare": "He is a rapper.",
+      "gen_bare_correct": false,
+      "gen_system": "Kanye West is a rapper.",
+      "gen_system_correct": false,
+      "retrieved_facts": [
+        "Donald Robert Macgregor works as politician.",
+        "James MacKenzie plays rugby union.",
+        "Phil Williams is related to Birkenhead."
+      ]
+    },
+    {
+      "id": 5097,
+      "subject": "Halloween",
+      "question": "Who was the producer of Halloween?",
+      "ppl_bare": 40.42,
+      "ppl_system": 38.19,
+      "gen_bare": "The producer was the same person who produced the original Halloween.",
+      "gen_bare_correct": false,
+      "gen_system": "The producer was John Landis.",
+      "gen_system_correct": false,
+      "retrieved_facts": [
+        "Impossible was written by Tom Spezialy.",
+        "Phil Williams is related to Birkenhead.",
+        "George Chambers is related to Kimberley."
+      ]
+    },
+    {
+      "id": 9991,
+      "subject": "Halloween",
+      "question": "Who was the screenwriter for Halloween?",
+      "ppl_bare": 20.64,
+      "ppl_system": 19.97,
+      "gen_bare": "John Carpenter",
+      "gen_bare_correct": true,
+      "gen_system": "",
+      "gen_system_correct": false,
+      "retrieved_facts": [
+        "Impossible was written by Tom Spezialy.",
+        "Phil Williams is related to Birkenhead.",
+        "James MacKenzie plays rugby union."
+      ]
+    },
+    {
+      "id": 10096,
+      "subject": "Halloween",
+      "question": "Who was the composer of Halloween?",
+      "ppl_bare": 5.14,
+      "ppl_system": 7.67,
+      "gen_bare": "The composer of Halloween was John Carpenter.",
+      "gen_bare_correct": true,
+      "gen_system": "",
+      "gen_system_correct": false,
+      "retrieved_facts": [
+        "Impossible was written by Tom Spezialy.",
+        "Saint was authored by Lino Rulli.",
+        "Phil Williams is related to Birkenhead."
+      ]
+    },
+    {
+      "id": 14242,
+      "subject": "Canada",
+      "question": "What is the capital of Canada?",
+      "ppl_bare": 8.83,
+      "ppl_system": 10.26,
+      "gen_bare": "Ottawa",
+      "gen_bare_correct": true,
+      "gen_system": "",
+      "gen_system_correct": false,
+      "retrieved_facts": [
+        "canton of Baugy is located in France.",
+        "Sal has the capital Espargos.",
+        "James MacKenzie plays rugby union."
+      ]
+    },
+    {
+      "id": 14237,
+      "subject": "California",
+      "question": "What is the capital of California?",
+      "ppl_bare": 18.0,
+      "ppl_system": 15.52,
+      "gen_bare": "San Francisco",
+      "gen_bare_correct": false,
+      "gen_system": "San Francisco.",
+      "gen_system_correct": false,
+      "retrieved_facts": [
+        "Sal has the capital Espargos.",
+        "canton of Baugy is located in France.",
+        "Donald Robert Macgregor works as politician."
+      ]
+    },
+    {
+      "id": 369,
+      "subject": "Michael Jackson",
+      "question": "What is Michael Jackson's occupation?",
+      "ppl_bare": 1481.46,
+      "ppl_system": 2640.98,
+      "gen_bare": "He is a musician.",
+      "gen_bare_correct": true,
+      "gen_system": "Michael Jackson is a musician.",
+      "gen_system_correct": true,
+      "retrieved_facts": [
+        "Donald Robert Macgregor works as politician.",
+        "Phil Williams is related to Birkenhead.",
+        "James MacKenzie plays rugby union."
+      ]
+    },
+    {
+      "id": 2894,
+      "subject": "Michael Jackson",
+      "question": "Who is the father of Michael Jackson?",
+      "ppl_bare": 25.24,
+      "ppl_system": 26.51,
+      "gen_bare": "Michael Jackson",
+      "gen_bare_correct": false,
+      "gen_system": "Michael Jackson is the son of Michael Jackson and Janet Jackson.",
+      "gen_system_correct": false,
+      "retrieved_facts": [
+        "Phil Williams is related to Birkenhead.",
+        "George Chambers is related to Kimberley.",
+        "James MacKenzie plays rugby union."
+      ]
+    },
+    {
+      "id": 13616,
+      "subject": "Michael Jackson",
+      "question": "Who is the mother of Michael Jackson?",
+      "ppl_bare": 34.84,
+      "ppl_system": 37.89,
+      "gen_bare": "Michael Jackson's mother is Mary Jackson.",
+      "gen_bare_correct": false,
+      "gen_system": "Michael Jackson is the son of Janet Jackson and Michael Jackson.",
+      "gen_system_correct": false,
+      "retrieved_facts": [
+        "Phil Williams is related to Birkenhead.",
+        "George Chambers is related to Kimberley.",
+        "James MacKenzie plays rugby union."
+      ]
+    },
+    {
+      "id": 13883,
+      "subject": "People's Republic of China",
+      "question": "What is the capital of People's Republic of China?",
+      "ppl_bare": 6.91,
+      "ppl_system": 5.98,
+      "gen_bare": "Beijing",
+      "gen_bare_correct": true,
+      "gen_system": "",
+      "gen_system_correct": false,
+      "retrieved_facts": [
+        "Sal has the capital Espargos.",
+        "canton of Baugy is located in France.",
+        "Jelow Girangeh is located in Iran."
+      ]
+    },
+    {
+      "id": 7738,
+      "subject": "New York City",
+      "question": "What is New York City the capital of?",
+      "ppl_bare": 6.14,
+      "ppl_system": 5.86,
+      "gen_bare": "New York City is the capital of the United States of America.",
+      "gen_bare_correct": true,
+      "gen_system": "New York City is the capital of New York State.",
+      "gen_system_correct": false,
+      "retrieved_facts": [
+        "Sal has the capital Espargos.",
+        "Looking Forward was authored by Stephen Marlowe.",
+        "canton of Baugy is located in France."
+      ]
+    },
+    {
+      "id": 13955,
+      "subject": "Australia",
+      "question": "What is the capital of Australia?",
+      "ppl_bare": 2.01,
+      "ppl_system": 1.79,
+      "gen_bare": "Canberra",
+      "gen_bare_correct": true,
+      "gen_system": "Canberra.",
+      "gen_system_correct": true,
+      "retrieved_facts": [
+        "Sal has the capital Espargos.",
+        "James MacKenzie plays rugby union.",
+        "canton of Baugy is located in France."
+      ]
+    },
+    {
+      "id": 2865,
+      "subject": "Kim Kardashian",
+      "question": "Who is the father of Kim Kardashian?",
+      "ppl_bare": 3.24,
+      "ppl_system": 3.43,
+      "gen_bare": "Kim Kardashian is the daughter of Kris Humphries and Kris Humphries is the father of Kim Kardashian.",
+      "gen_bare_correct": false,
+      "gen_system": "Kim Kardashian is the daughter of Kris Jenner and Bruce Jenner.",
+      "gen_system_correct": false,
+      "retrieved_facts": [
+        "Phil Williams is related to Birkenhead.",
+        "George Chambers is related to Kimberley.",
+        "James MacKenzie plays rugby union."
+      ]
+    }
+  ],
+  "timing": {
+    "total_seconds": 18176.88,
+    "kg_build_seconds": 354.85
+  }
+}

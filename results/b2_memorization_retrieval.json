@@ -1,0 +1,2524 @@
+{
+  "benchmark": "B2_memorization_retrieval",
+  "model_id": "EleutherAI/pythia-1.4b",
+  "num_facts_stored": 100,
+  "metrics": {
+    "hit_at_1": 0.2,
+    "hit_at_3": 0.35,
+    "mrr": 0.2667,
+    "avg_retrieval_latency_ms": 1.164
+  },
+  "baselines": {
+    "random_hit_at_1": 0.01,
+    "random_hit_at_3": 0.03,
+    "random_mrr": 0.0519,
+    "bm25_hit_at_1": 0.42,
+    "bm25_hit_at_3": 0.54,
+    "bm25_mrr": 0.5052
+  },
+  "per_entity": [
+    {
+      "entity_id": 3008,
+      "subject": "Princess Cristina of Bourbon-Two Sicilies",
+      "question": "Who is the father of Princess Cristina of Bourbon-Two Sicilies?",
+      "correct_fact": "Princess Cristina of Bourbon-Two Sicilies has the father Francis II of the Two Sicilies.",
+      "rank": 1,
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "reciprocal_rank": 1.0,
+      "retrieval_latency_ms": 70.741,
+      "top_3_retrieved": [
+        {
+          "text": "Princess Cristina of Bourbon-Two Sicilies has the father Francis II of the Two Sicilies.",
+          "distance": 0.277079
+        },
+        {
+          "text": "Giancarlo Santi is related to Rome.",
+          "distance": 0.284846
+        },
+        {
+          "text": "Manon is related to Bern.",
+          "distance": 0.314641
+        }
+      ]
+    },
+    {
+      "entity_id": 4401,
+      "subject": "The Supplement",
+      "question": "Who was the producer of The Supplement?",
+      "correct_fact": "The Supplement was produced by Krzysztof Zanussi.",
+      "rank": null,
+      "hit_at_1": false,
+      "hit_at_3": false,
+      "reciprocal_rank": 0.0,
+      "retrieval_latency_ms": 3.67,
+      "top_3_retrieved": [
+        {
+          "text": "All I Can Do has a soundtrack composed by Dolly Parton.",
+          "distance": 0.237847
+        },
+        {
+          "text": "Dick Arndt is related to Bonners Ferry.",
+          "distance": 0.278539
+        },
+        {
+          "text": "Get You has a soundtrack composed by RedOne.",
+          "distance": 0.297209
+        }
+      ]
+    },
+    {
+      "entity_id": 6509,
+      "subject": "The Supplement",
+      "question": "Who was the director of The Supplement?",
+      "correct_fact": "The Supplement was directed by Krzysztof Zanussi.",
+      "rank": null,
+      "hit_at_1": false,
+      "hit_at_3": false,
+      "reciprocal_rank": 0.0,
+      "retrieval_latency_ms": 0.258,
+      "top_3_retrieved": [
+        {
+          "text": "All I Can Do has a soundtrack composed by Dolly Parton.",
+          "distance": 0.246298
+        },
+        {
+          "text": "Dick Arndt is related to Bonners Ferry.",
+          "distance": 0.266772
+        },
+        {
+          "text": "Adam Bennett plays ice hockey.",
+          "distance": 0.287955
+        }
+      ]
+    },
+    {
+      "entity_id": 8106,
+      "subject": "The Supplement",
+      "question": "Who was the screenwriter for The Supplement?",
+      "correct_fact": "The Supplement was written by Krzysztof Zanussi.",
+      "rank": null,
+      "hit_at_1": false,
+      "hit_at_3": false,
+      "reciprocal_rank": 0.0,
+      "retrieval_latency_ms": 0.316,
+      "top_3_retrieved": [
+        {
+          "text": "All I Can Do has a soundtrack composed by Dolly Parton.",
+          "distance": 0.270192
+        },
+        {
+          "text": "Dick Arndt is related to Bonners Ferry.",
+          "distance": 0.31646
+        },
+        {
+          "text": "Adam Bennett plays ice hockey.",
+          "distance": 0.327358
+        }
+      ]
+    },
+    {
+      "entity_id": 11548,
+      "subject": "Brunei Barracudas",
+      "question": "What sport does Brunei Barracudas play?",
+      "correct_fact": "Brunei Barracudas plays basketball.",
+      "rank": 1,
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "reciprocal_rank": 1.0,
+      "retrieval_latency_ms": 0.471,
+      "top_3_retrieved": [
+        {
+          "text": "Brunei Barracudas plays basketball.",
+          "distance": 0.31165
+        },
+        {
+          "text": "Mas is located in United States of America.",
+          "distance": 0.407346
+        },
+        {
+          "text": "Gord Gallant plays ice hockey.",
+          "distance": 0.420987
+        }
+      ]
+    },
+    {
+      "entity_id": 13086,
+      "subject": "The Wyvern's Spur",
+      "question": "Who is the author of The Wyvern's Spur?",
+      "correct_fact": "The Wyvern's Spur was authored by Kate Novak.",
+      "rank": 2,
+      "hit_at_1": false,
+      "hit_at_3": true,
+      "reciprocal_rank": 0.5,
+      "retrieval_latency_ms": 0.281,
+      "top_3_retrieved": [
+        {
+          "text": "After belongs to the genre non-fiction.",
+          "distance": 0.36126
+        },
+        {
+          "text": "The Wyvern's Spur was authored by Kate Novak.",
+          "distance": 0.392226
+        },
+        {
+          "text": "In the Mouth of the Whale belongs to the genre science fiction.",
+          "distance": 0.398171
+        }
+      ]
+    },
+    {
+      "entity_id": 1037,
+      "subject": "Louis Kasekende",
+      "question": "In what city was Louis Kasekende born?",
+      "correct_fact": "Louis Kasekende is related to Uganda.",
+      "rank": null,
+      "hit_at_1": false,
+      "hit_at_3": false,
+      "reciprocal_rank": 0.0,
+      "retrieval_latency_ms": 1.646,
+      "top_3_retrieved": [
+        {
+          "text": "Giancarlo Santi is related to Rome.",
+          "distance": 0.326472
+        },
+        {
+          "text": "Dick Arndt is related to Bonners Ferry.",
+          "distance": 0.330326
+        },
+        {
+          "text": "Georg Baumann is related to Russian Empire.",
+          "distance": 0.33436
+        }
+      ]
+    },
+    {
+      "entity_id": 1225,
+      "subject": "The Wake",
+      "question": "What genre is The Wake?",
+      "correct_fact": "The Wake belongs to the genre gothic rock.",
+      "rank": null,
+      "hit_at_1": false,
+      "hit_at_3": false,
+      "reciprocal_rank": 0.0,
+      "retrieval_latency_ms": 0.567,
+      "top_3_retrieved": [
+        {
+          "text": "Decision belongs to the genre anthology series.",
+          "distance": 0.303637
+        },
+        {
+          "text": "Point of View belongs to the genre short story.",
+          "distance": 0.304438
+        },
+        {
+          "text": "In the Mouth of the Whale belongs to the genre science fiction.",
+          "distance": 0.31778
+        }
+      ]
+    },
+    {
+      "entity_id": 2898,
+      "subject": "Me Agtsom",
+      "question": "Who is the father of Me Agtsom?",
+      "correct_fact": "Me Agtsom has the father Tridu Songtsen.",
+      "rank": 2,
+      "hit_at_1": false,
+      "hit_at_3": true,
+      "reciprocal_rank": 0.5,
+      "retrieval_latency_ms": 0.419,
+      "top_3_retrieved": [
+        {
+          "text": "Manon is related to Bern.",
+          "distance": 0.362299
+        },
+        {
+          "text": "Me Agtsom has the father Tridu Songtsen.",
+          "distance": 0.365782
+        },
+        {
+          "text": "Giancarlo Santi is related to Rome.",
+          "distance": 0.404489
+        }
+      ]
+    },
+    {
+      "entity_id": 5604,
+      "subject": "Heart",
+      "question": "Who was the producer of Heart?",
+      "correct_fact": "Heart was produced by Vittorio De Sica.",
+      "rank": null,
+      "hit_at_1": false,
+      "hit_at_3": false,
+      "reciprocal_rank": 0.0,
+      "retrieval_latency_ms": 0.379,
+      "top_3_retrieved": [
+        {
+          "text": "All I Can Do has a soundtrack composed by Dolly Parton.",
+          "distance": 0.259393
+        },
+        {
+          "text": "Johnny belongs to the genre pop music.",
+          "distance": 0.312618
+        },
+        {
+          "text": "Get You has a soundtrack composed by RedOne.",
+          "distance": 0.315949
+        }
+      ]
+    },
+    {
+      "entity_id": 6081,
+      "subject": "The Mountain",
+      "question": "Who was the director of The Mountain?",
+      "correct_fact": "The Mountain was directed by Markus Imhoof.",
+      "rank": null,
+      "hit_at_1": false,
+      "hit_at_3": false,
+      "reciprocal_rank": 0.0,
+      "retrieval_latency_ms": 1.566,
+      "top_3_retrieved": [
+        {
+          "text": "All I Can Do has a soundtrack composed by Dolly Parton.",
+          "distance": 0.232061
+        },
+        {
+          "text": "Madman at War belongs to the genre comedy film.",
+          "distance": 0.267966
+        },
+        {
+          "text": "Adam Bennett plays ice hockey.",
+          "distance": 0.271264
+        }
+      ]
+    },
+    {
+      "entity_id": 6126,
+      "subject": "The Heroes",
+      "question": "Who was the director of The Heroes?",
+      "correct_fact": "The Heroes was directed by Wu Ma.",
+      "rank": null,
+      "hit_at_1": false,
+      "hit_at_3": false,
+      "reciprocal_rank": 0.0,
+      "retrieval_latency_ms": 0.385,
+      "top_3_retrieved": [
+        {
+          "text": "All I Can Do has a soundtrack composed by Dolly Parton.",
+          "distance": 0.2407
+        },
+        {
+          "text": "Madman at War belongs to the genre comedy film.",
+          "distance": 0.262217
+        },
+        {
+          "text": "Decision belongs to the genre anthology series.",
+          "distance": 0.274646
+        }
+      ]
+    },
+    {
+      "entity_id": 6217,
+      "subject": "The Best Man",
+      "question": "Who was the director of The Best Man?",
+      "correct_fact": "The Best Man was directed by Pupi Avati.",
+      "rank": null,
+      "hit_at_1": false,
+      "hit_at_3": false,
+      "reciprocal_rank": 0.0,
+      "retrieval_latency_ms": 0.263,
+      "top_3_retrieved": [
+        {
+          "text": "All I Can Do has a soundtrack composed by Dolly Parton.",
+          "distance": 0.221886
+        },
+        {
+          "text": "Adam Bennett plays ice hockey.",
+          "distance": 0.262053
+        },
+        {
+          "text": "Dick Arndt is related to Bonners Ferry.",
+          "distance": 0.270245
+        }
+      ]
+    },
+    {
+      "entity_id": 6321,
+      "subject": "The Knitting",
+      "question": "Who was the director of The Knitting?",
+      "correct_fact": "The Knitting was directed by Yoon Eun-hye.",
+      "rank": null,
+      "hit_at_1": false,
+      "hit_at_3": false,
+      "reciprocal_rank": 0.0,
+      "retrieval_latency_ms": 0.404,
+      "top_3_retrieved": [
+        {
+          "text": "All I Can Do has a soundtrack composed by Dolly Parton.",
+          "distance": 0.287632
+        },
+        {
+          "text": "After belongs to the genre non-fiction.",
+          "distance": 0.325275
+        },
+        {
+          "text": "Adam Bennett plays ice hockey.",
+          "distance": 0.336186
+        }
+      ]
+    },
+    {
+      "entity_id": 6455,
+      "subject": "Songs",
+      "question": "Who was the director of Songs?",
+      "correct_fact": "Songs was directed by Stan Brakhage.",
+      "rank": null,
+      "hit_at_1": false,
+      "hit_at_3": false,
+      "reciprocal_rank": 0.0,
+      "retrieval_latency_ms": 0.53,
+      "top_3_retrieved": [
+        {
+          "text": "All I Can Do has a soundtrack composed by Dolly Parton.",
+          "distance": 0.262472
+        },
+        {
+          "text": "Johnny belongs to the genre pop music.",
+          "distance": 0.278884
+        },
+        {
+          "text": "Get You has a soundtrack composed by RedOne.",
+          "distance": 0.323339
+        }
+      ]
+    },
+    {
+      "entity_id": 6818,
+      "subject": "Way Out",
+      "question": "Who was the director of Way Out?",
+      "correct_fact": "Way Out was directed by Irvin Yeaworth.",
+      "rank": null,
+      "hit_at_1": false,
+      "hit_at_3": false,
+      "reciprocal_rank": 0.0,
+      "retrieval_latency_ms": 0.527,
+      "top_3_retrieved": [
+        {
+          "text": "All I Can Do has a soundtrack composed by Dolly Parton.",
+          "distance": 0.298601
+        },
+        {
+          "text": "Madman at War belongs to the genre comedy film.",
+          "distance": 0.316542
+        },
+        {
+          "text": "After belongs to the genre non-fiction.",
+          "distance": 0.320739
+        }
+      ]
+    },
+    {
+      "entity_id": 7356,
+      "subject": "Desire",
+      "question": "Who was the director of Desire?",
+      "correct_fact": "Desire was directed by Colleen Murphy.",
+      "rank": null,
+      "hit_at_1": false,
+      "hit_at_3": false,
+      "reciprocal_rank": 0.0,
+      "retrieval_latency_ms": 0.383,
+      "top_3_retrieved": [
+        {
+          "text": "All I Can Do has a soundtrack composed by Dolly Parton.",
+          "distance": 0.241696
+        },
+        {
+          "text": "Madman at War belongs to the genre comedy film.",
+          "distance": 0.273593
+        },
+        {
+          "text": "Bro belongs to the genre science fiction.",
+          "distance": 0.284701
+        }
+      ]
+    },
+    {
+      "entity_id": 8306,
+      "subject": "Heart",
+      "question": "Who was the screenwriter for Heart?",
+      "correct_fact": "Heart was written by Vittorio De Sica.",
+      "rank": null,
+      "hit_at_1": false,
+      "hit_at_3": false,
+      "reciprocal_rank": 0.0,
+      "retrieval_latency_ms": 0.33,
+      "top_3_retrieved": [
+        {
+          "text": "All I Can Do has a soundtrack composed by Dolly Parton.",
+          "distance": 0.252697
+        },
+        {
+          "text": "Madman at War belongs to the genre comedy film.",
+          "distance": 0.310944
+        },
+        {
+          "text": "Get You has a soundtrack composed by RedOne.",
+          "distance": 0.324985
+        }
+      ]
+    },
+    {
+      "entity_id": 11865,
+      "subject": "Peter Bircumshaw",
+      "question": "What sport does Peter Bircumshaw play?",
+      "correct_fact": "Peter Bircumshaw plays association football.",
+      "rank": 1,
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "reciprocal_rank": 1.0,
+      "retrieval_latency_ms": 1.081,
+      "top_3_retrieved": [
+        {
+          "text": "Peter Bircumshaw plays association football.",
+          "distance": 0.276476
+        },
+        {
+          "text": "Gord Gallant plays ice hockey.",
+          "distance": 0.284447
+        },
+        {
+          "text": "Adam Bennett plays ice hockey.",
+          "distance": 0.300185
+        }
+      ]
+    },
+    {
+      "entity_id": 12596,
+      "subject": "Sketches New and Old",
+      "question": "Who is the author of Sketches New and Old?",
+      "correct_fact": "Sketches New and Old was authored by Mark Twain.",
+      "rank": 2,
+      "hit_at_1": false,
+      "hit_at_3": true,
+      "reciprocal_rank": 0.5,
+      "retrieval_latency_ms": 0.318,
+      "top_3_retrieved": [
+        {
+          "text": "After belongs to the genre non-fiction.",
+          "distance": 0.282319
+        },
+        {
+          "text": "Sketches New and Old was authored by Mark Twain.",
+          "distance": 0.319989
+        },
+        {
+          "text": "Point of View belongs to the genre short story.",
+          "distance": 0.3445
+        }
+      ]
+    },
+    {
+      "entity_id": 13366,
+      "subject": "Easter",
+      "question": "Who is the author of Easter?",
+      "correct_fact": "Easter was authored by August Strindberg.",
+      "rank": null,
+      "hit_at_1": false,
+      "hit_at_3": false,
+      "reciprocal_rank": 0.0,
+      "retrieval_latency_ms": 0.383,
+      "top_3_retrieved": [
+        {
+          "text": "After belongs to the genre non-fiction.",
+          "distance": 0.288192
+        },
+        {
+          "text": "Bro belongs to the genre science fiction.",
+          "distance": 0.346938
+        },
+        {
+          "text": "In the Mouth of the Whale belongs to the genre science fiction.",
+          "distance": 0.350446
+        }
+      ]
+    },
+    {
+      "entity_id": 1273,
+      "subject": "Point of View",
+      "question": "What genre is Point of View?",
+      "correct_fact": "Point of View belongs to the genre short story.",
+      "rank": 1,
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "reciprocal_rank": 1.0,
+      "retrieval_latency_ms": 0.314,
+      "top_3_retrieved": [
+        {
+          "text": "Point of View belongs to the genre short story.",
+          "distance": 0.320984
+        },
+        {
+          "text": "Bro belongs to the genre science fiction.",
+          "distance": 0.346829
+        },
+        {
+          "text": "After belongs to the genre non-fiction.",
+          "distance": 0.351929
+        }
+      ]
+    },
+    {
+      "entity_id": 2381,
+      "subject": "Decision",
+      "question": "What genre is Decision?",
+      "correct_fact": "Decision belongs to the genre anthology series.",
+      "rank": 1,
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "reciprocal_rank": 1.0,
+      "retrieval_latency_ms": 0.232,
+      "top_3_retrieved": [
+        {
+          "text": "Decision belongs to the genre anthology series.",
+          "distance": 0.373772
+        },
+        {
+          "text": "Point of View belongs to the genre short story.",
+          "distance": 0.378972
+        },
+        {
+          "text": "After belongs to the genre non-fiction.",
+          "distance": 0.391503
+        }
+      ]
+    },
+    {
+      "entity_id": 2484,
+      "subject": "After",
+      "question": "What genre is After?",
+      "correct_fact": "After belongs to the genre non-fiction.",
+      "rank": 3,
+      "hit_at_1": false,
+      "hit_at_3": true,
+      "reciprocal_rank": 0.3333,
+      "retrieval_latency_ms": 0.221,
+      "top_3_retrieved": [
+        {
+          "text": "Point of View belongs to the genre short story.",
+          "distance": 0.340751
+        },
+        {
+          "text": "Decision belongs to the genre anthology series.",
+          "distance": 0.341297
+        },
+        {
+          "text": "After belongs to the genre non-fiction.",
+          "distance": 0.341378
+        }
+      ]
+    },
+    {
+      "entity_id": 4317,
+      "subject": "Filming The Trial",
+      "question": "Who was the producer of Filming The Trial?",
+      "correct_fact": "Filming The Trial was produced by Orson Welles.",
+      "rank": null,
+      "hit_at_1": false,
+      "hit_at_3": false,
+      "reciprocal_rank": 0.0,
+      "retrieval_latency_ms": 0.269,
+      "top_3_retrieved": [
+        {
+          "text": "All I Can Do has a soundtrack composed by Dolly Parton.",
+          "distance": 0.263166
+        },
+        {
+          "text": "Get You has a soundtrack composed by RedOne.",
+          "distance": 0.30401
+        },
+        {
+          "text": "Dick Arndt is related to Bonners Ferry.",
+          "distance": 0.311727
+        }
+      ]
+    },
+    {
+      "entity_id": 8876,
+      "subject": "Haircut",
+      "question": "Who was the screenwriter for Haircut?",
+      "correct_fact": "Haircut was written by Joaquim Sapinho.",
+      "rank": null,
+      "hit_at_1": false,
+      "hit_at_3": false,
+      "reciprocal_rank": 0.0,
+      "retrieval_latency_ms": 0.479,
+      "top_3_retrieved": [
+        {
+          "text": "All I Can Do has a soundtrack composed by Dolly Parton.",
+          "distance": 0.253903
+        },
+        {
+          "text": "Madman at War belongs to the genre comedy film.",
+          "distance": 0.315072
+        },
+        {
+          "text": "Adam Bennett plays ice hockey.",
+          "distance": 0.316728
+        }
+      ]
+    },
+    {
+      "entity_id": 9778,
+      "subject": "Jam Session",
+      "question": "Who was the screenwriter for Jam Session?",
+      "correct_fact": "Jam Session was written by Duke Ellington.",
+      "rank": null,
+      "hit_at_1": false,
+      "hit_at_3": false,
+      "reciprocal_rank": 0.0,
+      "retrieval_latency_ms": 0.28,
+      "top_3_retrieved": [
+        {
+          "text": "All I Can Do has a soundtrack composed by Dolly Parton.",
+          "distance": 0.261276
+        },
+        {
+          "text": "Get You has a soundtrack composed by RedOne.",
+          "distance": 0.31034
+        },
+        {
+          "text": "Dick Arndt is related to Bonners Ferry.",
+          "distance": 0.323525
+        }
+      ]
+    },
+    {
+      "entity_id": 10801,
+      "subject": "La Silvia",
+      "question": "Who was the composer of La Silvia?",
+      "correct_fact": "La Silvia has a soundtrack composed by Antonio Vivaldi.",
+      "rank": 1,
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "reciprocal_rank": 1.0,
+      "retrieval_latency_ms": 0.335,
+      "top_3_retrieved": [
+        {
+          "text": "La Silvia has a soundtrack composed by Antonio Vivaldi.",
+          "distance": 0.299422
+        },
+        {
+          "text": "All I Can Do has a soundtrack composed by Dolly Parton.",
+          "distance": 0.30721
+        },
+        {
+          "text": "Manon is related to Bern.",
+          "distance": 0.309466
+        }
+      ]
+    },
+    {
+      "entity_id": 10996,
+      "subject": "That's What Love Is Made Of",
+      "question": "Who was the composer of That's What Love Is Made Of?",
+      "correct_fact": "That's What Love Is Made Of has a soundtrack composed by Smokey Robinson.",
+      "rank": 3,
+      "hit_at_1": false,
+      "hit_at_3": true,
+      "reciprocal_rank": 0.3333,
+      "retrieval_latency_ms": 2.038,
+      "top_3_retrieved": [
+        {
+          "text": "All I Can Do has a soundtrack composed by Dolly Parton.",
+          "distance": 0.308975
+        },
+        {
+          "text": "Johnny belongs to the genre pop music.",
+          "distance": 0.330619
+        },
+        {
+          "text": "That's What Love Is Made Of has a soundtrack composed by Smokey Robinson.",
+          "distance": 0.358731
+        }
+      ]
+    },
+    {
+      "entity_id": 12421,
+      "subject": "Rowan and the Travellers",
+      "question": "Who is the author of Rowan and the Travellers?",
+      "correct_fact": "Rowan and the Travellers was authored by Jennifer Rowe.",
+      "rank": 2,
+      "hit_at_1": false,
+      "hit_at_3": true,
+      "reciprocal_rank": 0.5,
+      "retrieval_latency_ms": 0.258,
+      "top_3_retrieved": [
+        {
+          "text": "After belongs to the genre non-fiction.",
+          "distance": 0.293703
+        },
+        {
+          "text": "Rowan and the Travellers was authored by Jennifer Rowe.",
+          "distance": 0.333044
+        },
+        {
+          "text": "Lost was authored by Michael Robotham.",
+          "distance": 0.345455
+        }
+      ]
+    },
+    {
+      "entity_id": 12746,
+      "subject": "Point of View",
+      "question": "Who is the author of Point of View?",
+      "correct_fact": "Point of View was authored by Isaac Asimov.",
+      "rank": null,
+      "hit_at_1": false,
+      "hit_at_3": false,
+      "reciprocal_rank": 0.0,
+      "retrieval_latency_ms": 0.34,
+      "top_3_retrieved": [
+        {
+          "text": "After belongs to the genre non-fiction.",
+          "distance": 0.279003
+        },
+        {
+          "text": "Lost was authored by Michael Robotham.",
+          "distance": 0.326109
+        },
+        {
+          "text": "Point of View belongs to the genre short story.",
+          "distance": 0.332345
+        }
+      ]
+    },
+    {
+      "entity_id": 2521,
+      "subject": "Shion",
+      "question": "What genre is Shion?",
+      "correct_fact": "Shion belongs to the genre rhythm and blues.",
+      "rank": null,
+      "hit_at_1": false,
+      "hit_at_3": false,
+      "reciprocal_rank": 0.0,
+      "retrieval_latency_ms": 0.328,
+      "top_3_retrieved": [
+        {
+          "text": "Bro belongs to the genre science fiction.",
+          "distance": 0.37293
+        },
+        {
+          "text": "Decision belongs to the genre anthology series.",
+          "distance": 0.392427
+        },
+        {
+          "text": "Point of View belongs to the genre short story.",
+          "distance": 0.408527
+        }
+      ]
+    },
+    {
+      "entity_id": 2806,
+      "subject": "Muhammad Ibn Abi'l-Saj",
+      "question": "Who is the father of Muhammad Ibn Abi'l-Saj?",
+      "correct_fact": "Muhammad Ibn Abi'l-Saj has the father Abi'l-Saj Devdad.",
+      "rank": 1,
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "reciprocal_rank": 1.0,
+      "retrieval_latency_ms": 1.616,
+      "top_3_retrieved": [
+        {
+          "text": "Muhammad Ibn Abi'l-Saj has the father Abi'l-Saj Devdad.",
+          "distance": 0.306365
+        },
+        {
+          "text": "Balendukht has the father Hormizd III.",
+          "distance": 0.418743
+        },
+        {
+          "text": "Giancarlo Santi is related to Rome.",
+          "distance": 0.422373
+        }
+      ]
+    },
+    {
+      "entity_id": 7078,
+      "subject": "Free Love",
+      "question": "Who was the director of Free Love?",
+      "correct_fact": "Free Love was directed by Hobart Henley.",
+      "rank": null,
+      "hit_at_1": false,
+      "hit_at_3": false,
+      "reciprocal_rank": 0.0,
+      "retrieval_latency_ms": 0.35,
+      "top_3_retrieved": [
+        {
+          "text": "All I Can Do has a soundtrack composed by Dolly Parton.",
+          "distance": 0.253328
+        },
+        {
+          "text": "Dick Arndt is related to Bonners Ferry.",
+          "distance": 0.260767
+        },
+        {
+          "text": "Adam Bennett plays ice hockey.",
+          "distance": 0.295901
+        }
+      ]
+    },
+    {
+      "entity_id": 7790,
+      "subject": "H\u00f8jby",
+      "question": "What is H\u00f8jby the capital of?",
+      "correct_fact": "H\u00f8jby is related to Odsherred Municipality.",
+      "rank": null,
+      "hit_at_1": false,
+      "hit_at_3": false,
+      "reciprocal_rank": 0.0,
+      "retrieval_latency_ms": 0.279,
+      "top_3_retrieved": [
+        {
+          "text": "Anse is located in France.",
+          "distance": 0.365406
+        },
+        {
+          "text": "Mas is located in United States of America.",
+          "distance": 0.405579
+        },
+        {
+          "text": "After belongs to the genre non-fiction.",
+          "distance": 0.428149
+        }
+      ]
+    },
+    {
+      "entity_id": 8647,
+      "subject": "Yellow Cargo",
+      "question": "Who was the screenwriter for Yellow Cargo?",
+      "correct_fact": "Yellow Cargo was written by Crane Wilbur.",
+      "rank": null,
+      "hit_at_1": false,
+      "hit_at_3": false,
+      "reciprocal_rank": 0.0,
+      "retrieval_latency_ms": 0.239,
+      "top_3_retrieved": [
+        {
+          "text": "All I Can Do has a soundtrack composed by Dolly Parton.",
+          "distance": 0.256055
+        },
+        {
+          "text": "Dick Arndt is related to Bonners Ferry.",
+          "distance": 0.310187
+        },
+        {
+          "text": "Madman at War belongs to the genre comedy film.",
+          "distance": 0.315665
+        }
+      ]
+    },
+    {
+      "entity_id": 10046,
+      "subject": "All I Can Do",
+      "question": "Who was the composer of All I Can Do?",
+      "correct_fact": "All I Can Do has a soundtrack composed by Dolly Parton.",
+      "rank": 1,
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "reciprocal_rank": 1.0,
+      "retrieval_latency_ms": 0.547,
+      "top_3_retrieved": [
+        {
+          "text": "All I Can Do has a soundtrack composed by Dolly Parton.",
+          "distance": 0.266669
+        },
+        {
+          "text": "Johnny belongs to the genre pop music.",
+          "distance": 0.294069
+        },
+        {
+          "text": "After belongs to the genre non-fiction.",
+          "distance": 0.321145
+        }
+      ]
+    },
+    {
+      "entity_id": 10454,
+      "subject": "Get You",
+      "question": "Who was the composer of Get You?",
+      "correct_fact": "Get You has a soundtrack composed by RedOne.",
+      "rank": null,
+      "hit_at_1": false,
+      "hit_at_3": false,
+      "reciprocal_rank": 0.0,
+      "retrieval_latency_ms": 0.334,
+      "top_3_retrieved": [
+        {
+          "text": "Johnny belongs to the genre pop music.",
+          "distance": 0.378842
+        },
+        {
+          "text": "All I Can Do has a soundtrack composed by Dolly Parton.",
+          "distance": 0.407785
+        },
+        {
+          "text": "After belongs to the genre non-fiction.",
+          "distance": 0.432262
+        }
+      ]
+    },
+    {
+      "entity_id": 11449,
+      "subject": "Gord Gallant",
+      "question": "What sport does Gord Gallant play?",
+      "correct_fact": "Gord Gallant plays ice hockey.",
+      "rank": 1,
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "reciprocal_rank": 1.0,
+      "retrieval_latency_ms": 0.271,
+      "top_3_retrieved": [
+        {
+          "text": "Gord Gallant plays ice hockey.",
+          "distance": 0.239812
+        },
+        {
+          "text": "Adam Bennett plays ice hockey.",
+          "distance": 0.296206
+        },
+        {
+          "text": "Peter Bircumshaw plays association football.",
+          "distance": 0.320549
+        }
+      ]
+    },
+    {
+      "entity_id": 12792,
+      "subject": "Home Free!",
+      "question": "Who is the author of Home Free!?",
+      "correct_fact": "Home Free! was authored by Lanford Wilson.",
+      "rank": null,
+      "hit_at_1": false,
+      "hit_at_3": false,
+      "reciprocal_rank": 0.0,
+      "retrieval_latency_ms": 0.248,
+      "top_3_retrieved": [
+        {
+          "text": "After belongs to the genre non-fiction.",
+          "distance": 0.294435
+        },
+        {
+          "text": "All I Can Do has a soundtrack composed by Dolly Parton.",
+          "distance": 0.319082
+        },
+        {
+          "text": "Lost was authored by Michael Robotham.",
+          "distance": 0.322729
+        }
+      ]
+    },
+    {
+      "entity_id": 12979,
+      "subject": "The Boat",
+      "question": "Who is the author of The Boat?",
+      "correct_fact": "The Boat was authored by Nam Le.",
+      "rank": null,
+      "hit_at_1": false,
+      "hit_at_3": false,
+      "reciprocal_rank": 0.0,
+      "retrieval_latency_ms": 0.509,
+      "top_3_retrieved": [
+        {
+          "text": "After belongs to the genre non-fiction.",
+          "distance": 0.356868
+        },
+        {
+          "text": "In the Mouth of the Whale belongs to the genre science fiction.",
+          "distance": 0.404618
+        },
+        {
+          "text": "Point of View belongs to the genre short story.",
+          "distance": 0.41432
+        }
+      ]
+    },
+    {
+      "entity_id": 13321,
+      "subject": "K.",
+      "question": "Who is the author of K.?",
+      "correct_fact": "K. was authored by Mary Roberts Rinehart.",
+      "rank": null,
+      "hit_at_1": false,
+      "hit_at_3": false,
+      "reciprocal_rank": 0.0,
+      "retrieval_latency_ms": 0.402,
+      "top_3_retrieved": [
+        {
+          "text": "Manon is related to Bern.",
+          "distance": 0.475668
+        },
+        {
+          "text": "Martyn Liadov is related to Moscow.",
+          "distance": 0.518699
+        },
+        {
+          "text": "After belongs to the genre non-fiction.",
+          "distance": 0.549223
+        }
+      ]
+    },
+    {
+      "entity_id": 747,
+      "subject": "Martyn Liadov",
+      "question": "In what city was Martyn Liadov born?",
+      "correct_fact": "Martyn Liadov is related to Moscow.",
+      "rank": 1,
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "reciprocal_rank": 1.0,
+      "retrieval_latency_ms": 0.437,
+      "top_3_retrieved": [
+        {
+          "text": "Martyn Liadov is related to Moscow.",
+          "distance": 0.278446
+        },
+        {
+          "text": "Giancarlo Santi is related to Rome.",
+          "distance": 0.317773
+        },
+        {
+          "text": "Georg Baumann is related to Russian Empire.",
+          "distance": 0.322121
+        }
+      ]
+    },
+    {
+      "entity_id": 819,
+      "subject": "Dick Arndt",
+      "question": "In what city was Dick Arndt born?",
+      "correct_fact": "Dick Arndt is related to Bonners Ferry.",
+      "rank": 1,
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "reciprocal_rank": 1.0,
+      "retrieval_latency_ms": 0.336,
+      "top_3_retrieved": [
+        {
+          "text": "Dick Arndt is related to Bonners Ferry.",
+          "distance": 0.274343
+        },
+        {
+          "text": "All I Can Do has a soundtrack composed by Dolly Parton.",
+          "distance": 0.301629
+        },
+        {
+          "text": "Gord Gallant plays ice hockey.",
+          "distance": 0.317662
+        }
+      ]
+    },
+    {
+      "entity_id": 1007,
+      "subject": "Giancarlo Santi",
+      "question": "In what city was Giancarlo Santi born?",
+      "correct_fact": "Giancarlo Santi is related to Rome.",
+      "rank": 1,
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "reciprocal_rank": 1.0,
+      "retrieval_latency_ms": 0.423,
+      "top_3_retrieved": [
+        {
+          "text": "Giancarlo Santi is related to Rome.",
+          "distance": 0.263495
+        },
+        {
+          "text": "Gord Gallant plays ice hockey.",
+          "distance": 0.311396
+        },
+        {
+          "text": "All I Can Do has a soundtrack composed by Dolly Parton.",
+          "distance": 0.320376
+        }
+      ]
+    },
+    {
+      "entity_id": 1176,
+      "subject": "Tomato",
+      "question": "What genre is Tomato?",
+      "correct_fact": "Tomato belongs to the genre alternative rock.",
+      "rank": null,
+      "hit_at_1": false,
+      "hit_at_3": false,
+      "reciprocal_rank": 0.0,
+      "retrieval_latency_ms": 0.385,
+      "top_3_retrieved": [
+        {
+          "text": "After belongs to the genre non-fiction.",
+          "distance": 0.34327
+        },
+        {
+          "text": "Bro belongs to the genre science fiction.",
+          "distance": 0.345727
+        },
+        {
+          "text": "Decision belongs to the genre anthology series.",
+          "distance": 0.349755
+        }
+      ]
+    },
+    {
+      "entity_id": 2113,
+      "subject": "Bro",
+      "question": "What genre is Bro?",
+      "correct_fact": "Bro belongs to the genre science fiction.",
+      "rank": 1,
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "reciprocal_rank": 1.0,
+      "retrieval_latency_ms": 0.386,
+      "top_3_retrieved": [
+        {
+          "text": "Bro belongs to the genre science fiction.",
+          "distance": 0.324299
+        },
+        {
+          "text": "Decision belongs to the genre anthology series.",
+          "distance": 0.344834
+        },
+        {
+          "text": "Point of View belongs to the genre short story.",
+          "distance": 0.363043
+        }
+      ]
+    },
+    {
+      "entity_id": 2347,
+      "subject": "In the Mouth of the Whale",
+      "question": "What genre is In the Mouth of the Whale?",
+      "correct_fact": "In the Mouth of the Whale belongs to the genre science fiction.",
+      "rank": null,
+      "hit_at_1": false,
+      "hit_at_3": false,
+      "reciprocal_rank": 0.0,
+      "retrieval_latency_ms": 0.326,
+      "top_3_retrieved": [
+        {
+          "text": "After belongs to the genre non-fiction.",
+          "distance": 0.333502
+        },
+        {
+          "text": "Point of View belongs to the genre short story.",
+          "distance": 0.347772
+        },
+        {
+          "text": "Decision belongs to the genre anthology series.",
+          "distance": 0.352553
+        }
+      ]
+    },
+    {
+      "entity_id": 2926,
+      "subject": "Balendukht",
+      "question": "Who is the father of Balendukht?",
+      "correct_fact": "Balendukht has the father Hormizd III.",
+      "rank": 2,
+      "hit_at_1": false,
+      "hit_at_3": true,
+      "reciprocal_rank": 0.5,
+      "retrieval_latency_ms": 0.266,
+      "top_3_retrieved": [
+        {
+          "text": "Me Agtsom has the father Tridu Songtsen.",
+          "distance": 0.338129
+        },
+        {
+          "text": "Balendukht has the father Hormizd III.",
+          "distance": 0.342265
+        },
+        {
+          "text": "Muhammad Ibn Abi'l-Saj has the father Abi'l-Saj Devdad.",
+          "distance": 0.351832
+        }
+      ]
+    },
+    {
+      "entity_id": 4888,
+      "subject": "Us Two",
+      "question": "Who was the producer of Us Two?",
+      "correct_fact": "Us Two was produced by Claude Lelouch.",
+      "rank": null,
+      "hit_at_1": false,
+      "hit_at_3": false,
+      "reciprocal_rank": 0.0,
+      "retrieval_latency_ms": 0.312,
+      "top_3_retrieved": [
+        {
+          "text": "All I Can Do has a soundtrack composed by Dolly Parton.",
+          "distance": 0.237754
+        },
+        {
+          "text": "Johnny belongs to the genre pop music.",
+          "distance": 0.297597
+        },
+        {
+          "text": "Get You has a soundtrack composed by RedOne.",
+          "distance": 0.301829
+        }
+      ]
+    },
+    {
+      "entity_id": 6348,
+      "subject": "Cousin Bobby",
+      "question": "Who was the director of Cousin Bobby?",
+      "correct_fact": "Cousin Bobby was directed by Jonathan Demme.",
+      "rank": null,
+      "hit_at_1": false,
+      "hit_at_3": false,
+      "reciprocal_rank": 0.0,
+      "retrieval_latency_ms": 0.275,
+      "top_3_retrieved": [
+        {
+          "text": "All I Can Do has a soundtrack composed by Dolly Parton.",
+          "distance": 0.237465
+        },
+        {
+          "text": "Dick Arndt is related to Bonners Ferry.",
+          "distance": 0.253784
+        },
+        {
+          "text": "Adam Bennett plays ice hockey.",
+          "distance": 0.275703
+        }
+      ]
+    },
+    {
+      "entity_id": 7221,
+      "subject": "Swamp Woman",
+      "question": "Who was the director of Swamp Woman?",
+      "correct_fact": "Swamp Woman was directed by Elmer Clifton.",
+      "rank": null,
+      "hit_at_1": false,
+      "hit_at_3": false,
+      "reciprocal_rank": 0.0,
+      "retrieval_latency_ms": 0.512,
+      "top_3_retrieved": [
+        {
+          "text": "All I Can Do has a soundtrack composed by Dolly Parton.",
+          "distance": 0.217578
+        },
+        {
+          "text": "Dick Arndt is related to Bonners Ferry.",
+          "distance": 0.250935
+        },
+        {
+          "text": "Adam Bennett plays ice hockey.",
+          "distance": 0.272052
+        }
+      ]
+    },
+    {
+      "entity_id": 8353,
+      "subject": "Pan",
+      "question": "Who was the screenwriter for Pan?",
+      "correct_fact": "Pan was written by Henning Carlsen.",
+      "rank": null,
+      "hit_at_1": false,
+      "hit_at_3": false,
+      "reciprocal_rank": 0.0,
+      "retrieval_latency_ms": 0.231,
+      "top_3_retrieved": [
+        {
+          "text": "All I Can Do has a soundtrack composed by Dolly Parton.",
+          "distance": 0.2803
+        },
+        {
+          "text": "Madman at War belongs to the genre comedy film.",
+          "distance": 0.301509
+        },
+        {
+          "text": "Get You has a soundtrack composed by RedOne.",
+          "distance": 0.321189
+        }
+      ]
+    },
+    {
+      "entity_id": 9924,
+      "subject": "Investment",
+      "question": "Who was the screenwriter for Investment?",
+      "correct_fact": "Investment was written by Ratnakar Matkari.",
+      "rank": null,
+      "hit_at_1": false,
+      "hit_at_3": false,
+      "reciprocal_rank": 0.0,
+      "retrieval_latency_ms": 0.229,
+      "top_3_retrieved": [
+        {
+          "text": "All I Can Do has a soundtrack composed by Dolly Parton.",
+          "distance": 0.319779
+        },
+        {
+          "text": "Madman at War belongs to the genre comedy film.",
+          "distance": 0.345631
+        },
+        {
+          "text": "Bro belongs to the genre science fiction.",
+          "distance": 0.354638
+        }
+      ]
+    },
+    {
+      "entity_id": 11527,
+      "subject": "Adam Bennett",
+      "question": "What sport does Adam Bennett play?",
+      "correct_fact": "Adam Bennett plays ice hockey.",
+      "rank": 1,
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "reciprocal_rank": 1.0,
+      "retrieval_latency_ms": 0.232,
+      "top_3_retrieved": [
+        {
+          "text": "Adam Bennett plays ice hockey.",
+          "distance": 0.241269
+        },
+        {
+          "text": "Gord Gallant plays ice hockey.",
+          "distance": 0.263582
+        },
+        {
+          "text": "Peter Bircumshaw plays association football.",
+          "distance": 0.292237
+        }
+      ]
+    },
+    {
+      "entity_id": 11568,
+      "subject": "Thiago Quirino",
+      "question": "What sport does Thiago Quirino play?",
+      "correct_fact": "Thiago Quirino plays association football.",
+      "rank": null,
+      "hit_at_1": false,
+      "hit_at_3": false,
+      "reciprocal_rank": 0.0,
+      "retrieval_latency_ms": 0.417,
+      "top_3_retrieved": [
+        {
+          "text": "Gord Gallant plays ice hockey.",
+          "distance": 0.296858
+        },
+        {
+          "text": "Peter Bircumshaw plays association football.",
+          "distance": 0.317106
+        },
+        {
+          "text": "Adam Bennett plays ice hockey.",
+          "distance": 0.325142
+        }
+      ]
+    },
+    {
+      "entity_id": 12347,
+      "subject": "Lost",
+      "question": "Who is the author of Lost?",
+      "correct_fact": "Lost was authored by Michael Robotham.",
+      "rank": null,
+      "hit_at_1": false,
+      "hit_at_3": false,
+      "reciprocal_rank": 0.0,
+      "retrieval_latency_ms": 0.183,
+      "top_3_retrieved": [
+        {
+          "text": "After belongs to the genre non-fiction.",
+          "distance": 0.322265
+        },
+        {
+          "text": "In the Mouth of the Whale belongs to the genre science fiction.",
+          "distance": 0.345721
+        },
+        {
+          "text": "Bro belongs to the genre science fiction.",
+          "distance": 0.349059
+        }
+      ]
+    },
+    {
+      "entity_id": 12956,
+      "subject": "Match",
+      "question": "Who is the author of Match?",
+      "correct_fact": "Match was authored by Stephen Belber.",
+      "rank": 2,
+      "hit_at_1": false,
+      "hit_at_3": true,
+      "reciprocal_rank": 0.5,
+      "retrieval_latency_ms": 0.318,
+      "top_3_retrieved": [
+        {
+          "text": "After belongs to the genre non-fiction.",
+          "distance": 0.391695
+        },
+        {
+          "text": "Match was authored by Stephen Belber.",
+          "distance": 0.437803
+        },
+        {
+          "text": "Lost was authored by Michael Robotham.",
+          "distance": 0.442934
+        }
+      ]
+    },
+    {
+      "entity_id": 12978,
+      "subject": "Jewel",
+      "question": "Who is the author of Jewel?",
+      "correct_fact": "Jewel was authored by Bret Lott.",
+      "rank": null,
+      "hit_at_1": false,
+      "hit_at_3": false,
+      "reciprocal_rank": 0.0,
+      "retrieval_latency_ms": 0.346,
+      "top_3_retrieved": [
+        {
+          "text": "After belongs to the genre non-fiction.",
+          "distance": 0.358863
+        },
+        {
+          "text": "Bro belongs to the genre science fiction.",
+          "distance": 0.410164
+        },
+        {
+          "text": "In the Mouth of the Whale belongs to the genre science fiction.",
+          "distance": 0.414196
+        }
+      ]
+    },
+    {
+      "entity_id": 13413,
+      "subject": "Checkers",
+      "question": "Who is the author of Checkers?",
+      "correct_fact": "Checkers was authored by John Marsden.",
+      "rank": null,
+      "hit_at_1": false,
+      "hit_at_3": false,
+      "reciprocal_rank": 0.0,
+      "retrieval_latency_ms": 0.303,
+      "top_3_retrieved": [
+        {
+          "text": "After belongs to the genre non-fiction.",
+          "distance": 0.330978
+        },
+        {
+          "text": "Bro belongs to the genre science fiction.",
+          "distance": 0.373416
+        },
+        {
+          "text": "Point of View belongs to the genre short story.",
+          "distance": 0.378
+        }
+      ]
+    },
+    {
+      "entity_id": 303,
+      "subject": "Naathan Phan",
+      "question": "What is Naathan Phan's occupation?",
+      "correct_fact": "Naathan Phan works as actor.",
+      "rank": 2,
+      "hit_at_1": false,
+      "hit_at_3": true,
+      "reciprocal_rank": 0.5,
+      "retrieval_latency_ms": 0.327,
+      "top_3_retrieved": [
+        {
+          "text": "Martyn Liadov is related to Moscow.",
+          "distance": 0.351919
+        },
+        {
+          "text": "Naathan Phan works as actor.",
+          "distance": 0.385676
+        },
+        {
+          "text": "Dick Arndt is related to Bonners Ferry.",
+          "distance": 0.38673
+        }
+      ]
+    },
+    {
+      "entity_id": 538,
+      "subject": "Petru Stoianov",
+      "question": "In what city was Petru Stoianov born?",
+      "correct_fact": "Petru Stoianov is related to Vinga.",
+      "rank": null,
+      "hit_at_1": false,
+      "hit_at_3": false,
+      "reciprocal_rank": 0.0,
+      "retrieval_latency_ms": 0.384,
+      "top_3_retrieved": [
+        {
+          "text": "Martyn Liadov is related to Moscow.",
+          "distance": 0.325999
+        },
+        {
+          "text": "Giancarlo Santi is related to Rome.",
+          "distance": 0.328921
+        },
+        {
+          "text": "Georg Baumann is related to Russian Empire.",
+          "distance": 0.332398
+        }
+      ]
+    },
+    {
+      "entity_id": 970,
+      "subject": "Huo Liang",
+      "question": "In what city was Huo Liang born?",
+      "correct_fact": "Huo Liang is related to Shanghai.",
+      "rank": 1,
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "reciprocal_rank": 1.0,
+      "retrieval_latency_ms": 0.921,
+      "top_3_retrieved": [
+        {
+          "text": "Huo Liang is related to Shanghai.",
+          "distance": 0.275731
+        },
+        {
+          "text": "Me Agtsom has the father Tridu Songtsen.",
+          "distance": 0.383717
+        },
+        {
+          "text": "Giancarlo Santi is related to Rome.",
+          "distance": 0.385272
+        }
+      ]
+    },
+    {
+      "entity_id": 2596,
+      "subject": "Relax",
+      "question": "What genre is Relax?",
+      "correct_fact": "Relax belongs to the genre trance.",
+      "rank": 2,
+      "hit_at_1": false,
+      "hit_at_3": true,
+      "reciprocal_rank": 0.5,
+      "retrieval_latency_ms": 0.317,
+      "top_3_retrieved": [
+        {
+          "text": "After belongs to the genre non-fiction.",
+          "distance": 0.364896
+        },
+        {
+          "text": "Relax belongs to the genre trance.",
+          "distance": 0.380293
+        },
+        {
+          "text": "Point of View belongs to the genre short story.",
+          "distance": 0.381233
+        }
+      ]
+    },
+    {
+      "entity_id": 3553,
+      "subject": "Anse",
+      "question": "In what country is Anse?",
+      "correct_fact": "Anse is located in France.",
+      "rank": 2,
+      "hit_at_1": false,
+      "hit_at_3": true,
+      "reciprocal_rank": 0.5,
+      "retrieval_latency_ms": 0.411,
+      "top_3_retrieved": [
+        {
+          "text": "Manon is related to Bern.",
+          "distance": 0.392599
+        },
+        {
+          "text": "Anse is located in France.",
+          "distance": 0.402001
+        },
+        {
+          "text": "Martyn Liadov is related to Moscow.",
+          "distance": 0.437764
+        }
+      ]
+    },
+    {
+      "entity_id": 3595,
+      "subject": "Mas",
+      "question": "In what country is Mas?",
+      "correct_fact": "Mas is located in United States of America.",
+      "rank": 3,
+      "hit_at_1": false,
+      "hit_at_3": true,
+      "reciprocal_rank": 0.3333,
+      "retrieval_latency_ms": 0.426,
+      "top_3_retrieved": [
+        {
+          "text": "Manon is related to Bern.",
+          "distance": 0.382951
+        },
+        {
+          "text": "Martyn Liadov is related to Moscow.",
+          "distance": 0.394428
+        },
+        {
+          "text": "Mas is located in United States of America.",
+          "distance": 0.398935
+        }
+      ]
+    },
+    {
+      "entity_id": 3774,
+      "subject": "Hudson",
+      "question": "In what country is Hudson?",
+      "correct_fact": "Hudson is located in United States of America.",
+      "rank": null,
+      "hit_at_1": false,
+      "hit_at_3": false,
+      "reciprocal_rank": 0.0,
+      "retrieval_latency_ms": 0.328,
+      "top_3_retrieved": [
+        {
+          "text": "After belongs to the genre non-fiction.",
+          "distance": 0.324059
+        },
+        {
+          "text": "Mas is located in United States of America.",
+          "distance": 0.342801
+        },
+        {
+          "text": "Bro belongs to the genre science fiction.",
+          "distance": 0.349739
+        }
+      ]
+    },
+    {
+      "entity_id": 6306,
+      "subject": "The Old Lady",
+      "question": "Who was the director of The Old Lady?",
+      "correct_fact": "The Old Lady was directed by Amleto Palermi.",
+      "rank": null,
+      "hit_at_1": false,
+      "hit_at_3": false,
+      "reciprocal_rank": 0.0,
+      "retrieval_latency_ms": 0.407,
+      "top_3_retrieved": [
+        {
+          "text": "All I Can Do has a soundtrack composed by Dolly Parton.",
+          "distance": 0.261893
+        },
+        {
+          "text": "Dick Arndt is related to Bonners Ferry.",
+          "distance": 0.29705
+        },
+        {
+          "text": "Madman at War belongs to the genre comedy film.",
+          "distance": 0.308378
+        }
+      ]
+    },
+    {
+      "entity_id": 7542,
+      "subject": "In Old Cheyenne",
+      "question": "Who was the director of In Old Cheyenne?",
+      "correct_fact": "In Old Cheyenne was directed by Joseph Kane.",
+      "rank": null,
+      "hit_at_1": false,
+      "hit_at_3": false,
+      "reciprocal_rank": 0.0,
+      "retrieval_latency_ms": 0.334,
+      "top_3_retrieved": [
+        {
+          "text": "Dick Arndt is related to Bonners Ferry.",
+          "distance": 0.24799
+        },
+        {
+          "text": "All I Can Do has a soundtrack composed by Dolly Parton.",
+          "distance": 0.249756
+        },
+        {
+          "text": "Adam Bennett plays ice hockey.",
+          "distance": 0.288284
+        }
+      ]
+    },
+    {
+      "entity_id": 7605,
+      "subject": "Home",
+      "question": "Who was the director of Home?",
+      "correct_fact": "Home was directed by Chookiat Sakveerakul.",
+      "rank": null,
+      "hit_at_1": false,
+      "hit_at_3": false,
+      "reciprocal_rank": 0.0,
+      "retrieval_latency_ms": 0.507,
+      "top_3_retrieved": [
+        {
+          "text": "All I Can Do has a soundtrack composed by Dolly Parton.",
+          "distance": 0.350511
+        },
+        {
+          "text": "Dick Arndt is related to Bonners Ferry.",
+          "distance": 0.367688
+        },
+        {
+          "text": "Martyn Liadov is related to Moscow.",
+          "distance": 0.368742
+        }
+      ]
+    },
+    {
+      "entity_id": 11492,
+      "subject": "Moneygall GAA",
+      "question": "What sport does Moneygall GAA play?",
+      "correct_fact": "Moneygall GAA plays Gaelic football.",
+      "rank": null,
+      "hit_at_1": false,
+      "hit_at_3": false,
+      "reciprocal_rank": 0.0,
+      "retrieval_latency_ms": 0.302,
+      "top_3_retrieved": [
+        {
+          "text": "Gord Gallant plays ice hockey.",
+          "distance": 0.461089
+        },
+        {
+          "text": "Peter Bircumshaw plays association football.",
+          "distance": 0.469348
+        },
+        {
+          "text": "Mas is located in United States of America.",
+          "distance": 0.505794
+        }
+      ]
+    },
+    {
+      "entity_id": 13315,
+      "subject": "Tough, Tough Toys for Tough, Tough Boys",
+      "question": "Who is the author of Tough, Tough Toys for Tough, Tough Boys?",
+      "correct_fact": "Tough, Tough Toys for Tough, Tough Boys was authored by Will Self.",
+      "rank": 2,
+      "hit_at_1": false,
+      "hit_at_3": true,
+      "reciprocal_rank": 0.5,
+      "retrieval_latency_ms": 0.38,
+      "top_3_retrieved": [
+        {
+          "text": "After belongs to the genre non-fiction.",
+          "distance": 0.363627
+        },
+        {
+          "text": "Tough, Tough Toys for Tough, Tough Boys was authored by Will Self.",
+          "distance": 0.392879
+        },
+        {
+          "text": "Point of View belongs to the genre short story.",
+          "distance": 0.432013
+        }
+      ]
+    },
+    {
+      "entity_id": 321,
+      "subject": "Richard Faith",
+      "question": "What is Richard Faith's occupation?",
+      "correct_fact": "Richard Faith works as composer.",
+      "rank": null,
+      "hit_at_1": false,
+      "hit_at_3": false,
+      "reciprocal_rank": 0.0,
+      "retrieval_latency_ms": 0.351,
+      "top_3_retrieved": [
+        {
+          "text": "Dick Arndt is related to Bonners Ferry.",
+          "distance": 0.358473
+        },
+        {
+          "text": "Martyn Liadov is related to Moscow.",
+          "distance": 0.382327
+        },
+        {
+          "text": "Peter Bircumshaw plays association football.",
+          "distance": 0.382519
+        }
+      ]
+    },
+    {
+      "entity_id": 1544,
+      "subject": "Sly",
+      "question": "What genre is Sly?",
+      "correct_fact": "Sly belongs to the genre heavy metal.",
+      "rank": null,
+      "hit_at_1": false,
+      "hit_at_3": false,
+      "reciprocal_rank": 0.0,
+      "retrieval_latency_ms": 0.323,
+      "top_3_retrieved": [
+        {
+          "text": "Bro belongs to the genre science fiction.",
+          "distance": 0.301013
+        },
+        {
+          "text": "Decision belongs to the genre anthology series.",
+          "distance": 0.316922
+        },
+        {
+          "text": "Point of View belongs to the genre short story.",
+          "distance": 0.328299
+        }
+      ]
+    },
+    {
+      "entity_id": 1920,
+      "subject": "Howard University Jazz Ensemble",
+      "question": "What genre is Howard University Jazz Ensemble?",
+      "correct_fact": "Howard University Jazz Ensemble belongs to the genre jazz.",
+      "rank": 1,
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "reciprocal_rank": 1.0,
+      "retrieval_latency_ms": 0.576,
+      "top_3_retrieved": [
+        {
+          "text": "Howard University Jazz Ensemble belongs to the genre jazz.",
+          "distance": 0.36339
+        },
+        {
+          "text": "Arizona Theatre Company is located in United States of America.",
+          "distance": 0.450349
+        },
+        {
+          "text": "All I Can Do has a soundtrack composed by Dolly Parton.",
+          "distance": 0.452021
+        }
+      ]
+    },
+    {
+      "entity_id": 3395,
+      "subject": "Arizona Theatre Company",
+      "question": "In what country is Arizona Theatre Company?",
+      "correct_fact": "Arizona Theatre Company is located in United States of America.",
+      "rank": 1,
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "reciprocal_rank": 1.0,
+      "retrieval_latency_ms": 0.31,
+      "top_3_retrieved": [
+        {
+          "text": "Arizona Theatre Company is located in United States of America.",
+          "distance": 0.292408
+        },
+        {
+          "text": "Mas is located in United States of America.",
+          "distance": 0.350714
+        },
+        {
+          "text": "All I Can Do has a soundtrack composed by Dolly Parton.",
+          "distance": 0.36897
+        }
+      ]
+    },
+    {
+      "entity_id": 4778,
+      "subject": "The Railroad",
+      "question": "Who was the producer of The Railroad?",
+      "correct_fact": "The Railroad was produced by Park Gok-ji.",
+      "rank": null,
+      "hit_at_1": false,
+      "hit_at_3": false,
+      "reciprocal_rank": 0.0,
+      "retrieval_latency_ms": 0.286,
+      "top_3_retrieved": [
+        {
+          "text": "All I Can Do has a soundtrack composed by Dolly Parton.",
+          "distance": 0.249973
+        },
+        {
+          "text": "Dick Arndt is related to Bonners Ferry.",
+          "distance": 0.29472
+        },
+        {
+          "text": "Madman at War belongs to the genre comedy film.",
+          "distance": 0.305873
+        }
+      ]
+    },
+    {
+      "entity_id": 8169,
+      "subject": "The Tunnel",
+      "question": "Who was the screenwriter for The Tunnel?",
+      "correct_fact": "The Tunnel was written by Curtis Bernhardt.",
+      "rank": null,
+      "hit_at_1": false,
+      "hit_at_3": false,
+      "reciprocal_rank": 0.0,
+      "retrieval_latency_ms": 0.429,
+      "top_3_retrieved": [
+        {
+          "text": "All I Can Do has a soundtrack composed by Dolly Parton.",
+          "distance": 0.262313
+        },
+        {
+          "text": "Dick Arndt is related to Bonners Ferry.",
+          "distance": 0.305003
+        },
+        {
+          "text": "Adam Bennett plays ice hockey.",
+          "distance": 0.313757
+        }
+      ]
+    },
+    {
+      "entity_id": 13410,
+      "subject": "Colony",
+      "question": "Who is the author of Colony?",
+      "correct_fact": "Colony was authored by Rob Grant.",
+      "rank": null,
+      "hit_at_1": false,
+      "hit_at_3": false,
+      "reciprocal_rank": 0.0,
+      "retrieval_latency_ms": 0.393,
+      "top_3_retrieved": [
+        {
+          "text": "After belongs to the genre non-fiction.",
+          "distance": 0.332977
+        },
+        {
+          "text": "Bro belongs to the genre science fiction.",
+          "distance": 0.358455
+        },
+        {
+          "text": "In the Mouth of the Whale belongs to the genre science fiction.",
+          "distance": 0.362487
+        }
+      ]
+    },
+    {
+      "entity_id": 729,
+      "subject": "Manon",
+      "question": "In what city was Manon born?",
+      "correct_fact": "Manon is related to Bern.",
+      "rank": 1,
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "reciprocal_rank": 1.0,
+      "retrieval_latency_ms": 0.331,
+      "top_3_retrieved": [
+        {
+          "text": "Manon is related to Bern.",
+          "distance": 0.317086
+        },
+        {
+          "text": "Giancarlo Santi is related to Rome.",
+          "distance": 0.335463
+        },
+        {
+          "text": "All I Can Do has a soundtrack composed by Dolly Parton.",
+          "distance": 0.339935
+        }
+      ]
+    },
+    {
+      "entity_id": 876,
+      "subject": "Georg Baumann",
+      "question": "In what city was Georg Baumann born?",
+      "correct_fact": "Georg Baumann is related to Russian Empire.",
+      "rank": 1,
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "reciprocal_rank": 1.0,
+      "retrieval_latency_ms": 0.431,
+      "top_3_retrieved": [
+        {
+          "text": "Georg Baumann is related to Russian Empire.",
+          "distance": 0.295325
+        },
+        {
+          "text": "Giancarlo Santi is related to Rome.",
+          "distance": 0.327701
+        },
+        {
+          "text": "Dick Arndt is related to Bonners Ferry.",
+          "distance": 0.333438
+        }
+      ]
+    },
+    {
+      "entity_id": 2154,
+      "subject": "Madman at War",
+      "question": "What genre is Madman at War?",
+      "correct_fact": "Madman at War belongs to the genre comedy film.",
+      "rank": null,
+      "hit_at_1": false,
+      "hit_at_3": false,
+      "reciprocal_rank": 0.0,
+      "retrieval_latency_ms": 0.605,
+      "top_3_retrieved": [
+        {
+          "text": "Decision belongs to the genre anthology series.",
+          "distance": 0.313393
+        },
+        {
+          "text": "Bro belongs to the genre science fiction.",
+          "distance": 0.33584
+        },
+        {
+          "text": "Point of View belongs to the genre short story.",
+          "distance": 0.36233
+        }
+      ]
+    },
+    {
+      "entity_id": 4764,
+      "subject": "Grounds for Marriage",
+      "question": "Who was the producer of Grounds for Marriage?",
+      "correct_fact": "Grounds for Marriage was produced by Samuel Marx.",
+      "rank": null,
+      "hit_at_1": false,
+      "hit_at_3": false,
+      "reciprocal_rank": 0.0,
+      "retrieval_latency_ms": 0.354,
+      "top_3_retrieved": [
+        {
+          "text": "All I Can Do has a soundtrack composed by Dolly Parton.",
+          "distance": 0.218842
+        },
+        {
+          "text": "Dick Arndt is related to Bonners Ferry.",
+          "distance": 0.264221
+        },
+        {
+          "text": "Adam Bennett plays ice hockey.",
+          "distance": 0.281634
+        }
+      ]
+    },
+    {
+      "entity_id": 5099,
+      "subject": "Not a Pretty Picture",
+      "question": "Who was the producer of Not a Pretty Picture?",
+      "correct_fact": "Not a Pretty Picture was produced by Martha Coolidge.",
+      "rank": null,
+      "hit_at_1": false,
+      "hit_at_3": false,
+      "reciprocal_rank": 0.0,
+      "retrieval_latency_ms": 0.348,
+      "top_3_retrieved": [
+        {
+          "text": "All I Can Do has a soundtrack composed by Dolly Parton.",
+          "distance": 0.283803
+        },
+        {
+          "text": "Johnny belongs to the genre pop music.",
+          "distance": 0.324624
+        },
+        {
+          "text": "After belongs to the genre non-fiction.",
+          "distance": 0.335246
+        }
+      ]
+    },
+    {
+      "entity_id": 6271,
+      "subject": "The Little Ones",
+      "question": "Who was the director of The Little Ones?",
+      "correct_fact": "The Little Ones was directed by Jim O'Connolly.",
+      "rank": null,
+      "hit_at_1": false,
+      "hit_at_3": false,
+      "reciprocal_rank": 0.0,
+      "retrieval_latency_ms": 0.376,
+      "top_3_retrieved": [
+        {
+          "text": "All I Can Do has a soundtrack composed by Dolly Parton.",
+          "distance": 0.227841
+        },
+        {
+          "text": "Dick Arndt is related to Bonners Ferry.",
+          "distance": 0.26691
+        },
+        {
+          "text": "Adam Bennett plays ice hockey.",
+          "distance": 0.28025
+        }
+      ]
+    },
+    {
+      "entity_id": 6338,
+      "subject": "Love Letter",
+      "question": "Who was the director of Love Letter?",
+      "correct_fact": "Love Letter was directed by Tatsumi Kumashiro.",
+      "rank": null,
+      "hit_at_1": false,
+      "hit_at_3": false,
+      "reciprocal_rank": 0.0,
+      "retrieval_latency_ms": 0.538,
+      "top_3_retrieved": [
+        {
+          "text": "All I Can Do has a soundtrack composed by Dolly Parton.",
+          "distance": 0.235322
+        },
+        {
+          "text": "Madman at War belongs to the genre comedy film.",
+          "distance": 0.278893
+        },
+        {
+          "text": "Decision belongs to the genre anthology series.",
+          "distance": 0.284266
+        }
+      ]
+    },
+    {
+      "entity_id": 6744,
+      "subject": "The Canadian",
+      "question": "Who was the director of The Canadian?",
+      "correct_fact": "The Canadian was directed by William Beaudine.",
+      "rank": null,
+      "hit_at_1": false,
+      "hit_at_3": false,
+      "reciprocal_rank": 0.0,
+      "retrieval_latency_ms": 0.357,
+      "top_3_retrieved": [
+        {
+          "text": "All I Can Do has a soundtrack composed by Dolly Parton.",
+          "distance": 0.292406
+        },
+        {
+          "text": "After belongs to the genre non-fiction.",
+          "distance": 0.297398
+        },
+        {
+          "text": "Madman at War belongs to the genre comedy film.",
+          "distance": 0.304304
+        }
+      ]
+    },
+    {
+      "entity_id": 7293,
+      "subject": "Five Days",
+      "question": "Who was the director of Five Days?",
+      "correct_fact": "Five Days was directed by Montgomery Tully.",
+      "rank": null,
+      "hit_at_1": false,
+      "hit_at_3": false,
+      "reciprocal_rank": 0.0,
+      "retrieval_latency_ms": 0.409,
+      "top_3_retrieved": [
+        {
+          "text": "All I Can Do has a soundtrack composed by Dolly Parton.",
+          "distance": 0.249498
+        },
+        {
+          "text": "Dick Arndt is related to Bonners Ferry.",
+          "distance": 0.273803
+        },
+        {
+          "text": "Adam Bennett plays ice hockey.",
+          "distance": 0.277988
+        }
+      ]
+    },
+    {
+      "entity_id": 7302,
+      "subject": "Train d'enfer",
+      "question": "Who was the director of Train d'enfer?",
+      "correct_fact": "Train d'enfer was directed by Gilles Grangier.",
+      "rank": null,
+      "hit_at_1": false,
+      "hit_at_3": false,
+      "reciprocal_rank": 0.0,
+      "retrieval_latency_ms": 0.319,
+      "top_3_retrieved": [
+        {
+          "text": "All I Can Do has a soundtrack composed by Dolly Parton.",
+          "distance": 0.28156
+        },
+        {
+          "text": "Manon is related to Bern.",
+          "distance": 0.297741
+        },
+        {
+          "text": "Madman at War belongs to the genre comedy film.",
+          "distance": 0.30969
+        }
+      ]
+    },
+    {
+      "entity_id": 7331,
+      "subject": "The Tough",
+      "question": "Who was the director of The Tough?",
+      "correct_fact": "The Tough was directed by Salah Abu Seif.",
+      "rank": null,
+      "hit_at_1": false,
+      "hit_at_3": false,
+      "reciprocal_rank": 0.0,
+      "retrieval_latency_ms": 0.376,
+      "top_3_retrieved": [
+        {
+          "text": "After belongs to the genre non-fiction.",
+          "distance": 0.372267
+        },
+        {
+          "text": "Madman at War belongs to the genre comedy film.",
+          "distance": 0.374815
+        },
+        {
+          "text": "All I Can Do has a soundtrack composed by Dolly Parton.",
+          "distance": 0.391575
+        }
+      ]
+    },
+    {
+      "entity_id": 7388,
+      "subject": "Like It Was",
+      "question": "Who was the director of Like It Was?",
+      "correct_fact": "Like It Was was directed by Larry Shaw.",
+      "rank": null,
+      "hit_at_1": false,
+      "hit_at_3": false,
+      "reciprocal_rank": 0.0,
+      "retrieval_latency_ms": 0.47,
+      "top_3_retrieved": [
+        {
+          "text": "After belongs to the genre non-fiction.",
+          "distance": 0.400255
+        },
+        {
+          "text": "Madman at War belongs to the genre comedy film.",
+          "distance": 0.401312
+        },
+        {
+          "text": "All I Can Do has a soundtrack composed by Dolly Parton.",
+          "distance": 0.407991
+        }
+      ]
+    },
+    {
+      "entity_id": 8981,
+      "subject": "Like It Was",
+      "question": "Who was the screenwriter for Like It Was?",
+      "correct_fact": "Like It Was was written by Joey Murphy.",
+      "rank": null,
+      "hit_at_1": false,
+      "hit_at_3": false,
+      "reciprocal_rank": 0.0,
+      "retrieval_latency_ms": 0.34,
+      "top_3_retrieved": [
+        {
+          "text": "Madman at War belongs to the genre comedy film.",
+          "distance": 0.363374
+        },
+        {
+          "text": "All I Can Do has a soundtrack composed by Dolly Parton.",
+          "distance": 0.364722
+        },
+        {
+          "text": "Johnny belongs to the genre pop music.",
+          "distance": 0.399248
+        }
+      ]
+    },
+    {
+      "entity_id": 11503,
+      "subject": "Mo Hamdaoui",
+      "question": "What sport does Mo Hamdaoui play?",
+      "correct_fact": "Mo Hamdaoui plays association football.",
+      "rank": null,
+      "hit_at_1": false,
+      "hit_at_3": false,
+      "reciprocal_rank": 0.0,
+      "retrieval_latency_ms": 0.228,
+      "top_3_retrieved": [
+        {
+          "text": "Gord Gallant plays ice hockey.",
+          "distance": 0.325027
+        },
+        {
+          "text": "Peter Bircumshaw plays association football.",
+          "distance": 0.347229
+        },
+        {
+          "text": "Adam Bennett plays ice hockey.",
+          "distance": 0.350234
+        }
+      ]
+    },
+    {
+      "entity_id": 13061,
+      "subject": "The House",
+      "question": "Who is the author of The House?",
+      "correct_fact": "The House was authored by Danielle Steel.",
+      "rank": null,
+      "hit_at_1": false,
+      "hit_at_3": false,
+      "reciprocal_rank": 0.0,
+      "retrieval_latency_ms": 0.41,
+      "top_3_retrieved": [
+        {
+          "text": "After belongs to the genre non-fiction.",
+          "distance": 0.3667
+        },
+        {
+          "text": "In the Mouth of the Whale belongs to the genre science fiction.",
+          "distance": 0.412263
+        },
+        {
+          "text": "Point of View belongs to the genre short story.",
+          "distance": 0.417254
+        }
+      ]
+    },
+    {
+      "entity_id": 13426,
+      "subject": "The Game",
+      "question": "Who is the author of The Game?",
+      "correct_fact": "The Game was authored by Diana Wynne Jones.",
+      "rank": null,
+      "hit_at_1": false,
+      "hit_at_3": false,
+      "reciprocal_rank": 0.0,
+      "retrieval_latency_ms": 0.216,
+      "top_3_retrieved": [
+        {
+          "text": "After belongs to the genre non-fiction.",
+          "distance": 0.347198
+        },
+        {
+          "text": "Bro belongs to the genre science fiction.",
+          "distance": 0.398528
+        },
+        {
+          "text": "Lost was authored by Michael Robotham.",
+          "distance": 0.401024
+        }
+      ]
+    },
+    {
+      "entity_id": 14113,
+      "subject": "Sucha County",
+      "question": "What is the capital of Sucha County?",
+      "correct_fact": "Sucha County has the capital Sucha Beskidzka.",
+      "rank": 3,
+      "hit_at_1": false,
+      "hit_at_3": true,
+      "reciprocal_rank": 0.3333,
+      "retrieval_latency_ms": 0.361,
+      "top_3_retrieved": [
+        {
+          "text": "Mas is located in United States of America.",
+          "distance": 0.53177
+        },
+        {
+          "text": "Anse is located in France.",
+          "distance": 0.535954
+        },
+        {
+          "text": "Sucha County has the capital Sucha Beskidzka.",
+          "distance": 0.539289
+        }
+      ]
+    },
+    {
+      "entity_id": 591,
+      "subject": "Leslie Douglas Jackson",
+      "question": "In what city was Leslie Douglas Jackson born?",
+      "correct_fact": "Leslie Douglas Jackson is related to Brisbane.",
+      "rank": 3,
+      "hit_at_1": false,
+      "hit_at_3": true,
+      "reciprocal_rank": 0.3333,
+      "retrieval_latency_ms": 0.33,
+      "top_3_retrieved": [
+        {
+          "text": "Dick Arndt is related to Bonners Ferry.",
+          "distance": 0.319096
+        },
+        {
+          "text": "All I Can Do has a soundtrack composed by Dolly Parton.",
+          "distance": 0.325228
+        },
+        {
+          "text": "Leslie Douglas Jackson is related to Brisbane.",
+          "distance": 0.338082
+        }
+      ]
+    },
+    {
+      "entity_id": 1087,
+      "subject": "Gintautas Umaras",
+      "question": "In what city was Gintautas Umaras born?",
+      "correct_fact": "Gintautas Umaras is related to Kaunas.",
+      "rank": null,
+      "hit_at_1": false,
+      "hit_at_3": false,
+      "reciprocal_rank": 0.0,
+      "retrieval_latency_ms": 0.507,
+      "top_3_retrieved": [
+        {
+          "text": "Giancarlo Santi is related to Rome.",
+          "distance": 0.329287
+        },
+        {
+          "text": "Manon is related to Bern.",
+          "distance": 0.357256
+        },
+        {
+          "text": "Georg Baumann is related to Russian Empire.",
+          "distance": 0.368293
+        }
+      ]
+    },
+    {
+      "entity_id": 1874,
+      "subject": "Johnny",
+      "question": "What genre is Johnny?",
+      "correct_fact": "Johnny belongs to the genre pop music.",
+      "rank": 1,
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "reciprocal_rank": 1.0,
+      "retrieval_latency_ms": 0.299,
+      "top_3_retrieved": [
+        {
+          "text": "Johnny belongs to the genre pop music.",
+          "distance": 0.251749
+        },
+        {
+          "text": "Bro belongs to the genre science fiction.",
+          "distance": 0.295436
+        },
+        {
+          "text": "All I Can Do has a soundtrack composed by Dolly Parton.",
+          "distance": 0.306568
+        }
+      ]
+    },
+    {
+      "entity_id": 4943,
+      "subject": "Here Is Always Somewhere Else",
+      "question": "Who was the producer of Here Is Always Somewhere Else?",
+      "correct_fact": "Here Is Always Somewhere Else was produced by Rene Daalder.",
+      "rank": null,
+      "hit_at_1": false,
+      "hit_at_3": false,
+      "reciprocal_rank": 0.0,
+      "retrieval_latency_ms": 0.324,
+      "top_3_retrieved": [
+        {
+          "text": "Johnny belongs to the genre pop music.",
+          "distance": 0.390171
+        },
+        {
+          "text": "All I Can Do has a soundtrack composed by Dolly Parton.",
+          "distance": 0.406942
+        },
+        {
+          "text": "After belongs to the genre non-fiction.",
+          "distance": 0.40786
+        }
+      ]
+    }
+  ],
+  "timing": {
+    "total_seconds": 383.86
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "benchmark": "B3_negative_control",
+  "model_id": "EleutherAI/pythia-1.4b",
+  "note": "Reduced evaluation (25 entities) due to CPU+swap resource constraints. Test 2 training and subsequent tests terminated early.",
+  "test1_false_positive": {
+    "false_positive_rate": 0.08,
+    "total_popular": 25,
+    "false_positives": 2,
+    "surprise_threshold_used": 0.5,
+    "spread_stats": {
+      "mean": 0.3433,
+      "median": 0.3333,
+      "max": 0.6,
+      "min": 0.125,
+      "std": 0.1
+    }
+  },
+  "test2_drift": {
+    "auc_before": 0.7368,
+    "auc_after": null,
+    "auc_delta": null,
+    "num_facts_trained": 5,
+    "drift_steps_per_sentence": 3,
+    "training_time_s": null,
+    "note": "Training started but did not complete within time budget. Baseline AUC measured on 25+25 entities.",
+    "spread_stats_before": {
+      "popular_mean": null,
+      "rare_mean": null
+    },
+    "spread_stats_after": {
+      "popular_mean": null,
+      "rare_mean": null
+    }
+  },
+  "test3_retrieval_specificity": {
+    "false_retrieval_rate": null,
+    "distance_threshold": 1.0,
+    "total_popular_queries": 0,
+    "false_retrievals": 0,
+    "note": "Not completed due to early termination."
+  },
+  "test4_catastrophic_forgetting": {
+    "batches": [],
+    "note": "Not completed due to early termination."
+  },
+  "baselines": {
+    "always_retrieve_fpr": 1.0,
+    "never_retrieve_tpr": 0.0
+  },
+  "timing": {
+    "total_seconds": null,
+    "note": "Terminated after ~40 min (resource constraints: swap thrashing from concurrent processes)"
+  }
+}

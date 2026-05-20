@@ -1,0 +1,79 @@
+{
+  "config": {
+    "model_id": "EleutherAI/pythia-160m",
+    "tasks": [
+      "bbh_fewshot_boolean_expressions",
+      "bbh_fewshot_date_understanding",
+      "bbh_fewshot_tracking_shuffled_objects_three_objects"
+    ],
+    "limit": 5,
+    "num_fewshot": 3,
+    "retrieval_mode": "direct",
+    "kg_facts_count": 0,
+    "elapsed_seconds": 851.6,
+    "date": "2026-05-19 00:11:51"
+  },
+  "vanilla": {
+    "bbh_fewshot_boolean_expressions": {
+      "name": "bbh_fewshot_boolean_expressions",
+      "alias": "bbh_fewshot_boolean_expressions",
+      "sample_len": 5,
+      "exact_match,none": 0.0,
+      "exact_match_stderr,none": 0.0
+    },
+    "bbh_fewshot_date_understanding": {
+      "name": "bbh_fewshot_date_understanding",
+      "alias": "bbh_fewshot_date_understanding",
+      "sample_len": 5,
+      "exact_match,none": 0.0,
+      "exact_match_stderr,none": 0.0
+    },
+    "bbh_fewshot_tracking_shuffled_objects_three_objects": {
+      "name": "bbh_fewshot_tracking_shuffled_objects_three_objects",
+      "alias": "bbh_fewshot_tracking_shuffled_objects_three_objects",
+      "sample_len": 5,
+      "exact_match,none": 0.0,
+      "exact_match_stderr,none": 0.0
+    }
+  },
+  "v1_empty_kg": {
+    "bbh_fewshot_boolean_expressions": {
+      "name": "bbh_fewshot_boolean_expressions",
+      "alias": "bbh_fewshot_boolean_expressions",
+      "sample_len": 5,
+      "exact_match,none": 0.0,
+      "exact_match_stderr,none": 0.0
+    },
+    "bbh_fewshot_date_understanding": {
+      "name": "bbh_fewshot_date_understanding",
+      "alias": "bbh_fewshot_date_understanding",
+      "sample_len": 5,
+      "exact_match,none": 0.0,
+      "exact_match_stderr,none": 0.0
+    },
+    "bbh_fewshot_tracking_shuffled_objects_three_objects": {
+      "name": "bbh_fewshot_tracking_shuffled_objects_three_objects",
+      "alias": "bbh_fewshot_tracking_shuffled_objects_three_objects",
+      "sample_len": 5,
+      "exact_match,none": 0.0,
+      "exact_match_stderr,none": 0.0
+    }
+  },
+  "accuracy_summary": {
+    "bbh_fewshot_boolean_expressions": {
+      "vanilla": 0.0,
+      "v1_empty_kg": 0.0,
+      "delta_empty_vs_vanilla": 0.0
+    },
+    "bbh_fewshot_date_understanding": {
+      "vanilla": 0.0,
+      "v1_empty_kg": 0.0,
+      "delta_empty_vs_vanilla": 0.0
+    },
+    "bbh_fewshot_tracking_shuffled_objects_three_objects": {
+      "vanilla": 0.0,
+      "v1_empty_kg": 0.0,
+      "delta_empty_vs_vanilla": 0.0
+    }
+  }
+}

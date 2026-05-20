@@ -1,0 +1,8 @@
+torch>=2.0
+transformers>=4.30
+peft>=0.6
+faiss-cpu>=1.7
+lm-eval>=0.4
+numpy>=1.24
+scikit-learn>=1.0
+bitsandbytes>=0.39
